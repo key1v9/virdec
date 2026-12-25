@@ -1,0 +1,30 @@
+# Python & tooling
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Rust (if hot inner loops are added)
+target/
+
+# Secrets & OS noise
+.env
+.env.*
+!.env.example
+.DS_Store
+
+# Swarm ledger lockfile (never commit lockfile; DO commit .swarm/events.jsonl)
+.swarm/*.lock
+.swarm/*.lock-*
+
+# Large raw biological dumps (commit fetch scripts + checksums in data/manifests/ instead)
+data/raw/
+data/cache/
+*.fna.gz
+*.fa.gz
+*.fasta.gz
+*.cm.i1*

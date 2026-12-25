@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Thin wrapper around the local swarm-infra proof-gated ledger CLI.
+SWARM_BIN="${SWARM_INFRA_BIN:-/Users/key/swarm-infra/bin/swarm.mjs}"
+
+if [[ ! -f "$SWARM_BIN" ]]; then
+  echo "error: swarm-infra CLI not found at $SWARM_BIN (set SWARM_INFRA_BIN to override)" >&2
+  exit 1
+fi
+
+exec node "$SWARM_BIN" "$@"

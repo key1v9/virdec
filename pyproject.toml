@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "virdec"
+version = "0.1.0"
+description = "Viral Genome Decompiler — discovering unannotated functional RNA elements via formal grammar induction, MDL compression, and phylogenetic covariation."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "biopython>=1.84",
+    "numpy>=1.26",
+    "scipy>=1.13",
+    "pandas>=2.2",
+    "polars>=1.0",
+    "zstandard>=0.23",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3",
+    "ruff>=0.6",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/virdec"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
