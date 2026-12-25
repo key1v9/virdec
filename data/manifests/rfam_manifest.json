@@ -1,0 +1,207 @@
+{
+  "dataset": "Rfam",
+  "release_version": "15.2",
+  "release_date_mmyy": "12/26",
+  "source_base_url": "https://ftp.ebi.ac.uk/pub/databases/Rfam/15.2",
+  "generated_at_utc": "2026-12-25T03:44:14Z",
+  "total_rfam_families": 4336,
+  "viral_families_summary": {
+    "total_included": 281,
+    "canonical_unambiguous_count": 217,
+    "ambiguous_flagged_count": 64,
+    "total_seed_sequences": 7857,
+    "canonical_seed_sequences": 5832,
+    "twilight_zone_lt55_pid_all": 23,
+    "twilight_zone_lt55_pid_canonical": 19,
+    "counts_by_category": {
+      "canonical_phage": 17,
+      "canonical_viral": 201,
+      "canonical_viroid": 1,
+      "phage_or_prophage_enriched": 62
+    },
+    "counts_by_type": {
+      "Cis-reg;": 152,
+      "Gene; miRNA;": 41,
+      "Gene; sRNA;": 35,
+      "Cis-reg; frameshift_element;": 17,
+      "Cis-reg; IRES;": 12,
+      "Gene; ribozyme;": 8,
+      "Gene;": 6,
+      "Gene; antisense;": 4,
+      "Gene; RT-template;": 2,
+      "Cis-reg; leader;": 1,
+      "Cis-reg; thermoregulator;": 1,
+      "Gene; snRNA;": 1,
+      "Gene; snRNA; snoRNA; CD-box;": 1
+    },
+    "counts_by_clan": {
+      "CL00001": {
+        "count": 1,
+        "clan_id": "tRNA",
+        "clan_description": "tRNA clan"
+      },
+      "CL00017": {
+        "count": 2,
+        "clan_id": "IRES1",
+        "clan_description": "IRES1 clan"
+      },
+      "CL00097": {
+        "count": 2,
+        "clan_id": "mir-BART",
+        "clan_description": "mir-BART clan"
+      },
+      "CL00104": {
+        "count": 2,
+        "clan_id": "Hepadnavirus_epsilon",
+        "clan_description": "Hepadnavirus_epsilon clan"
+      },
+      "CL00116": {
+        "count": 5,
+        "clan_id": "Coronavirus-5UTR",
+        "clan_description": "Coronavirus 5' UTR"
+      },
+      "CL00117": {
+        "count": 7,
+        "clan_id": "Coronavirus-3UTR",
+        "clan_description": "Coronavirus 3' UTR"
+      },
+      "CL00128": {
+        "count": 3,
+        "clan_id": "C4-antisense-RNA",
+        "clan_description": "C4-antisense-RNA clan"
+      },
+      "CL00129": {
+        "count": 4,
+        "clan_id": "Flavivirus-5UTR",
+        "clan_description": "Flavivirus 5' UTR clan"
+      },
+      "CL00131": {
+        "count": 3,
+        "clan_id": "Flavi_ISFV_repeat_Ra_Rb",
+        "clan_description": "Insect-Specific Flavivirus 3' UTR repeats Ra and Rb elements"
+      },
+      "CL00141": {
+        "count": 2,
+        "clan_id": "mir-H7",
+        "clan_description": "mir-H microRNA precursor clan"
+      },
+      "CL00151": {
+        "count": 3,
+        "clan_id": "Pestivirus-3UTR",
+        "clan_description": "Pestivirus 3'UTR without 3'UTR-SL1"
+      },
+      "CL00156": {
+        "count": 7,
+        "clan_id": "Flavi_xrRNA",
+        "clan_description": "Flavivirus xrRNAs"
+      },
+      "CL00159": {
+        "count": 2,
+        "clan_id": "IRES2",
+        "clan_description": "Dicistrovirus IRES clan"
+      }
+    },
+    "families_without_clan": 238,
+    "avg_pid_definition": "Mean pairwise % identity on Rfam.seed.gz Stockholm alignment (matches / min(ungapped_len_A, ungapped_len_B) * 100, T->U normalized)"
+  },
+  "explicit_non_viral_exclusions": {
+    "RF00170": "Bacterial retron msr RNA (anti-phage defense, not a viral RNA)",
+    "RF00622": "Mammalian CPEB3 intronic HDV-like ribozyme (100% Eukaryota)",
+    "RF01087": "Bacterial plasmid repZ regulatory pseudoknot (100% Bacteria)",
+    "RF01089": "Bacterial plasmid repBA regulatory pseudoknot (Bacteria/plasmid)",
+    "RF01090": "Mammalian domesticated Edr/PEG10 gene frameshift signal (100% Eukaryota)",
+    "RF01093": "Mammalian Ma3/PNMA3 gene frameshift signal (Eukaryota)",
+    "RF01992": "Mammalian host lncRNA VIS1 ('Viral integration site 1', 100% Eukaryota)",
+    "RF02682": "Bacterial gut-commensal HDV-like ribozyme from Faecalibacterium prausnitzii",
+    "RF04366": "Bacterial DRT3 reverse-transcriptase anti-phage defense ncRNA (100% Bacteria)",
+    "RF04459": "Bombyx mori R2 non-LTR insect retrotransposon 3' UTR (100% Eukaryota)",
+    "RF04462": "Bacterial Retron-Eco1 (Ec86) anti-phage defense msr RNA (Bacteria)",
+    "RF04467": "Neurospora mitochondrial Varkud plasmid VS ribozyme (fungal plasmid)"
+  },
+  "raw_downloads": [
+    {
+      "relative_path": "data/raw/rfam/README",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/Rfam/15.2/README",
+      "size_bytes": 18692,
+      "sha256": "ddd8c52ebbda621e23ec8a618465bbfc78a56721b02bd8c4f7942bc624f82493",
+      "downloaded_in_run": false
+    },
+    {
+      "relative_path": "data/raw/rfam/release_stats.tsv",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/Rfam/15.2/release_stats.tsv",
+      "size_bytes": 610,
+      "sha256": "43740cc61a5dcef4d25a3429c4231019afe659060c3876aeb70c7243adc3c96f",
+      "downloaded_in_run": false
+    },
+    {
+      "relative_path": "data/raw/rfam/Rfam.clanin",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/Rfam/15.2/Rfam.clanin",
+      "size_bytes": 6260,
+      "sha256": "be8b6615f39498640eeda1c2436f45d1651216110dcb5714a74722ae8fdff11f",
+      "downloaded_in_run": false
+    },
+    {
+      "relative_path": "data/raw/rfam/Rfam.cm.gz",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/Rfam/15.2/Rfam.cm.gz",
+      "size_bytes": 46911707,
+      "sha256": "12ee654602c581f5a6da414e7525c89ce1d826d4adeea0c7358db89c756197b8",
+      "downloaded_in_run": false
+    },
+    {
+      "relative_path": "data/raw/rfam/Rfam.seed.gz",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/Rfam/15.2/Rfam.seed.gz",
+      "size_bytes": 6345231,
+      "sha256": "64811e9f259bac9c0b66bda33d1fc9aea18581541ac447c9830ff267ab89ebb9",
+      "downloaded_in_run": false
+    },
+    {
+      "relative_path": "data/raw/rfam/database_files/family.txt.gz",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/Rfam/15.2/database_files/family.txt.gz",
+      "size_bytes": 406386,
+      "sha256": "e38f47279ab8dcbafe405f58b197c8068c13cdbdaedd9451afefeb37bc692423",
+      "downloaded_in_run": false
+    },
+    {
+      "relative_path": "data/raw/rfam/database_files/clan.txt.gz",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/Rfam/15.2/database_files/clan.txt.gz",
+      "size_bytes": 10926,
+      "sha256": "688fcc0b9c0aeee07b5b32f34e21760547aa3bbd5c06115b6e0afcc461f7f22b",
+      "downloaded_in_run": false
+    },
+    {
+      "relative_path": "data/raw/rfam/database_files/clan_membership.txt.gz",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/Rfam/15.2/database_files/clan_membership.txt.gz",
+      "size_bytes": 1784,
+      "sha256": "3fb1b2d0db7ffab12dee153a85dfe96c717826e413c9111ba665bb33dabc1207",
+      "downloaded_in_run": false
+    },
+    {
+      "relative_path": "data/raw/rfam/database_files/family_ncbi.txt.gz",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/Rfam/15.2/database_files/family_ncbi.txt.gz",
+      "size_bytes": 2469381,
+      "sha256": "8690a4f50036aac46ae49a2aac4afaae836b7420fb4a0a8e70e2818ef8b6e573",
+      "downloaded_in_run": false
+    },
+    {
+      "relative_path": "data/raw/rfam/database_files/taxonomy.txt.gz",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/Rfam/15.2/database_files/taxonomy.txt.gz",
+      "size_bytes": 19761137,
+      "sha256": "36bed212f5e8beb8bfe54dc9ccfa1b5ce60dbfb2795701bd5ea942196bda2264",
+      "downloaded_in_run": false
+    }
+  ],
+  "derived_files": [
+    {
+      "relative_path": "data/raw/rfam/rfam_viral.seed",
+      "size_bytes": 2393047,
+      "sha256": "2f161c05f83efe2aaaf00bca07ea35faf27f6fe70c5c41f2c1eb1ee992704782",
+      "stockholm_alignments": 281
+    },
+    {
+      "relative_path": "data/manifests/rfam_viral_families.tsv",
+      "size_bytes": 75751,
+      "sha256": "ba228416e49d7e9fb8ec4b2822c48068711ae87ee0fc3d6fa36a83f5bfd2729c",
+      "rows": 281
+    }
+  ]
+}

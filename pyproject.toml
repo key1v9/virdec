@@ -15,6 +15,7 @@ dependencies = [
     "pandas>=2.2",
     "polars>=1.0",
     "zstandard>=0.23",
+    "viennarna>=2.8.0",
 ]
 
 [project.optional-dependencies]

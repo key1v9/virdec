@@ -21,6 +21,9 @@ target/
 .swarm/*.lock
 .swarm/*.lock-*
 
+# Local compiled bioinformatics binaries (built by scripts/setup_tools.sh)
+.tools/
+
 # Large raw biological dumps (commit fetch scripts + checksums in data/manifests/ instead)
 data/raw/
 data/cache/

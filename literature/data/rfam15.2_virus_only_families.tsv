@@ -1,0 +1,145 @@
+rfam_acc	rfam_id	clade	clan	rna_type	num_seed	num_full	num_species	description
+RF00184	PVX_3	Alphaflexiviridae	-	Cis-reg	4	1	2	Potato virus X cis-acting regulatory element
+RF00290	BaMV_CRE	Alphaflexiviridae	-	Cis-reg	5	0	1	Bamboo mosaic potexvirus (BaMV) cis-regulatory element
+RF00498	EAV_LTH	Arteriviridae	-	Cis-reg; leader	6	1	2	Equine arteritis virus leader TRS hairpin (LTH)
+RF01076	RF_site2	Arteriviridae	-	Cis-reg; frameshift_element	2	4	4	Polymerase ribosomal frameshift site
+RF01833	astro_FSE	Astroviridae	-	Cis-reg; frameshift_element	4	1	4	ribosomal frameshift site
+RF02911	Baculoviridae_NAE	Baculoviridae	-	Cis-reg	6	50	56	Baculoviridae Nucleocapsid Assembly essential Element
+RF00196	AMV_RNA1_SL	Bromoviridae	-	Cis-reg	6	0	1	Alfalfa mosaic virus RNA 1 5' UTR stem-loop
+RF01108	BMV3_UPD-PK1	Bromoviridae	-	Cis-reg	2	0	1	Pseudoknot of upstream pseudoknot domain (UPD) of the 3'UTR
+RF03010	mcrA	Caudoviricetes	-	Gene; sRNA	16	8	22	mcrA RNA
+RF00193	CTV_rep_sig	Closteroviridae	-	Cis-reg	9	1	1	Citrus tristeza virus replication signal
+RF01078	PK-PYVV	Closteroviridae	-	Cis-reg	3	1	1	3'-terminal pseudoknot in PYVV
+RF01095	PK-CuYV_BPYV	Closteroviridae	-	Cis-reg	2	2	2	3'-terminal pseudoknot of CuYV/BPYV
+RF01100	PK-BYV	Closteroviridae	-	Cis-reg	2	1	2	3'-terminal pseudoknot in BYV
+RF00182	Corona_package	Coronaviridae	-	Cis-reg	6	10	12	Coronavirus packaging signal
+RF00507	Corona_FSE	Coronaviridae	-	Cis-reg; frameshift_element	51	76	94	Coronavirus frameshifting stimulation element
+RF01094	RF_site6	Coronaviridae	-	Cis-reg; frameshift_element	2	0	2	Polymerase ribosomal frameshift site
+RF03116	aCoV-5UTR	Coronaviridae	CL00116	Cis-reg	17	31	37	Alphacoronavirus 5'UTR
+RF03117	bCoV-5UTR	Coronaviridae	CL00116	Cis-reg	17	18	25	Betacoronavirus 5'UTR
+RF03118	gCoV-5UTR	Coronaviridae	CL00116	Cis-reg	3	2	5	Gammacoronavirus 5'UTR
+RF03119	dCoV-5UTR	Coronaviridae	CL00116	Cis-reg	7	7	11	Deltacoronavirus 5'UTR
+RF03120	Sarbecovirus-5UTR	Coronaviridae	CL00116	Cis-reg	19	8	21	Sarbecovirus 5'UTR
+RF03121	aCoV-3UTR	Coronaviridae	CL00117	Cis-reg	17	29	35	Alphacoronavirus 3'UTR
+RF03122	bCoV-3UTR	Coronaviridae	CL00117	Cis-reg	17	20	26	Betacoronavirus 3'UTR
+RF03123	gCoV-3UTR	Coronaviridae	CL00117	Cis-reg	3	5	7	Gammacoronavirus 3'UTR
+RF03124	dCoV-3UTR	Coronaviridae	CL00117	Cis-reg	7	7	12	Deltacoronavirus 3'UTR
+RF03125	Sarbecovirus-3UTR	Coronaviridae	CL00117	Cis-reg	11	7	15	Sarbecovirus 3'UTR
+RF04465	CrPV-like_IRES	Dicistroviridae	-	Cis-reg; IRES	47	0	33	CrPV-like internal ribosome entry site of picorna-like viruses
+RF00061	IRES_HCV	Flaviviridae	CL00017	Cis-reg; IRES	51	1	21	Hepatitis C virus internal ribosome entry site
+RF00260	HepC_CRE	Flaviviridae	-	Cis-reg	56	1	21	Hepatitis C virus (HCV) cis-acting replication element (CRE)
+RF00468	HCV_SLVII	Flaviviridae	-	Cis-reg	57	1	21	Hepatitis C virus stem-loop VII
+RF00481	HCV_X3	Flaviviridae	-	Cis-reg	12	1	10	Hepatitis C virus 3' X element
+RF00620	HCV_ARF_SL	Flaviviridae	-	Cis-reg	57	1	21	Hepatitis C alternative reading frame stem-loop
+RF02340	DENV_SLA	Flaviviridae	CL00129	Cis-reg	15	2	9	Dengue virus SLA
+RF04218	HCV_5BSL1	Flaviviridae	-	Cis-reg	57	1	21	Hepatitis C virus stem-loop I
+RF04219	HCV_J750	Flaviviridae	-	Cis-reg	57	1	21	J750 non-coding RNA (containing SLSL761 and SL783)
+RF04220	HCV_SL588	Flaviviridae	-	Cis-reg	57	1	21	SL588 non-coding RNA
+RF04221	HCV_SL669	Flaviviridae	-	Cis-reg	57	1	21	SL669 non-coding RNA
+RF04307	HCV_SL8670	Flaviviridae	-	Cis-reg	57	1	21	Hepatitis C virus stem-loop SL8670
+RF04308	HCV_SL2531-SL2549	Flaviviridae	-	Cis-reg	57	1	21	Hepatitis C virus stem-loop SL2531 and SL2549AU
+RF04309	HCV_J7880	Flaviviridae	-	Cis-reg	57	1	21	Hepatitis C virus J7880 RNA
+RF04323	Pestivirus-3UTR-SLIV-SLII-BVDV-1	Flaviviridae	CL00151	Gene; sRNA	10	1	6	Pestivirus 3' UTR SLIV and SLII bovine viral diarrhea virus (BVDV-1)
+RF00550	HepE_CRE	Hepeviridae	-	Cis-reg	46	1	3	Hepatitis E virus cis-reactive element
+RF00363	mir-BART1	Herpesviridae	CL00097	Gene; miRNA	2	5	2	mir-BART1 microRNA precursor family
+RF00364	mir-BART2	Herpesviridae	-	Gene; miRNA	8	3	1	mir-BART2 microRNA precursor family
+RF00365	mir-BHRF1-1	Herpesviridae	-	Gene; miRNA	2	6	3	mir-BHRF1-1 microRNA precursor family
+RF00367	mir-BHRF1-3	Herpesviridae	-	Gene; miRNA	4	4	1	mir-BHRF1-3 microRNA precursor family
+RF00511	IRES_KSHV	Herpesviridae	-	Cis-reg; IRES	5	0	2	Kaposi's sarcoma-associated herpesvirus internal ribosome entry site
+RF00864	mir-BART20	Herpesviridae	-	Gene; miRNA	2	5	2	mir-BART20 microRNA precursor family
+RF00869	mir-BART7	Herpesviridae	-	Gene; miRNA	2	5	2	mir-BART7 microRNA precursor family
+RF00874	mir-BART12	Herpesviridae	-	Gene; miRNA	2	6	3	mir-BART12 microRNA precursor family
+RF01009	mir-M7	Herpesviridae	-	Gene; miRNA	2	8	2	mir-M7 microRNA precursor family
+RF01516	v-snoRNA-1	Herpesviridae	-	Gene; snRNA; snoRNA; CD-box	2	4	2	Human herpesvirus 1 small nucleolar RNA
+RF01789	EBER1	Herpesviridae	-	Gene; sRNA	3	6	4	Epstein-Barr virus EBER1
+RF01940	hvt-mir-H	Herpesviridae	-	Gene; miRNA	2	4	1	hvt-mir-H9 microRNA precursor family
+RF02712	EBER2	Herpesviridae	-	Gene; sRNA	3	4	1	Epstein-Barr virus EBER2
+RF03200	mir-BART13	Herpesviridae	-	Gene; miRNA	2	5	2	mir-BART13 microRNA precursor family
+RF03216	mir-BART10	Herpesviridae	-	Gene; miRNA	2	5	2	mir-BART10 microRNA precursor family
+RF03233	hvt-mir-H16	Herpesviridae	-	Gene; miRNA	2	4	1	hvt-mir-H16 microRNA precursor family
+RF03294	mir-H3	Herpesviridae	-	Gene; miRNA	2	4	4	mir-H3 microRNA precursor family
+RF03484	mir-K12-10	Herpesviridae	-	Gene; miRNA	2	1	1	mir-K12-10 microRNA precursor family
+RF03563	mir-BART16	Herpesviridae	-	Gene; miRNA	2	5	2	mir-BART16 microRNA precursor family
+RF03575	mir-rL1-14	Herpesviridae	-	Gene; miRNA	3	7	3	mir-rL1-14 microRNA precursor family
+RF03582	mir-m22-1	Herpesviridae	-	Gene; miRNA	2	4	3	mir-m22-1 microRNA precursor family
+RF03610	mir-H7	Herpesviridae	CL00141	Gene; miRNA	2	4	4	mir-H7 microRNA precursor family
+RF03726	mir-m21-1	Herpesviridae	-	Gene; miRNA	2	4	3	mir-m21-1 microRNA precursor family
+RF03733	mir-BART14	Herpesviridae	-	Gene; miRNA	2	5	2	mir-BART14 microRNA precursor family
+RF03812	mir-BART19	Herpesviridae	-	Gene; miRNA	2	4	2	mir-BART19 microRNA precursor family
+RF03819	mir-Ro6-3	Herpesviridae	-	Gene; miRNA	2	8	3	mir-Ro6-3 microRNA precursor family
+RF03832	mir-H4	Herpesviridae	-	Gene; miRNA	2	4	2	mir-H4 microRNA precursor family
+RF03864	mir-BART9	Herpesviridae	-	Gene; miRNA	2	7	3	mir-BART9 microRNA precursor family
+RF03868	mir-H2	Herpesviridae	-	Gene; miRNA	2	4	2	mir-H2 microRNA precursor family
+RF03878	mir-B6	Herpesviridae	-	Gene; miRNA	2	4	1	mir-B6 microRNA precursor family
+RF03890	mir-B8	Herpesviridae	-	Gene; miRNA	2	2	2	mir-B8 microRNA precursor family
+RF03901	mir-BART18	Herpesviridae	-	Gene; miRNA	2	4	2	mir-BART18 microRNA precursor family
+RF03910	mir-H5	Herpesviridae	-	Gene; miRNA	2	4	4	mir-H5 microRNA precursor family
+RF03914	mir-BART21	Herpesviridae	-	Gene; miRNA	2	6	3	mir-BART21 microRNA precursor family
+RF03934	mir-m107-1	Herpesviridae	-	Gene; miRNA	2	4	3	mir-m107-1 microRNA precursor family
+RF03964	mir-H1	Herpesviridae	-	Gene; miRNA	2	4	2	mir-H1 microRNA precursor family
+RF04076	mir-H11	Herpesviridae	-	Gene; miRNA	6	60	10	mir-H11 microRNA precursor family
+RF04279	mir-H20	Herpesviridae	CL00141	Gene; miRNA	2	4	4	mir-H20 microRNA precursor family
+RF01717	PhotoRC-II	Kyanoviridae	-	Cis-reg	338	66	65	PhotoRC-II RNA
+RF04466	PP7_3prime_end	Leviviridae	-	Cis-reg	3	0	3	Pseudomonas phage PP7 genome 3' terminal structure
+RF00434	BTE	Luteoviridae	-	Cis-reg	17	12	20	Luteovirus cap-independent translation element (BTE)
+RF01074	RF_site1	Luteoviridae	-	Cis-reg; frameshift_element	4	17	20	Putative RNA-dependent RNA polymerase ribosomal frameshift site
+RF01079	RF_site3	Luteoviridae	-	Cis-reg; frameshift_element	2	1	2	Putative RNA-dependent RNA polymerase ribosomal frameshift site
+RF01508	BYDV_5_UTR	Luteoviridae	-	Cis-reg	4	4	6	Barley yellow dwarf virus 5'UTR
+RF03805	bpcv-mir-B1	Papillomaviridae	-	Gene; miRNA	2	1	2	bpcv-mir-B1 microRNA precursor family
+RF00228	IRES_HepA	Picornaviridae	-	Cis-reg; IRES	23	0	1	Hepatitis A virus internal ribosome entry site (IRES)
+RF00386	Entero_5_CRE	Picornaviridae	-	Cis-reg	160	1	87	Enterovirus 5' cloverleaf cis-acting replication element
+RF00453	Cardiovirus_CRE	Picornaviridae	-	Cis-reg	4	1	3	Cardiovirus cis-acting replication element (CRE)
+RF01096	PK-HAV	Picornaviridae	-	Cis-reg	2	1	2	HepA virus 3'-terminal pseudoknot
+RF02533	HAV_CRE	Picornaviridae	-	Cis-reg	2	0	2	Hepatitis A virus (HAV) cis-acting replication element (CRE)
+RF02536	AEV_CRE	Picornaviridae	-	Cis-reg	2	0	1	Avian encephalitis virus (AEV) cis-acting replication element (CRE)
+RF00044	Phage_pRNA	Podoviridae	-	Gene	5	1	2	3WJ core of Phi29 Bacteriophage pRNA
+RF00384	Pox_AX_element	Poxviridae	-	Cis-reg	10	7	16	Poxvirus AX element late mRNA cis-regulatory element
+RF00501	Rota_CRE	Reoviridae	-	Cis-reg	14	2	8	Rotavirus cis-acting replication element (CRE)
+RF00192	BLV_package	Retroviridae	-	Cis-reg	5	0	1	Bovine leukaemia virus RNA packaging signal
+RF01790	htlv_FSE	Retroviridae	-	Cis-reg; frameshift_element	8	6	10	ribosomal frameshift site
+RF01834	fiv_FSE	Retroviridae	-	Cis-reg; frameshift_element	5	0	1	ribosomal frameshift site
+RF01835	HIV_FS2	Retroviridae	-	Cis-reg; frameshift_element	19	5	5	ribosomal frameshift site
+RF01840	ovine_lenti_FSE	Retroviridae	-	Cis-reg; frameshift_element	14	2	5	ribosomal frameshift element
+RF02460	Virus_CITE_5	Riboviria	-	Cis-reg	2	1	2	Satellite tobacco necrosis virus cap-independent translation element
+RF00173	Hairpin	Satellites	-	Gene; ribozyme	5	0	4	Hairpin ribozyme
+RF00389	satBaMV_CRE	Satellites	-	Cis-reg	42	1	1	Bamboo mosaic virus satellite RNA cis-regulatory element
+RF02678	Hatchet	Suoliviridae	-	Gene; ribozyme	155	24	20	Hatchet ribozyme
+RF02686	RAGATH-6	Suoliviridae	-	Gene; ribozyme	2	1	2	RAGATH-6 RNA
+RF03048	RAGATH-20	Suoliviridae	-	Gene; sRNA	9	5	6	RAGATH-20 RNA
+RF03098	RAGATH-22	Suoliviridae	-	Gene; sRNA	18	4	6	RAGATH-22 RNA
+RF03105	RAGATH-7-assoc	Suoliviridae	-	Gene; sRNA	26	1	2	RAGATH-7-assoc RNA
+RF03145	RAGATH-14	Suoliviridae	-	Gene; sRNA	15	1	2	RAGATH-14 RNA
+RF03146	RAGATH-9	Suoliviridae	-	Gene; sRNA	53	13	14	RAGATH-9 RNA
+RF03149	RAGATH-12	Suoliviridae	-	Gene; sRNA	24	1	2	RAGATH-12 RNA
+RF03150	RAGATH-15	Suoliviridae	-	Gene; sRNA	14	1	2	RAGATH-15 RNA
+RF03152	RAGATH-1-hammerhead	Suoliviridae	-	Gene; ribozyme	16	4	4	RAGATH-1 hammerhead ribozyme
+RF03159	RAGATH-7	Suoliviridae	-	Gene; sRNA	44	6	7	RAGATH-7 RNA
+RF00470	Toga_5_CRE	Togaviridae	-	Cis-reg	33	2	9	Togavirus 5' plus strand cis-regulatory element
+RF00500	TCV_H5	Tombusviridae	-	Cis-reg	5	1	2	Turnip crinkle virus (TCV) repressor of minus strand synthesis H5
+RF00502	TCV_Pr	Tombusviridae	-	Cis-reg	4	1	2	Turnip crinkle virus (TCV) core promoter hairpin (Pr)
+RF01453	RCNMV_TE_DR1	Tombusviridae	-	Cis-reg	3	0	2	3'TE-DR1 translation enhancer element
+RF01454	RCNMV_5UTR	Tombusviridae	-	Cis-reg	3	0	2	5'UTR enhancer element
+RF02416	TCV_H4	Tombusviridae	-	Cis-reg	2	1	2	Turnip crinkle virus 3'UTR
+RF02455	Virus_CITE_1	Tombusviridae	-	Cis-reg	2	0	2	Dianthovirus RNA2 cap-independent translation element
+RF02456	Diantho_3_UTR	Tombusviridae	-	Cis-reg	2	0	2	Dianthovirus RNA2 3'UTR stem loops
+RF02457	Virus_CITE_2	Tombusviridae	-	Cis-reg	9	3	11	Tombusvirus 3' cap-independent translation element
+RF02458	Virus_CITE_3	Tombusviridae	-	Cis-reg	2	1	3	Aureusvirus cap-independent translation element
+RF02459	Virus_CITE_4	Tombusviridae	-	Cis-reg	5	7	8	Necrovirus cap-independent translation element
+RF04463	SCV_PTE	Tombusviridae	-	Cis-reg	5	1	5	Saguaro cactus virus cap-independent translation enhancer (PTE)
+RF00209	IRES_Pesti	Tulasviridae	CL00017	Cis-reg; IRES	26	2	11	Pestivirus internal ribosome entry site (IRES) including 5'UTR SLI
+RF04322	Pestivirus-3UTR-SLI	Tulasviridae	-	Cis-reg	36	1	22	Pestivirus 3' UTR SLI
+RF00225	IRES_Tobamo	Virgaviridae	-	Cis-reg; IRES	7	2	6	Tobamovirus internal ribosome entry site (IRES)
+RF01075	TLS-PK1	Virgaviridae	-	Cis-reg	2	3	2	Pseudoknot of tRNA-like structure
+RF01077	TLS-PK2	Virgaviridae	-	Cis-reg	4	1	5	Pseudoknot of tRNA-like structure
+RF01080	UPD-PKib	Virgaviridae	-	Cis-reg	4	2	5	Pseudoknot of upstream pseudoknot domain (UPD) of the 3'UTR
+RF01081	SBWMV1_UPD-PKe	Virgaviridae	-	Cis-reg	3	1	2	Pseudoknot of upstream pseudoknot domain (UPD) of the 3'UTR
+RF01101	TLS-PK6	Virgaviridae	-	Cis-reg	3	3	4	Pseudoknot of tRNA-like structure
+RF01104	SBWMV2_UPD-PKb	Virgaviridae	-	Cis-reg	3	3	4	Pseudoknot of upstream pseudoknot domain (UPD) of the 3'UTR
+RF01105	SBWMV2_UPD-PKl	Virgaviridae	-	Cis-reg	2	0	1	Pseudoknot of upstream pseudoknot domain (UPD) of the 3'UTR
+RF01106	SBWMV1_UPD-PKb	Virgaviridae	-	Cis-reg	2	0	2	Pseudoknot of upstream pseudoknot domain (UPD) of the 3'UTR
+RF01111	SBWMV2_UPD-PKk	Virgaviridae	-	Cis-reg	4	3	4	Pseudoknot of upstream pseudoknot domain (UPD) of the 3'UTR
+RF01838	sobemo_FSE	ssRNA positive-strand viruses, no DNA stage	-	Cis-reg; frameshift_element	5	2	5	sobemovirus ribosomal frameshift elemental
+RF02521	Virus-PTE	ssRNA positive-strand viruses, no DNA stage	-	Cis-reg	3	1	1	Panicum mosaic virus cap-independent translation enhancer RNA (PTE)
+RF02522	Virus_CITE_8	ssRNA positive-strand viruses, no DNA stage	-	Cis-reg	2	1	1	Pea enation mosaic virus-2 cap-independent translation element
+RF00458	IRES_Cripavirus	unclassified RNA viruses	CL00159	Cis-reg; IRES	18	16	23	Cripavirus internal ribosome entry site (IRES)
+RF04455	IRES_Aparavirus	unclassified RNA viruses	CL00159	Cis-reg; IRES	37	15	38	Aparavirus-type intergenic region IRES

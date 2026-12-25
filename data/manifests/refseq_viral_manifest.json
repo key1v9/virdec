@@ -1,0 +1,1205 @@
+{
+  "dataset": "NCBI RefSeq Viral",
+  "release_number": 238,
+  "release_date": "November 9, 2026",
+  "source_urls": {
+    "release_number": "https://ftp.ncbi.nlm.nih.gov/refseq/release/RELEASE_NUMBER",
+    "release_notes": "https://ftp.ncbi.nlm.nih.gov/refseq/release/release-notes/RefSeq-release238.txt",
+    "viral_release_dir": "https://ftp.ncbi.nlm.nih.gov/refseq/release/viral/",
+    "assembly_summary": "https://ftp.ncbi.nlm.nih.gov/genomes/refseq/viral/assembly_summary.txt"
+  },
+  "generated_at_utc": "2026-12-25T03:44:25Z",
+  "full_refseq_viral_summary": {
+    "total_genomic_records": 19641,
+    "total_assemblies_in_assembly_summary": 15866,
+    "records_by_realm": {
+      "Riboviria": 9485,
+      "Duplodnaviria": 5663,
+      "Floreoviria": 2823,
+      "unclassified": 1203,
+      "Varidnaviria": 402,
+      "Adnaviria": 34,
+      "Ribozyviria": 22,
+      "Singelaviria": 9
+    }
+  },
+  "tier1_selection_criteria": {
+    "included_groups": [
+      "All RefSeq Riboviria records (Orthornavirae +ssRNA, -ssRNA, dsRNA, ambisense RNA; Pararnavirae retro-transcribing viruses; unclassified Riboviria; including all Leviviricetes ssRNA phages and Cystoviridae dsRNA phages)",
+      "All RefSeq small ssDNA phages (<15000 bp) in classes Microviricetes (former Microviridae: Eubullaviridae, Betagokushoviridae, Pichoviridae, Alphagokushoviridae, Pieniviridae, Groupodiviridae, unclassified Microviricetes) and Faserviricetes (Inoviridae, Plectroviridae, Paulinoviridae)",
+      "All other RefSeq PHG-division small DNA phages (<15000 bp)"
+    ],
+    "ictv_taxonomy_note": "In RefSeq Release 238 (ICTV 2025/2026), ssDNA viruses are placed in realm Floreoviria (formerly Monodnaviria), and former family Microviridae is elevated to class Microviricetes."
+  },
+  "tier1_summary": {
+    "total_genomes": 9681,
+    "total_bp": 57359324,
+    "total_coding_bp": 52309698,
+    "total_noncoding_bp": 5049626,
+    "coding_fraction": 0.912,
+    "total_cds_features": 25105,
+    "total_cds_intervals": 25765,
+    "multipart_or_spliced_cds_features": 648,
+    "ribosomal_slippage_annotated_cds_features": 352,
+    "genomes_with_zero_cds": 49,
+    "counts_by_tier1_category": {
+      "riboviria_rna": {
+        "genomes": 8289,
+        "total_bp": 50391042,
+        "cds_count": 18513
+      },
+      "ssrna_phage": {
+        "genomes": 941,
+        "total_bp": 3684787,
+        "cds_count": 3240
+      },
+      "riboviria_rt": {
+        "genomes": 234,
+        "total_bp": 1703048,
+        "cds_count": 957
+      },
+      "small_ssdna_phage": {
+        "genomes": 152,
+        "total_bp": 968006,
+        "cds_count": 1401
+      },
+      "small_dna_phage_other": {
+        "genomes": 44,
+        "total_bp": 517786,
+        "cds_count": 889
+      },
+      "dsrna_phage": {
+        "genomes": 21,
+        "total_bp": 94655,
+        "cds_count": 105
+      }
+    },
+    "counts_by_realm": {
+      "Riboviria": {
+        "genomes": 9485,
+        "total_bp": 55873532,
+        "cds_count": 22815
+      },
+      "Floreoviria": {
+        "genomes": 163,
+        "total_bp": 1069237,
+        "cds_count": 1539
+      },
+      "Varidnaviria": {
+        "genomes": 16,
+        "total_bp": 199654,
+        "cds_count": 407
+      },
+      "Duplodnaviria": {
+        "genomes": 11,
+        "total_bp": 137282,
+        "cds_count": 195
+      },
+      "unclassified": {
+        "genomes": 6,
+        "total_bp": 79619,
+        "cds_count": 149
+      }
+    },
+    "counts_by_baltimore_group": {
+      "IV (+ssRNA)": {
+        "genomes": 3580,
+        "total_bp": 23639831,
+        "cds_count": 10479
+      },
+      "V (-ssRNA)": {
+        "genomes": 2798,
+        "total_bp": 17847526,
+        "cds_count": 7078
+      },
+      "III (dsRNA)": {
+        "genomes": 1826,
+        "total_bp": 5847800,
+        "cds_count": 2256
+      },
+      "RNA (unclassified Riboviria)": {
+        "genomes": 1027,
+        "total_bp": 6740899,
+        "cds_count": 2003
+      },
+      "II (ssDNA)": {
+        "genomes": 163,
+        "total_bp": 1069237,
+        "cds_count": 1539
+      },
+      "VII (dsDNA-RT)": {
+        "genomes": 141,
+        "total_bp": 934621,
+        "cds_count": 604
+      },
+      "VI (ssRNA-RT)": {
+        "genomes": 93,
+        "total_bp": 768427,
+        "cds_count": 353
+      },
+      "I (dsDNA)": {
+        "genomes": 27,
+        "total_bp": 336936,
+        "cds_count": 602
+      },
+      "RNA (ambisense circular)": {
+        "genomes": 20,
+        "total_bp": 94428,
+        "cds_count": 42
+      },
+      "DNA (unclassified small phage)": {
+        "genomes": 6,
+        "total_bp": 79619,
+        "cds_count": 149
+      }
+    },
+    "counts_by_class": {
+      "Bunyaviricetes": {
+        "genomes": 1746,
+        "total_bp": 7344306,
+        "cds_count": 2151
+      },
+      "unclassified": {
+        "genomes": 1112,
+        "total_bp": 7148657,
+        "cds_count": 2279
+      },
+      "Resentoviricetes": {
+        "genomes": 1056,
+        "total_bp": 2268876,
+        "cds_count": 1114
+      },
+      "Leviviricetes": {
+        "genomes": 941,
+        "total_bp": 3684787,
+        "cds_count": 3240
+      },
+      "Pisoniviricetes": {
+        "genomes": 885,
+        "total_bp": 9104908,
+        "cds_count": 2762
+      },
+      "Monjiviricetes": {
+        "genomes": 817,
+        "total_bp": 10042644,
+        "cds_count": 4651
+      },
+      "Alsuviricetes": {
+        "genomes": 743,
+        "total_bp": 5315129,
+        "cds_count": 2695
+      },
+      "Stelpaviricetes": {
+        "genomes": 390,
+        "total_bp": 3126513,
+        "cds_count": 651
+      },
+      "Chrymotiviricetes": {
+        "genomes": 357,
+        "total_bp": 1737686,
+        "cds_count": 574
+      },
+      "Revtraviricetes": {
+        "genomes": 234,
+        "total_bp": 1703048,
+        "cds_count": 957
+      },
+      "Duplopiviricetes": {
+        "genomes": 218,
+        "total_bp": 454002,
+        "cds_count": 253
+      },
+      "Insthoviricetes": {
+        "genomes": 201,
+        "total_bp": 340779,
+        "cds_count": 239
+      },
+      "Flasuviricetes": {
+        "genomes": 200,
+        "total_bp": 1855562,
+        "cds_count": 238
+      },
+      "Miaviricetes": {
+        "genomes": 171,
+        "total_bp": 446100,
+        "cds_count": 172
+      },
+      "Howeltoviricetes": {
+        "genomes": 117,
+        "total_bp": 333062,
+        "cds_count": 117
+      },
+      "Tolucaviricetes": {
+        "genomes": 107,
+        "total_bp": 440118,
+        "cds_count": 516
+      },
+      "Faserviricetes": {
+        "genomes": 91,
+        "total_bp": 655476,
+        "cds_count": 987
+      },
+      "Mycopleornaviricetes": {
+        "genomes": 65,
+        "total_bp": 112133,
+        "cds_count": 67
+      },
+      "Microviricetes": {
+        "genomes": 61,
+        "total_bp": 312530,
+        "cds_count": 414
+      },
+      "Magsaviricetes": {
+        "genomes": 39,
+        "total_bp": 125492,
+        "cds_count": 78
+      },
+      "Vidaverviricetes": {
+        "genomes": 21,
+        "total_bp": 94655,
+        "cds_count": 105
+      },
+      "Suforviricetes": {
+        "genomes": 20,
+        "total_bp": 94428,
+        "cds_count": 42
+      },
+      "Amabiliviricetes": {
+        "genomes": 17,
+        "total_bp": 60469,
+        "cds_count": 26
+      },
+      "Chunqiuviricetes": {
+        "genomes": 16,
+        "total_bp": 61806,
+        "cds_count": 16
+      },
+      "Milneviricetes": {
+        "genomes": 14,
+        "total_bp": 42045,
+        "cds_count": 17
+      },
+      "Caudoviricetes": {
+        "genomes": 11,
+        "total_bp": 137282,
+        "cds_count": 195
+      },
+      "Huolimaviricetes": {
+        "genomes": 11,
+        "total_bp": 101231,
+        "cds_count": 138
+      },
+      "Tectiliviricetes": {
+        "genomes": 8,
+        "total_bp": 117673,
+        "cds_count": 245
+      },
+      "Belvinaviricetes": {
+        "genomes": 7,
+        "total_bp": 72807,
+        "cds_count": 146
+      },
+      "Yunchangviricetes": {
+        "genomes": 4,
+        "total_bp": 15946,
+        "cds_count": 4
+      },
+      "Ainoaviricetes": {
+        "genomes": 1,
+        "total_bp": 9174,
+        "cds_count": 16
+      }
+    },
+    "distinct_families_count": 165,
+    "counts_by_family": {
+      "unclassified": {
+        "genomes": 1200,
+        "total_bp": 7756505,
+        "cds_count": 2490
+      },
+      "Spinareoviridae": {
+        "genomes": 501,
+        "total_bp": 1199653,
+        "cds_count": 533
+      },
+      "Sedoreoviridae": {
+        "genomes": 492,
+        "total_bp": 914539,
+        "cds_count": 516
+      },
+      "Phenuiviridae": {
+        "genomes": 473,
+        "total_bp": 1858037,
+        "cds_count": 608
+      },
+      "Peribunyaviridae": {
+        "genomes": 455,
+        "total_bp": 1869550,
+        "cds_count": 543
+      },
+      "Steitzviridae": {
+        "genomes": 437,
+        "total_bp": 1742928,
+        "cds_count": 1476
+      },
+      "Rhabdoviridae": {
+        "genomes": 423,
+        "total_bp": 4942045,
+        "cds_count": 2492
+      },
+      "Fiersviridae": {
+        "genomes": 329,
+        "total_bp": 1244471,
+        "cds_count": 1160
+      },
+      "Potyviridae": {
+        "genomes": 251,
+        "total_bp": 2002563,
+        "cds_count": 361
+      },
+      "Picornaviridae": {
+        "genomes": 206,
+        "total_bp": 1607650,
+        "cds_count": 214
+      },
+      "Secoviridae": {
+        "genomes": 199,
+        "total_bp": 1192306,
+        "cds_count": 218
+      },
+      "Orthomyxoviridae": {
+        "genomes": 191,
+        "total_bp": 330456,
+        "cds_count": 229
+      },
+      "Partitiviridae": {
+        "genomes": 162,
+        "total_bp": 306286,
+        "cds_count": 161
+      },
+      "Fimoviridae": {
+        "genomes": 159,
+        "total_bp": 399563,
+        "cds_count": 160
+      },
+      "Betaflexiviridae": {
+        "genomes": 158,
+        "total_bp": 1208863,
+        "cds_count": 748
+      },
+      "Paramyxoviridae": {
+        "genomes": 154,
+        "total_bp": 2598416,
+        "cds_count": 1183
+      },
+      "Nairoviridae": {
+        "genomes": 153,
+        "total_bp": 964534,
+        "cds_count": 145
+      },
+      "Hantaviridae": {
+        "genomes": 150,
+        "total_bp": 566795,
+        "cds_count": 150
+      },
+      "Botourmiaviridae": {
+        "genomes": 148,
+        "total_bp": 386505,
+        "cds_count": 149
+      },
+      "Arenaviridae": {
+        "genomes": 133,
+        "total_bp": 668065,
+        "cds_count": 245
+      },
+      "Flaviviridae": {
+        "genomes": 132,
+        "total_bp": 1116792,
+        "cds_count": 162
+      },
+      "Bromoviridae": {
+        "genomes": 125,
+        "total_bp": 348964,
+        "cds_count": 188
+      },
+      "Chrysoviridae": {
+        "genomes": 124,
+        "total_bp": 371273,
+        "cds_count": 124
+      },
+      "Solemoviridae": {
+        "genomes": 123,
+        "total_bp": 645264,
+        "cds_count": 693
+      },
+      "Mitoviridae": {
+        "genomes": 117,
+        "total_bp": 333062,
+        "cds_count": 117
+      },
+      "Caulimoviridae": {
+        "genomes": 111,
+        "total_bp": 838980,
+        "cds_count": 467
+      },
+      "Tombusviridae": {
+        "genomes": 103,
+        "total_bp": 422121,
+        "cds_count": 506
+      },
+      "Phasmaviridae": {
+        "genomes": 100,
+        "total_bp": 382754,
+        "cds_count": 119
+      },
+      "Atkinsviridae": {
+        "genomes": 91,
+        "total_bp": 354491,
+        "cds_count": 332
+      },
+      "Retroviridae": {
+        "genomes": 91,
+        "total_bp": 753521,
+        "cds_count": 347
+      },
+      "Virgaviridae": {
+        "genomes": 88,
+        "total_bp": 463665,
+        "cds_count": 297
+      },
+      "Inoviridae": {
+        "genomes": 83,
+        "total_bp": 600879,
+        "cds_count": 903
+      },
+      "Tospoviridae": {
+        "genomes": 82,
+        "total_bp": 458502,
+        "cds_count": 134
+      },
+      "Closteroviridae": {
+        "genomes": 80,
+        "total_bp": 997644,
+        "cds_count": 608
+      },
+      "Coronaviridae": {
+        "genomes": 74,
+        "total_bp": 2120203,
+        "cds_count": 652
+      },
+      "Alphaflexiviridae": {
+        "genomes": 67,
+        "total_bp": 451924,
+        "cds_count": 350
+      },
+      "Orthototiviridae": {
+        "genomes": 63,
+        "total_bp": 326318,
+        "cds_count": 132
+      },
+      "Astroviridae": {
+        "genomes": 59,
+        "total_bp": 352745,
+        "cds_count": 157
+      },
+      "Chuviridae": {
+        "genomes": 58,
+        "total_bp": 486263,
+        "cds_count": 132
+      },
+      "Caliciviridae": {
+        "genomes": 55,
+        "total_bp": 419839,
+        "cds_count": 143
+      },
+      "Polymycoviridae": {
+        "genomes": 54,
+        "total_bp": 96799,
+        "cds_count": 56
+      },
+      "Tymoviridae": {
+        "genomes": 52,
+        "total_bp": 290358,
+        "cds_count": 125
+      },
+      "Pseudototiviridae": {
+        "genomes": 48,
+        "total_bp": 247092,
+        "cds_count": 100
+      },
+      "Mymonaviridae": {
+        "genomes": 47,
+        "total_bp": 379871,
+        "cds_count": 130
+      },
+      "Iflaviridae": {
+        "genomes": 46,
+        "total_bp": 457316,
+        "cds_count": 47
+      },
+      "Hepaciviridae": {
+        "genomes": 43,
+        "total_bp": 412579,
+        "cds_count": 51
+      },
+      "Togaviridae": {
+        "genomes": 41,
+        "total_bp": 454610,
+        "cds_count": 109
+      },
+      "Endornaviridae": {
+        "genomes": 40,
+        "total_bp": 579763,
+        "cds_count": 43
+      },
+      "Fusariviridae": {
+        "genomes": 39,
+        "total_bp": 267244,
+        "cds_count": 84
+      },
+      "Blumeviridae": {
+        "genomes": 35,
+        "total_bp": 148931,
+        "cds_count": 114
+      },
+      "Hypoviridae": {
+        "genomes": 32,
+        "total_bp": 415256,
+        "cds_count": 39
+      },
+      "Solspiviridae": {
+        "genomes": 31,
+        "total_bp": 123435,
+        "cds_count": 100
+      },
+      "Hepadnaviridae": {
+        "genomes": 30,
+        "total_bp": 95641,
+        "cds_count": 137
+      },
+      "Lispiviridae": {
+        "genomes": 30,
+        "total_bp": 351076,
+        "cds_count": 129
+      },
+      "Nodaviridae": {
+        "genomes": 30,
+        "total_bp": 72293,
+        "cds_count": 47
+      },
+      "Birnaviridae": {
+        "genomes": 29,
+        "total_bp": 89214,
+        "cds_count": 38
+      },
+      "Kitaviridae": {
+        "genomes": 29,
+        "total_bp": 148935,
+        "cds_count": 72
+      },
+      "Dicistroviridae": {
+        "genomes": 28,
+        "total_bp": 261229,
+        "cds_count": 55
+      },
+      "Amalgaviridae": {
+        "genomes": 25,
+        "total_bp": 84096,
+        "cds_count": 48
+      },
+      "Arteriviridae": {
+        "genomes": 25,
+        "total_bp": 374474,
+        "cds_count": 284
+      },
+      "Pestiviridae": {
+        "genomes": 25,
+        "total_bp": 326191,
+        "cds_count": 25
+      },
+      "Tobaniviridae": {
+        "genomes": 25,
+        "total_bp": 657618,
+        "cds_count": 150
+      },
+      "Alternaviridae": {
+        "genomes": 24,
+        "total_bp": 65055,
+        "cds_count": 24
+      },
+      "Nyamiviridae": {
+        "genomes": 23,
+        "total_bp": 227934,
+        "cds_count": 109
+      },
+      "Cystoviridae": {
+        "genomes": 21,
+        "total_bp": 94655,
+        "cds_count": 105
+      },
+      "Marnaviridae": {
+        "genomes": 21,
+        "total_bp": 184688,
+        "cds_count": 40
+      },
+      "Fusagraviridae": {
+        "genomes": 18,
+        "total_bp": 168183,
+        "cds_count": 36
+      },
+      "Ourmiaviridae": {
+        "genomes": 18,
+        "total_bp": 38558,
+        "cds_count": 18
+      },
+      "Narnaviridae": {
+        "genomes": 17,
+        "total_bp": 60469,
+        "cds_count": 26
+      },
+      "Curvulaviridae": {
+        "genomes": 16,
+        "total_bp": 32434,
+        "cds_count": 21
+      },
+      "Eubullaviridae": {
+        "genomes": 16,
+        "total_bp": 94432,
+        "cds_count": 166
+      },
+      "Filoviridae": {
+        "genomes": 16,
+        "total_bp": 278029,
+        "cds_count": 127
+      },
+      "Inseviridae": {
+        "genomes": 16,
+        "total_bp": 97122,
+        "cds_count": 34
+      },
+      "Qinviridae": {
+        "genomes": 16,
+        "total_bp": 61806,
+        "cds_count": 16
+      },
+      "Xinmoviridae": {
+        "genomes": 16,
+        "total_bp": 189658,
+        "cds_count": 72
+      },
+      "Benyviridae": {
+        "genomes": 15,
+        "total_bp": 64791,
+        "cds_count": 42
+      },
+      "Bornaviridae": {
+        "genomes": 15,
+        "total_bp": 130216,
+        "cds_count": 90
+      },
+      "Discoviridae": {
+        "genomes": 15,
+        "total_bp": 43695,
+        "cds_count": 15
+      },
+      "Mesoniviridae": {
+        "genomes": 15,
+        "total_bp": 301170,
+        "cds_count": 77
+      },
+      "Picobirnaviridae": {
+        "genomes": 15,
+        "total_bp": 31186,
+        "cds_count": 23
+      },
+      "Aspiviridae": {
+        "genomes": 14,
+        "total_bp": 42045,
+        "cds_count": 17
+      },
+      "Hepeviridae": {
+        "genomes": 13,
+        "total_bp": 90431,
+        "cds_count": 42
+      },
+      "Spiciviridae": {
+        "genomes": 13,
+        "total_bp": 97168,
+        "cds_count": 27
+      },
+      "Aliusviridae": {
+        "genomes": 12,
+        "total_bp": 163214,
+        "cds_count": 35
+      },
+      "Duinviridae": {
+        "genomes": 12,
+        "total_bp": 47514,
+        "cds_count": 39
+      },
+      "Hadakaviridae": {
+        "genomes": 11,
+        "total_bp": 15334,
+        "cds_count": 11
+      },
+      "Pleolipoviridae": {
+        "genomes": 11,
+        "total_bp": 101231,
+        "cds_count": 138
+      },
+      "Amnoonviridae": {
+        "genomes": 10,
+        "total_bp": 10323,
+        "cds_count": 10
+      },
+      "Betagokushoviridae": {
+        "genomes": 10,
+        "total_bp": 46040,
+        "cds_count": 78
+      },
+      "Mayoviridae": {
+        "genomes": 10,
+        "total_bp": 40786,
+        "cds_count": 18
+      },
+      "Pneumoviridae": {
+        "genomes": 10,
+        "total_bp": 147297,
+        "cds_count": 106
+      },
+      "Yadokariviridae": {
+        "genomes": 10,
+        "total_bp": 45649,
+        "cds_count": 11
+      },
+      "Cruliviridae": {
+        "genomes": 9,
+        "total_bp": 33078,
+        "cds_count": 10
+      },
+      "Parahypoviridae": {
+        "genomes": 9,
+        "total_bp": 88705,
+        "cds_count": 10
+      },
+      "Sinhaliviridae": {
+        "genomes": 9,
+        "total_bp": 53199,
+        "cds_count": 31
+      },
+      "Alphatetraviridae": {
+        "genomes": 8,
+        "total_bp": 32240,
+        "cds_count": 15
+      },
+      "Artoviridae": {
+        "genomes": 8,
+        "total_bp": 80580,
+        "cds_count": 24
+      },
+      "Lebotiviridae": {
+        "genomes": 8,
+        "total_bp": 58527,
+        "cds_count": 16
+      },
+      "Polycipiviridae": {
+        "genomes": 8,
+        "total_bp": 91446,
+        "cds_count": 40
+      },
+      "Sarthroviridae": {
+        "genomes": 8,
+        "total_bp": 6135,
+        "cds_count": 9
+      },
+      "Tectiviridae": {
+        "genomes": 8,
+        "total_bp": 117673,
+        "cds_count": 245
+      },
+      "Artiviridae": {
+        "genomes": 7,
+        "total_bp": 53743,
+        "cds_count": 14
+      },
+      "Dumbiviridae": {
+        "genomes": 7,
+        "total_bp": 32932,
+        "cds_count": 14
+      },
+      "Ootiviridae": {
+        "genomes": 7,
+        "total_bp": 39229,
+        "cds_count": 14
+      },
+      "Pichoviridae": {
+        "genomes": 7,
+        "total_bp": 32715,
+        "cds_count": 37
+      },
+      "Botybirnaviridae": {
+        "genomes": 6,
+        "total_bp": 36938,
+        "cds_count": 6
+      },
+      "Megabirnaviridae": {
+        "genomes": 6,
+        "total_bp": 49770,
+        "cds_count": 12
+      },
+      "Plectroviridae": {
+        "genomes": 6,
+        "total_bp": 43105,
+        "cds_count": 66
+      },
+      "Autolykiviridae": {
+        "genomes": 5,
+        "total_bp": 52144,
+        "cds_count": 104
+      },
+      "Rhizouliviridae": {
+        "genomes": 5,
+        "total_bp": 21037,
+        "cds_count": 5
+      },
+      "Trimbiviridae": {
+        "genomes": 5,
+        "total_bp": 24210,
+        "cds_count": 11
+      },
+      "Deltaflexiviridae": {
+        "genomes": 4,
+        "total_bp": 31486,
+        "cds_count": 14
+      },
+      "Gammaflexiviridae": {
+        "genomes": 4,
+        "total_bp": 32894,
+        "cds_count": 11
+      },
+      "Matonaviridae": {
+        "genomes": 4,
+        "total_bp": 38775,
+        "cds_count": 8
+      },
+      "Phlegiviridae": {
+        "genomes": 4,
+        "total_bp": 42217,
+        "cds_count": 8
+      },
+      "Pistolviridae": {
+        "genomes": 4,
+        "total_bp": 24910,
+        "cds_count": 14
+      },
+      "Quadriviridae": {
+        "genomes": 4,
+        "total_bp": 17078,
+        "cds_count": 4
+      },
+      "Quambiviridae": {
+        "genomes": 4,
+        "total_bp": 19177,
+        "cds_count": 9
+      },
+      "Roniviridae": {
+        "genomes": 4,
+        "total_bp": 108794,
+        "cds_count": 17
+      },
+      "Unambiviridae": {
+        "genomes": 4,
+        "total_bp": 18109,
+        "cds_count": 8
+      },
+      "Yueviridae": {
+        "genomes": 4,
+        "total_bp": 15946,
+        "cds_count": 4
+      },
+      "Alphagokushoviridae": {
+        "genomes": 3,
+        "total_bp": 15119,
+        "cds_count": 16
+      },
+      "Ambiguiviridae": {
+        "genomes": 3,
+        "total_bp": 11842,
+        "cds_count": 6
+      },
+      "Euroniviridae": {
+        "genomes": 3,
+        "total_bp": 78887,
+        "cds_count": 19
+      },
+      "Leishbuviridae": {
+        "genomes": 3,
+        "total_bp": 7822,
+        "cds_count": 3
+      },
+      "Mypoviridae": {
+        "genomes": 3,
+        "total_bp": 15977,
+        "cds_count": 3
+      },
+      "Permutotetraviridae": {
+        "genomes": 3,
+        "total_bp": 12038,
+        "cds_count": 5
+      },
+      "Tonesaviridae": {
+        "genomes": 3,
+        "total_bp": 3634,
+        "cds_count": 3
+      },
+      "Wupedeviridae": {
+        "genomes": 3,
+        "total_bp": 20457,
+        "cds_count": 3
+      },
+      "Corticoviridae": {
+        "genomes": 2,
+        "total_bp": 20663,
+        "cds_count": 42
+      },
+      "Cremegaviridae": {
+        "genomes": 2,
+        "total_bp": 32677,
+        "cds_count": 13
+      },
+      "Fuselloviridae": {
+        "genomes": 2,
+        "total_bp": 29643,
+        "cds_count": 58
+      },
+      "Giardiaviridae": {
+        "genomes": 2,
+        "total_bp": 11224,
+        "cds_count": 4
+      },
+      "Medioniviridae": {
+        "genomes": 2,
+        "total_bp": 45346,
+        "cds_count": 6
+      },
+      "Megatotiviridae": {
+        "genomes": 2,
+        "total_bp": 25740,
+        "cds_count": 4
+      },
+      "Metaviridae": {
+        "genomes": 2,
+        "total_bp": 14906,
+        "cds_count": 6
+      },
+      "Paulinoviridae": {
+        "genomes": 2,
+        "total_bp": 11492,
+        "cds_count": 18
+      },
+      "Solinviviridae": {
+        "genomes": 2,
+        "total_bp": 21324,
+        "cds_count": 3
+      },
+      "Tomosaviridae": {
+        "genomes": 2,
+        "total_bp": 2299,
+        "cds_count": 3
+      },
+      "Tosoviridae": {
+        "genomes": 2,
+        "total_bp": 12305,
+        "cds_count": 4
+      },
+      "Tulasviridae": {
+        "genomes": 2,
+        "total_bp": 24443,
+        "cds_count": 4
+      },
+      "Alvernaviridae": {
+        "genomes": 1,
+        "total_bp": 4375,
+        "cds_count": 2
+      },
+      "Barnaviridae": {
+        "genomes": 1,
+        "total_bp": 4009,
+        "cds_count": 4
+      },
+      "Carmotetraviridae": {
+        "genomes": 1,
+        "total_bp": 6155,
+        "cds_count": 4
+      },
+      "Connertonviridae": {
+        "genomes": 1,
+        "total_bp": 14701,
+        "cds_count": 22
+      },
+      "Crepuscuviridae": {
+        "genomes": 1,
+        "total_bp": 12047,
+        "cds_count": 3
+      },
+      "Demerecviridae": {
+        "genomes": 1,
+        "total_bp": 14504,
+        "cds_count": 26
+      },
+      "Finnlakeviridae": {
+        "genomes": 1,
+        "total_bp": 9174,
+        "cds_count": 16
+      },
+      "Gresnaviridae": {
+        "genomes": 1,
+        "total_bp": 18410,
+        "cds_count": 5
+      },
+      "Groupodiviridae": {
+        "genomes": 1,
+        "total_bp": 4472,
+        "cds_count": 5
+      },
+      "Guttaviridae": {
+        "genomes": 1,
+        "total_bp": 13769,
+        "cds_count": 21
+      },
+      "Halspiviridae": {
+        "genomes": 1,
+        "total_bp": 14462,
+        "cds_count": 35
+      },
+      "Monocitiviridae": {
+        "genomes": 1,
+        "total_bp": 6099,
+        "cds_count": 1
+      },
+      "Mononiviridae": {
+        "genomes": 1,
+        "total_bp": 41178,
+        "cds_count": 1
+      },
+      "Myriaviridae": {
+        "genomes": 1,
+        "total_bp": 13517,
+        "cds_count": 4
+      },
+      "Nanghoshaviridae": {
+        "genomes": 1,
+        "total_bp": 13162,
+        "cds_count": 5
+      },
+      "Nanhypoviridae": {
+        "genomes": 1,
+        "total_bp": 18239,
+        "cds_count": 5
+      },
+      "Natareviridae": {
+        "genomes": 1,
+        "total_bp": 12860,
+        "cds_count": 4
+      },
+      "Noraviridae": {
+        "genomes": 1,
+        "total_bp": 12333,
+        "cds_count": 4
+      },
+      "Olifoviridae": {
+        "genomes": 1,
+        "total_bp": 15301,
+        "cds_count": 6
+      },
+      "Pamosaviridae": {
+        "genomes": 1,
+        "total_bp": 826,
+        "cds_count": 2
+      },
+      "Pieniviridae": {
+        "genomes": 1,
+        "total_bp": 6357,
+        "cds_count": 3
+      },
+      "Plasmaviridae": {
+        "genomes": 1,
+        "total_bp": 11965,
+        "cds_count": 14
+      },
+      "Sunviridae": {
+        "genomes": 1,
+        "total_bp": 17187,
+        "cds_count": 6
+      },
+      "Tobaliviridae": {
+        "genomes": 1,
+        "total_bp": 9524,
+        "cds_count": 4
+      }
+    }
+  },
+  "raw_downloads": [
+    {
+      "relative_path": "data/raw/refseq_viral/RELEASE_NUMBER",
+      "url": "https://ftp.ncbi.nlm.nih.gov/refseq/release/RELEASE_NUMBER",
+      "size_bytes": 4,
+      "sha256": "e4150f95f4c8ee60d27c7e7fbf59f1f3eebe130e1262cb9ea4788a1a20c109e6",
+      "downloaded_in_run": false
+    },
+    {
+      "relative_path": "data/raw/refseq_viral/RefSeq-release238.txt",
+      "url": "https://ftp.ncbi.nlm.nih.gov/refseq/release/release-notes/RefSeq-release238.txt",
+      "size_bytes": 76493,
+      "sha256": "0873f310ad0dd5112a4e2aab7c5812dfea978452b36c6851957a873cfc119ebb",
+      "downloaded_in_run": false
+    },
+    {
+      "relative_path": "data/raw/refseq_viral/assembly_summary.txt",
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/refseq/viral/assembly_summary.txt",
+      "size_bytes": 7540690,
+      "sha256": "c65213dba5b94fe57264c022967be1bfc8b8c146a042d99d6748c62a10d50920",
+      "downloaded_in_run": false
+    },
+    {
+      "relative_path": "data/raw/refseq_viral/viral.1.1.genomic.fna.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/refseq/release/viral/viral.1.1.genomic.fna.gz",
+      "size_bytes": 178260844,
+      "sha256": "7db0872d4b2b6859633318a0ad7999e8b45bfbd47c797415e8c3a21435e56c0b",
+      "downloaded_in_run": false
+    },
+    {
+      "relative_path": "data/raw/refseq_viral/viral.1.genomic.gbff.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/refseq/release/viral/viral.1.genomic.gbff.gz",
+      "size_bytes": 455828405,
+      "sha256": "c2a2f2cbc40add4a872c495ce1abdaa8f94f3db17a0cac5907aa8ea4bd4b5d57",
+      "downloaded_in_run": false
+    }
+  ],
+  "derived_files": [
+    {
+      "relative_path": "data/raw/refseq_viral/tier1_genomes.fna",
+      "size_bytes": 58902874,
+      "sha256": "1d93f9986156a1c2c0a9d4525fd842adb7833038c35775fed2de1d8297281df6",
+      "records": 9681
+    },
+    {
+      "relative_path": "data/raw/refseq_viral/tier1_cds.bed",
+      "size_bytes": 2226619,
+      "sha256": "5080aed3869248c58f7a6dbe80736ecefa74e3460ea0c1ba7ccb0f656cb0bf10",
+      "intervals": 25765
+    },
+    {
+      "relative_path": "data/raw/refseq_viral/tier1_cds.gff3",
+      "size_bytes": 4592651,
+      "sha256": "855f31b11ae9985eaf88ca5ef2fcb997b1bbcd6076d1ed3a35f91b7430f79049",
+      "intervals": 25765
+    },
+    {
+      "relative_path": "data/manifests/refseq_tier1_index.tsv.gz",
+      "size_bytes": 409271,
+      "sha256": "c2164bf43581c7d0dc1cf29e95cc43818cfef184a46c1b5b6ac9760cc8a090d6",
+      "rows": 9681
+    }
+  ]
+}

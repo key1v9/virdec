@@ -1,0 +1,255 @@
+{
+  "dataset": "Fremin, Bhatt & Kyrpides (2023) Viral & Phage csRNAs",
+  "citation": "Fremin BJ, Bhatt AS, Kyrpides NC (2023). Identification of over ten thousand candidate structured RNAs in viruses and phages. Comput Struct Biotechnol J 21:5630-5639.",
+  "doi": "10.1016/j.csbj.2023.11.010",
+  "pmid": 38047235,
+  "pmcid": "PMC10690425",
+  "pmc_version": "1",
+  "license": "CC BY-NC-ND",
+  "source_base_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10690425.1",
+  "fallback_europe_pmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10690425/supplementaryFiles",
+  "github_repo_url": "https://github.com/bfremin-lbl/csRNAs-in-Viruses-and-Phage",
+  "generated_at_utc": "2026-12-25T04:01:19Z",
+  "cm_summary": {
+    "total_cms": 10006,
+    "dnavirus_cms": 8495,
+    "rnavirus_cms": 1511,
+    "dnavirus_stockholm_alignments": 8495,
+    "rnavirus_stockholm_alignments": 1511,
+    "all_calibrated": true,
+    "needs_cmcalibrate": false,
+    "dnavirus": {
+      "model_count": 8495,
+      "unique_names": 8495,
+      "name_prefix": "DNAVirus_",
+      "infernal_format_headers": {
+        "INFERNAL1/a [1.1.4 | Dec 2020]": 8495
+      },
+      "all_calibrated": true,
+      "needs_cmcalibrate": false,
+      "calibration_lines": {
+        "ECMLC": 8495,
+        "ECMGC": 8495,
+        "ECMLI": 8495,
+        "ECMGI": 8495
+      },
+      "cmstat_e001_verified_models": 8495,
+      "zero_basepair_models": [
+        "DNAVirus_1165"
+      ],
+      "clen_min": 29,
+      "clen_median": 65,
+      "clen_max": 151,
+      "basepairs_min": 0,
+      "basepairs_median": 17,
+      "basepairs_max": 42,
+      "bifurcations_max": 3,
+      "nseq_min": 2,
+      "nseq_median": 8,
+      "nseq_max": 85
+    },
+    "rnavirus": {
+      "model_count": 1511,
+      "unique_names": 1511,
+      "name_prefix": "RNAVirus_",
+      "infernal_format_headers": {
+        "INFERNAL1/a [1.1.2 | July 2016]": 1511
+      },
+      "all_calibrated": true,
+      "needs_cmcalibrate": false,
+      "calibration_lines": {
+        "ECMLC": 1511,
+        "ECMGC": 1511,
+        "ECMLI": 1511,
+        "ECMGI": 1511
+      },
+      "cmstat_e001_verified_models": 1511,
+      "zero_basepair_models": [],
+      "clen_min": 30,
+      "clen_median": 63,
+      "clen_max": 130,
+      "basepairs_min": 4,
+      "basepairs_median": 19,
+      "basepairs_max": 39,
+      "bifurcations_max": 3,
+      "nseq_min": 3,
+      "nseq_median": 6,
+      "nseq_max": 74
+    }
+  },
+  "metadata_tables_summary": {
+    "mmc6_supplementary_table_1_nonempty_rows": {
+      "DNAVirusCharacteristics": 8496,
+      "RNAVirusCharateristics": 1512,
+      "DNAVirus_KnownStructuresRfam": 339,
+      "DNAVirus_KnownStructuresHMP2": 6916,
+      "RNAVirus_KnownStructuresRfam": 59,
+      "RNA-SeqAnalysis": 1463,
+      "DOIs used": 67
+    },
+    "mmc7_supplementary_table_2_nonempty_rows": {
+      "FinalblastX": 65536
+    },
+    "mmc8_supplementary_table_3_nonempty_rows": {
+      "within25bp": 880,
+      "Palindromic": 1502,
+      "OverlappingStructures_opposings": 868
+    }
+  },
+  "cmsearch_smoke_test": {
+    "infernal_version": "1.1.5",
+    "status": "passed",
+    "rnavirus_full_db_test": {
+      "models_searched": 1511,
+      "query_source": "FileforPaper/RNAVirus_1000.sto",
+      "query_seq_len": 94,
+      "expected_model": "RNAVirus_1000",
+      "hit_score_bits": 68.0,
+      "hit_evalue": 3.7e-18
+    },
+    "dnavirus_subset_test": {
+      "models_searched": 5,
+      "query_source": "alignments/DNAVirus_1",
+      "query_seq_len": 133,
+      "expected_model": "DNAVirus_1",
+      "hit_score_bits": 72.9,
+      "hit_evalue": 9.6e-16
+    }
+  },
+  "disk_usage_summary": {
+    "raw_downloads_bytes": 93567450,
+    "derived_cm_files_bytes": 910504280,
+    "total_bytes": 1004071730,
+    "total_mb": 957.56
+  },
+  "endpoint_notes": {
+    "primary_pmc_aws_opendata": "Official NIH/NLM NCBI PMC Cloud Service bucket (arn:aws:s3:::pmc-oa-opendata) serves individual versioned files over unauthenticated HTTPS at full S3 speed.",
+    "europe_pmc_rest_api": "HTTP 200 application/zip dynamically streaming PMC10690425_SupplementaryFiles.zip (requires IPv4 on hosts with broken IPv6 routes to www.ebi.ac.uk; severely throttled over HTTP/2).",
+    "github_repo": "bfremin-lbl/csRNAs-in-Viruses-and-Phage contains only a single 1,671-byte pipeline outline (`Predict csRNAs`) and does not host the CM or alignment files.",
+    "publisher_packaging_quirk": "In PMC10690425.1 JATS XML, captions are shifted by one item due to Supplementary Fig. 1 (`mmc1.pdf`), and `mmc2.zip`, `mmc4.zip`, `mmc5.zip` are gzipped POSIX tar archives (`.tar.gz`) given a `.zip` filename suffix."
+  },
+  "raw_downloads": [
+    {
+      "relative_path": "data/raw/fremin2023/PMC10690425.1.json",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10690425.1/PMC10690425.1.json",
+      "size_bytes": 2107,
+      "sha256": "ae88687125f91778439761767e05ee56071159a81660b4aff32d91b07466aef6",
+      "md5": "09f25caaa0e908196d2535fedb484a0b",
+      "actual_format": "json",
+      "role": "PMC Open Data version metadata and official NLM MD5 inventory",
+      "downloaded_in_run": false
+    },
+    {
+      "relative_path": "data/raw/fremin2023/mmc2.zip",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10690425.1/mmc2.zip",
+      "size_bytes": 66251453,
+      "sha256": "414a3fb4e3b87368c658706d64a5341c7172bc69d147ab90ff9198b03b95469e",
+      "md5": "a6c5bf2646a61125f9cb58d099cd0c5b",
+      "actual_format": "tar.gz (named .zip by publisher)",
+      "role": "Supplementary File 2: 8,495 IMG/VR DNA virus/phage Stockholm alignments (alignments/DNAVirus_*) and calibrated Infernal CM file (alignments/DNAVirus.cm)",
+      "downloaded_in_run": false
+    },
+    {
+      "relative_path": "data/raw/fremin2023/mmc4.zip",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10690425.1/mmc4.zip",
+      "size_bytes": 10952061,
+      "sha256": "d6280d29f8e642d572476b7fd91d683c1249222170b697f2eced46b29e581025",
+      "md5": "dbcbbb1978667a525155771adc8545d0",
+      "actual_format": "tar.gz (named .zip by publisher)",
+      "role": "Supplementary File 4: 1,511 RNA virus Stockholm alignments (FileforPaper/RNAVirus_*.sto) and calibrated Infernal CM file (FileforPaper/covaryingall.cm)",
+      "downloaded_in_run": false
+    },
+    {
+      "relative_path": "data/raw/fremin2023/mmc5.zip",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10690425.1/mmc5.zip",
+      "size_bytes": 10257020,
+      "sha256": "1fc5a4f525ee700b2bdfe09bd17ca276d383bd2117a8cddd5920a6a55ed8fbe7",
+      "md5": "18b31c71ef8fb8ccfaf9910e68e21139",
+      "actual_format": "tar.gz (named .zip by publisher)",
+      "role": "Supplementary File 5: BED file (allcombined.bed) of identified csRNA positions across IMG/VR",
+      "downloaded_in_run": false
+    },
+    {
+      "relative_path": "data/raw/fremin2023/mmc6.xlsx",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10690425.1/mmc6.xlsx",
+      "size_bytes": 2102397,
+      "sha256": "4b9ec0b7ffcde765ff6f66a4a6293154d54c2a53ecf68cdf4d48c868c1d1e424",
+      "md5": "02867b9a18bac2c1a042f8a689d6d1c9",
+      "actual_format": "xlsx",
+      "role": "Supplementary Table 1: General characterizations of the 8,495 DNAVirus and 1,511 RNAVirus csRNAs, known Rfam/HMP2 overlaps, RNA-seq RPKM, and source DOIs",
+      "downloaded_in_run": false
+    },
+    {
+      "relative_path": "data/raw/fremin2023/mmc7.xlsx",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10690425.1/mmc7.xlsx",
+      "size_bytes": 3919508,
+      "sha256": "faf570148cb0b6bcb55f6f3d82885ad13db3dc362fa5e35a9da9bf6c742ce38e",
+      "md5": "5c3fe56f238de15e89d18f83ae37782e",
+      "actual_format": "xlsx",
+      "role": "Supplementary Table 2: BLASTx results (FinalblastX) for csRNAs sharing similarity (E < 0.05) with nr protein database",
+      "downloaded_in_run": false
+    },
+    {
+      "relative_path": "data/raw/fremin2023/mmc8.xlsx",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10690425.1/mmc8.xlsx",
+      "size_bytes": 69775,
+      "sha256": "7806ad29088461ca6f78f6a63563aaa6eb49bede2d30a55662c3c77f430af8cc",
+      "md5": "cccde0985298fa309f63409166833533",
+      "actual_format": "xlsx",
+      "role": "Supplementary Table 3: Likely cis-regulatory csRNAs within 25 bp upstream of genes, palindromic csRNAs, and opposing-strand overlapping pairs",
+      "downloaded_in_run": false
+    },
+    {
+      "relative_path": "data/raw/fremin2023/mmc9.docx",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10690425.1/mmc9.docx",
+      "size_bytes": 13129,
+      "sha256": "2eee9c89a17322832c39bb4ef67be5b7d638b67932e8b15c02756c97c88fc00c",
+      "md5": "d3e8aae4ece46478ea2aa844c3585d99",
+      "actual_format": "docx",
+      "role": "Supplemental Information captions for Supplementary Tables 1-3 and Files 1-5",
+      "downloaded_in_run": false
+    }
+  ],
+  "derived_files": [
+    {
+      "relative_path": "data/raw/fremin2023/DNAVirus.cm",
+      "size_bytes": 387955708,
+      "sha256": "c744ba8af137415ac00e5dd8705726ae47cbc6674c327b3f37b87bcc0438feb7",
+      "cm_count": 8495,
+      "all_calibrated": true,
+      "description": "Extracted verbatim from mmc2.zip member alignments/DNAVirus.cm"
+    },
+    {
+      "relative_path": "data/raw/fremin2023/RNAVirus.cm",
+      "size_bytes": 67296432,
+      "sha256": "c696646f037642ad2d3772bfa7ba0c0bda169095b44d0f3153ab5a54eba528c7",
+      "cm_count": 1511,
+      "all_calibrated": true,
+      "description": "Extracted verbatim from mmc4.zip member FileforPaper/covaryingall.cm"
+    },
+    {
+      "relative_path": "data/raw/fremin2023/fremin2023_all.cm",
+      "size_bytes": 455252140,
+      "sha256": "e82d5258d878cc87db15b27506ce9b1ce3f558c452147f256f97c915f2344bab",
+      "cm_count": 10006,
+      "all_calibrated": true,
+      "description": "Concatenated DNAVirus.cm + RNAVirus.cm (all 10,006 calibrated Fremin 2023 CMs)"
+    }
+  ],
+  "skipped_diagram_pdfs": [
+    {
+      "filename": "mmc1.pdf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10690425.1/mmc1.pdf",
+      "size_bytes": 109252403,
+      "role": "Supplementary File 1: PDF structure diagrams of IMG/VR DNAVirus candidates",
+      "reason_skipped": "Visual PDF figure bundle (109.3 MB); non-essential for cmsearch masking"
+    },
+    {
+      "filename": "mmc3.pdf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10690425.1/mmc3.pdf",
+      "size_bytes": 17280577,
+      "role": "Supplementary File 3: PDF structure diagrams of RNAVirus candidates",
+      "reason_skipped": "Visual PDF figure bundle (17.3 MB); non-essential for cmsearch masking"
+    }
+  ]
+}
