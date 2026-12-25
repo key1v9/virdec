@@ -1,0 +1,20 @@
+{
+  "slug": "h1-held-out-final",
+  "split": "held_out",
+  "created_utc": "2026-12-25T15:55:42.886187+00:00",
+  "python_version": "3.13.12",
+  "viennarna_version": "2.8.0",
+  "git_commit_sha": "efe895d90731b21a2fa68005fb1768ebf1b5a75c",
+  "git_dirty": true,
+  "split_path": "/Users/key/virdec/data/splits/rfam_viral_split.json",
+  "split_sha256": "de0740875709f6ad2b3d73bb5c5467676744b61a20fc2847971b72cebb4f1d04",
+  "rfam_seed_sha256": "2f161c05f83efe2aaaf00bca07ea35faf27f6fe70c5c41f2c1eb1ee992704782",
+  "config": {
+    "split": "held_out",
+    "n_bootstrap": 1000,
+    "n_workers": 8,
+    "locked_config": "experiments/20261225-h1-dev-full/outputs/locked_prereg_config.json",
+    "split_json": "/Users/key/virdec/data/splits/rfam_viral_split.json",
+    "n_methods": 33
+  }
+}
