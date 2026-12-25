@@ -42,6 +42,13 @@ Use `./scripts/swarm` (wraps `/Users/key/swarm-infra/bin/swarm.mjs`) for all swa
 ### Required Skeptic Gate
 Before advancing out of `benchmark`, `discover`, or `falsify`, run an independent **Skeptic / Reviewer 2** agent (fresh context, no builder framing) whose sole mandate is to falsify the phase's claims—checking for data leakage, Rfam 15 overlap, sequence-conservation-without-covariation artifacts, repeat/low-complexity false positives, and multiple-testing inflation. Log every issue with `./scripts/swarm audit` and resolve with evidence before proceeding.
 
+## Model Routing Policy
+
+- **Allowed providers only:** **Google (`antigravity`)** and **Claude (`claudeAgent`)**. Do **not** route tasks to Codex/OpenAI or any other provider.
+- **High-end models:** `antigravity` / `gemini-4-neon` (Gemini Neon) and `claudeAgent` / `claude-opus-5-6` (Claude Opus 5.6) for planning, research design, hard engineering, adversarial Skeptic/Reviewer-2 audits, and synthesis.
+- **Smaller/faster models:** Route smaller or bounded tasks at your discretion to lighter models from those two providers (e.g., `claude-sonnet-5-6`, `claude-haiku-5-5` on `claudeAgent`; `gemini-4-carbon`, `gemini-helium`, `gemini-4-hydrogen` on `antigravity`).
+- **Cross-provider independence:** Using a different provider/model family for Skeptic / Reviewer-2 verification (e.g., Claude Opus 5.6 auditing Gemini Neon work or vice versa) is encouraged.
+
 ## Freedom Over Method
 
 You choose the specific grammar-induction algorithms, representations (sequence, dot-bracket, RNA abstract shapes, dual coding+structure alphabets), and code architecture. Only the **intent, proof gates, and reproducibility rules** above are fixed.
