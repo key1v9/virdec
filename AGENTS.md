@@ -44,10 +44,9 @@ Before advancing out of `benchmark`, `discover`, or `falsify`, run an independen
 
 ## Model Routing Policy
 
-- **Allowed providers only:** **Google (`antigravity`)** and **Claude (`claudeAgent`)**. Do **not** route tasks to Codex/OpenAI or any other provider.
-- **High-end models:** `antigravity` / `gemini-4-neon` (Gemini Neon) and `claudeAgent` / `claude-opus-5-6` (Claude Opus 5.6) for planning, research design, hard engineering, adversarial Skeptic/Reviewer-2 audits, and synthesis.
-- **Smaller/faster models:** Route smaller or bounded tasks at your discretion to lighter models from those two providers (e.g., `claude-sonnet-5-6`, `claude-haiku-5-5` on `claudeAgent`; `gemini-4-carbon`, `gemini-helium`, `gemini-4-hydrogen` on `antigravity`).
-- **Cross-provider independence:** Using a different provider/model family for Skeptic / Reviewer-2 verification (e.g., Claude Opus 5.6 auditing Gemini Neon work or vice versa) is encouraged.
+- **Current active directive (user override, 2026-12-25):** Route delegated tasks to **GPT model families (`codex` provider: `gpt-6.3-astra`, `gpt-6.2-sol`, `gpt-6.1-terra`, `gpt-6-luna`)** going forward unless the user instructs otherwise.
+- **Other authorized providers (historical / fallback):** **Google (`antigravity`: `gemini-4-neon`, `gemini-4-carbon`, `gemini-helium`, `gemini-4-hydrogen`)** and **Claude (`claudeAgent`: `claude-opus-5-6`, `claude-sonnet-5-6`, `claude-haiku-5-5`)**.
+- **Cross-provider / fresh-context independence:** Skeptic / Reviewer-2 verification must always run in a fresh context without builder framing (cross-provider auditing is encouraged whenever permitted by the active directive).
 
 ## Freedom Over Method
 
