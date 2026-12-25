@@ -637,7 +637,14 @@ def induce_edit_grammar(
                 bits_saved = standalone_cost - merged_cost
                 if bits_saved > 1e-9 and (
                     e_cost < best_edit_cost - 1e-9
-                    or (abs(e_cost - best_edit_cost) <= 1e-9 and bits_saved > best_saved)
+                    or (
+                        abs(e_cost - best_edit_cost) <= 1e-9
+                        and (
+                            bits_saved > best_saved
+                            or (bits_saved == best_saved and best_tpl is not None
+                                and tpl.canonical_rhs < best_tpl.canonical_rhs)
+                        )
+                    )
                 ):
                     best_saved = bits_saved
                     best_tpl = tpl

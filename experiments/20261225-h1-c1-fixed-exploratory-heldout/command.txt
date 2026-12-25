@@ -1,0 +1,1 @@
+uv run python scripts/run_h1_benchmark.py --split held_out --allow-held-out --slug h1-c1-fixed-exploratory-heldout --n-bootstrap 1000 --locked-config experiments/20261225-h1-dev-full/outputs/locked_prereg_config.json --exploratory-post-audit

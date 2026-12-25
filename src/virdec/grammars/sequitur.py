@@ -20,6 +20,8 @@ from collections.abc import Sequence
 from dataclasses import dataclass, field
 from typing import Any
 
+from virdec.grammars._canonical import canonical_streams, restore_rows
+
 _LN2 = math.log(2.0)
 
 
@@ -137,6 +139,19 @@ class SequiturGrammar:
     @property
     def n_rules(self) -> int:
         return len(self.rules)
+
+    def feature_sequences(self) -> list[list[int]]:
+        """Identical streams may have different online parses. Use the shortest
+        observed parse (then canonical symbol order) for all copies in scoring.
+        Keep the actual start rule intact for lossless decompression and MDL.
+        """
+        keys = [tuple(row) for row in self.decompress_ids()]
+        best: dict[tuple[int, ...], list[int]] = {}
+        for key, row in zip(keys, self.start_sequences, strict=True):
+            prior = best.get(key)
+            if prior is None or (len(row), row) < (len(prior), prior):
+                best[key] = row
+        return [best[key] for key in keys]
 
     def expand_symbol(self, sym: int, _cache: dict[int, tuple[int, ...]] | None = None) -> tuple[int, ...]:
         """Recursively expand a symbol ID into its terminal token ID tuple."""
@@ -451,6 +466,7 @@ def induce_sequitur_grammar(
     Each input sequence is separated by a unique negative sentinel so rules never cross
     sequence boundaries. Returns a :class:`SequiturGrammar` with exact MDL bit accounting.
     """
+    sequences, order = canonical_streams(sequences)
     if vocab is None:
         seen: dict[str, int] = {}
         vocab_list: list[str] = []
@@ -586,7 +602,7 @@ def induce_sequitur_grammar(
     return SequiturGrammar(
         vocab=vocab_list,
         token_to_id=seen,
-        start_sequences=remapped_start,
+        start_sequences=restore_rows(remapped_start, order),
         rules=rules_info,
         total_raw_tokens=total_raw,
         raw_mdl_bits=raw_bits,

@@ -13,11 +13,15 @@ from __future__ import annotations
 
 import argparse
 import csv
+import hashlib
 import json
 import math
 import shlex
+import shutil
 import sys
+import tempfile
 import time
+from dataclasses import replace
 from pathlib import Path
 from typing import Any
 
@@ -25,10 +29,17 @@ import numpy as np
 
 from virdec.baselines import (
     blastn_log1p_similarity,
+    mfe_zscore_decoy_scores,
     run_all_baselines,
     run_all_decoy_baselines,
 )
-from virdec.benchmark.dataset import DEFAULT_SPLIT_JSON, load_split
+from virdec.benchmark.dataset import (
+    DEFAULT_CACHE_DIR,
+    DEFAULT_SPLIT_JSON,
+    BenchmarkDataset,
+    load_split,
+    verify_split_integrity,
+)
 from virdec.benchmark.metrics import (
     DEFAULT_BOOTSTRAP_SEED,
     PairwiseResult,
@@ -66,6 +77,8 @@ from virdec.grammars.virdec_decompiler import (
     select_composite_on_dev,
     seq_struct_boltzmann_sequitur_decompiler,
 )
+from virdec.representations.folding import FoldFeatures
+from virdec.tools import REPO_ROOT
 
 PRIMARY_BASELINE_KEYS: tuple[str, ...] = (
     "blastn_bitscore",
@@ -85,6 +98,63 @@ PRIMARY_BASELINE_KEYS: tuple[str, ...] = (
     "ncd_zstd_covar_tokens",
 )
 
+REGISTERED_METHODS = (
+    *PRIMARY_BASELINE_KEYS,
+    "Flat-Struct-Combined",
+    "Flat-Full-Combined",
+    "G1_raw_sequitur",
+    "G1_raw_repair",
+    "G1b_seq_paired_boltz3",
+    "G1b_seq_ctx_boltz5",
+    "G2_struct_repair_boltz",
+    "G2b_shape_repair",
+    "G3_tree_dag_ens",
+    "G3_tree_repair_ens",
+    "G3_tree_edit_ens",
+    "G4_edit_struct_boltz",
+    "G4_edit_both_boltz",
+    "G5_covar_repair_boltz",
+    "VirDec-Struct",
+    "VirDec-Full",
+    "BLASTn+Flat-Struct",
+    "BLASTn+VirDec-Struct",
+)
+
+GRAMMAR_SETTINGS = {
+    "G1b_seq_paired_boltz3": {
+        "alphabet": "paired",
+        "top_k": 3,
+        "low_complexity_filter": False,
+    },
+    "G1b_seq_ctx_boltz5": {
+        "alphabet": "context",
+        "top_k": 5,
+        "low_complexity_filter": False,
+    },
+    "G3_tree_edit_ens": {"ensemble": True, "ncd_weight": 0.35},
+    "G4_edit_both_boltz": {"stream": "both", "use_boltzmann": True, "max_edit_cost": 2.0},
+    "G5_covar_repair_boltz": {"use_boltzmann": True},
+}
+
+COMPOSITE_INPUTS = {
+    "Flat-Struct-Combined": (
+        "nspdk_ens_struct_only",
+        "struct_kmer_ens",
+        "ncd_zstd_covar_tokens",
+        "boltzmann_shapes_l5_3_1",
+    ),
+    "Flat-Full-Combined": ("kmer_k4_5_6", "nspdk_mfe_seq_struct", "struct_kmer_ens"),
+    "VirDec-Struct": ("G3_tree_edit_ens", "G4_edit_both_boltz", "G5_covar_repair_boltz"),
+    "VirDec-Full": (
+        "G1_raw_sequitur",
+        "G1b_seq_paired_boltz3",
+        "G1b_seq_ctx_boltz5",
+        "VirDec-Struct",
+    ),
+    "BLASTn+Flat-Struct": ("blastn_log1p", "Flat-Struct-Combined"),
+    "BLASTn+VirDec-Struct": ("blastn_log1p", "VirDec-Struct"),
+}
+
 BOOTSTRAP_STRATA: tuple[str, ...] = (
     "all_pairs",
     "id_55_95",
@@ -96,11 +166,11 @@ BOOTSTRAP_STRATA: tuple[str, ...] = (
 )
 
 WILCOXON_COMPARISONS: tuple[tuple[str, str, str], ...] = (
-    # Pure structure (zero raw sequence)
-    ("pure_structure", "VirDec-Struct", "nspdk_ens_struct_only"),
-    ("pure_structure", "VirDec-Struct", "struct_kmer_ens"),
-    ("pure_structure", "VirDec-Struct", "ncd_zstd_covar_tokens"),
-    ("pure_structure", "VirDec-Struct", "Flat-Struct-Combined"),
+    # Structure-enriched
+    ("structure_enriched", "VirDec-Struct", "nspdk_ens_struct_only"),
+    ("structure_enriched", "VirDec-Struct", "struct_kmer_ens"),
+    ("structure_enriched", "VirDec-Struct", "ncd_zstd_covar_tokens"),
+    ("structure_enriched", "VirDec-Struct", "Flat-Struct-Combined"),
     # Full multimodal (sequence + structure)
     ("full_multimodal", "VirDec-Full", "blastn_bitscore"),
     ("full_multimodal", "VirDec-Full", "kmer_k4"),
@@ -390,8 +460,7 @@ def _render_notes_markdown(
             "|---|---:|---:|---:|---:|---:|",
         ]
     )
-    for name in method_order:
-        cr = task1b[name]
+    for name, cr in task1b.items():
         ao = cr["agglomerative_overall"]
         at = cr["agglomerative_twilight"]
         lines.append(
@@ -436,54 +505,14 @@ def _render_notes_markdown(
     return "\n".join(lines) + "\n"
 
 
-def run_benchmark(
+def _grammar_matrices(
+    dataset: BenchmarkDataset,
+    folds: dict[str, FoldFeatures],
     *,
-    split: str = "dev",
-    allow_held_out: bool = False,
-    slug: str = "h1-dev-full",
-    n_bootstrap: int = 1000,
-    locked_config_path: Path | None = None,
-    n_workers: int = 8,
-    base_dir: Path = DEFAULT_EXPERIMENTS_DIR,
-    date_str: str | None = None,
-    command_str: str | None = None,
-) -> Path:
-    """Execute the full H1 benchmark pipeline and write an immutable experiment folder."""
-    if split == "held_out":
-        if not allow_held_out:
-            raise PermissionError(
-                "Refusing to run on 'held_out' without explicit --allow-held-out flag."
-            )
-        if locked_config_path is None:
-            raise PermissionError(
-                "Running on 'held_out' REQUIRES --locked-config <path/to/locked_prereg_config.json> "
-                "from a frozen dev run so zero hyperparameters or thresholds are tuned on held_out."
-            )
-
-    locked_cfg: dict[str, Any] | None = None
-    if locked_config_path is not None:
-        locked_cfg = json.loads(Path(locked_config_path).read_text(encoding="utf-8"))
-
-    t_start = time.perf_counter()
-    dataset = load_split(split=split, allow_held_out=allow_held_out)
-    folds = dataset.load_folds(n_workers=n_workers)
-    decoy_folds = dataset.load_decoy_folds(n_workers=n_workers)
+    full_only: bool = False,
+) -> tuple[dict[str, np.ndarray], dict[str, Any]]:
+    """Use identical feature extraction for the experiment and permutation checks."""
     seq_ids = dataset.seq_ids()
-
-    print(
-        f"[virdec] Loaded split={split!r}: {dataset.n_sequences} seqs, "
-        f"{dataset.n_families} families (SHA-256: {dataset.split_sha256[:12]}...)",
-        flush=True,
-    )
-
-    # 1. Compute all baseline similarity matrices
-    t0 = time.perf_counter()
-    all_base = run_all_baselines(dataset, folds, decoy_folds, n_workers=n_workers)
-    blastn_log1p = blastn_log1p_similarity(dataset)
-    print(f"[virdec] Computed baselines in {time.perf_counter() - t0:.2f}s", flush=True)
-
-    # 2. Compute all individual grammar prototype similarity matrices
-    t1 = time.perf_counter()
     grammar_mats: dict[str, np.ndarray] = {}
     grammar_meta: dict[str, dict[str, Any]] = {}
 
@@ -499,48 +528,209 @@ def run_benchmark(
         }
 
     _record_decompiler("G1_raw_sequitur", raw_sequitur_decompiler(dataset))
-    _record_decompiler("G1_raw_repair", raw_repair_decompiler(dataset))
     _record_decompiler(
         "G1b_seq_paired_boltz3",
         seq_struct_boltzmann_sequitur_decompiler(
-            dataset, folds, alphabet="paired", top_k=3, low_complexity_filter=False
+            dataset, folds, **GRAMMAR_SETTINGS["G1b_seq_paired_boltz3"]
         ),
     )
     _record_decompiler(
         "G1b_seq_ctx_boltz5",
         seq_struct_boltzmann_sequitur_decompiler(
-            dataset, folds, alphabet="context", top_k=5, low_complexity_filter=False
+            dataset, folds, **GRAMMAR_SETTINGS["G1b_seq_ctx_boltz5"]
         ),
     )
-    _record_decompiler(
-        "G2_struct_repair_boltz",
-        struct_repair_decompiler(dataset, folds, use_boltzmann=True),
-    )
-    _record_decompiler(
-        "G2b_shape_repair",
-        shape_repair_decompiler(dataset, folds, levels=(1, 3), use_boltzmann=True),
-    )
-    grammar_mats["G3_tree_dag_ens"] = tree_dag_similarity(
-        folds, view="topo", ensemble=True, seq_ids=seq_ids
-    )
-    grammar_mats["G3_tree_repair_ens"] = tree_repair_similarity(
-        folds, view="topo", ensemble=True, seq_ids=seq_ids
-    )
     grammar_mats["G3_tree_edit_ens"] = tree_edit_grammar_similarity(
-        folds, ensemble=True, seq_ids=seq_ids
-    )
-    _record_decompiler(
-        "G4_edit_struct_boltz",
-        edit_grammar_decompiler(dataset, folds, stream="structural", use_boltzmann=True),
+        folds, seq_ids=seq_ids, **GRAMMAR_SETTINGS["G3_tree_edit_ens"]
     )
     _record_decompiler(
         "G4_edit_both_boltz",
-        edit_grammar_decompiler(dataset, folds, stream="both", use_boltzmann=True),
+        edit_grammar_decompiler(dataset, folds, **GRAMMAR_SETTINGS["G4_edit_both_boltz"]),
     )
     _record_decompiler(
         "G5_covar_repair_boltz",
-        covar_repair_decompiler(dataset, folds, use_boltzmann=True),
+        covar_repair_decompiler(dataset, folds, **GRAMMAR_SETTINGS["G5_covar_repair_boltz"]),
     )
+    if not full_only:
+        _record_decompiler("G1_raw_repair", raw_repair_decompiler(dataset))
+        _record_decompiler(
+            "G2_struct_repair_boltz",
+            struct_repair_decompiler(dataset, folds, use_boltzmann=True),
+        )
+        _record_decompiler(
+            "G2b_shape_repair",
+            shape_repair_decompiler(dataset, folds, levels=(1, 3), use_boltzmann=True),
+        )
+        grammar_mats["G3_tree_dag_ens"] = tree_dag_similarity(
+            folds, view="topo", ensemble=True, seq_ids=seq_ids
+        )
+        grammar_mats["G3_tree_repair_ens"] = tree_repair_similarity(
+            folds, view="topo", ensemble=True, seq_ids=seq_ids
+        )
+        _record_decompiler(
+            "G4_edit_struct_boltz",
+            edit_grammar_decompiler(dataset, folds, stream="structural", use_boltzmann=True),
+        )
+    return grammar_mats, grammar_meta
+
+
+def _confound_baselines(dataset: BenchmarkDataset) -> dict[str, np.ndarray]:
+    """Untrained Task 1A diagnostics. ADR-0002 has no clustering cuts for these."""
+    lengths = np.array([r.length for r in dataset.sequences], dtype=float)
+    gc = np.array([r.gc_content for r in dataset.sequences])
+    length = 1 - np.abs(lengths[:, None] - lengths) / np.maximum(lengths[:, None], lengths)
+    gc_sim = 1 - np.abs(gc[:, None] - gc)
+    return {"length_only": length, "length_plus_gc": (length + gc_sim) / 2}
+
+
+def _validate_lock(lock: dict[str, Any]) -> None:
+    """Reject partial or incompatible specifications before opening the split."""
+    if not isinstance(lock, dict) or lock.get("source_split") != "dev":
+        raise ValueError("Expected a dev lock")
+    if lock.get("schema_version") != "1.0.0":
+        raise ValueError("Unsupported lock schema")
+    if lock.get("source_split_sha256") != verify_split_integrity():
+        raise ValueError("Locked split digest mismatch")
+    if lock.get("grammar_hyperparameters") != GRAMMAR_SETTINGS:
+        raise ValueError("Incompatible locked grammar settings")
+    try:
+        for name, expected in COMPOSITE_INPUTS.items():
+            spec = lock["composites"][name]
+            weights = spec["weights"]
+            if (
+                tuple(spec["components"]) != expected
+                or spec["mode"] not in ("raw", "zscore")
+                or len(weights) != len(expected)
+                or not all(math.isfinite(w) and w >= 0 for w in weights)
+                or sum(weights) <= 0
+            ):
+                raise ValueError(f"Invalid locked composite {name}")
+        for name in REGISTERED_METHODS:
+            thresholds = lock["clustering_thresholds"][name]
+            for field in (
+                "agglomerative_overall",
+                "agglomerative_twilight",
+                "connected_components_overall",
+                "connected_components_twilight",
+            ):
+                if not math.isfinite(thresholds[field]):
+                    raise ValueError(f"Invalid locked threshold {name}.{field}")
+    except (KeyError, TypeError) as exc:
+        raise ValueError(f"Incomplete or invalid locked config for {name}: {exc}") from exc
+
+
+def _check_full_permutations(
+    dataset: BenchmarkDataset,
+    folds: dict[str, FoldFeatures],
+    lock: dict[str, Any],
+    reference: np.ndarray,
+) -> dict[str, float]:
+    """Re-induce all six leaf channels. Never evaluate labels or select a permutation."""
+    diffs = {}
+    for seed in (101, 202):
+        perm = np.random.default_rng(seed).permutation(dataset.n_sequences)
+        shuffled = replace(dataset, sequences=[dataset.sequences[i] for i in perm])
+        pool, _ = _grammar_matrices(shuffled, folds, full_only=True)
+        for name in ("VirDec-Struct", "VirDec-Full"):
+            spec = lock["composites"][name]
+            pool[name] = build_composite_from_locked_spec(name, spec, pool).similarity_matrix
+        inv = perm.argsort()
+        restored = pool["VirDec-Full"][np.ix_(inv, inv)]
+        diff = float(np.max(np.abs(reference - restored)))
+        print(f"[virdec] VirDec-Full permutation {seed} max_abs_diff={diff}", flush=True)
+        if not diff < 1e-5:
+            raise ValueError(f"Permutation check failed at seed {seed}: {diff}")
+        diffs[str(seed)] = diff
+    return diffs
+
+
+def run_benchmark(
+    *,
+    split: str = "dev",
+    allow_held_out: bool = False,
+    slug: str = "h1-dev-full",
+    n_bootstrap: int = 1000,
+    locked_config_path: Path | None = None,
+    n_workers: int = 8,
+    base_dir: Path = DEFAULT_EXPERIMENTS_DIR,
+    date_str: str | None = None,
+    command_str: str | None = None,
+    diagnostic_cache: Path | None = None,
+) -> Path:
+    """Execute the full H1 benchmark pipeline and write an immutable experiment folder."""
+    if split == "held_out":
+        if not allow_held_out:
+            raise PermissionError(
+                "Refusing to run on 'held_out' without explicit --allow-held-out flag."
+            )
+        if locked_config_path is None:
+            raise PermissionError(
+                "Running on 'held_out' REQUIRES --locked-config <path/to/locked_prereg_config.json> "
+                "from a frozen dev run so zero hyperparameters or thresholds are tuned on held_out."
+            )
+
+    lock_bytes = None
+    locked_cfg: dict[str, Any] | None = None
+    if locked_config_path is not None:
+        lock_bytes = Path(locked_config_path).read_bytes()
+        locked_cfg = json.loads(lock_bytes)
+        _validate_lock(locked_cfg)
+
+    source_paths = [Path(__file__).resolve(), *sorted((REPO_ROOT / "src/virdec").rglob("*.py"))]
+    source_hashes = {
+        str(path.relative_to(REPO_ROOT)): hashlib.sha256(path.read_bytes()).hexdigest()
+        for path in source_paths
+    }
+    t_start = time.perf_counter()
+    diagnostic = diagnostic_cache is not None
+    if diagnostic and (split != "held_out" or locked_cfg is None):
+        raise ValueError("Post-audit diagnostic requires locked held_out")
+    cache_dir = diagnostic_cache or DEFAULT_CACHE_DIR
+    cache_inputs = {}
+    if diagnostic:
+        if hashlib.sha256(lock_bytes).hexdigest() != (
+            "bfb2afd0b1b1647b7076c709a6e6eb8b7baca0eb5205ab970e5c31ce3a44054d"
+        ):
+            raise ValueError("Post-audit diagnostic requires the original ADR-0002 lock")
+        for path in DEFAULT_CACHE_DIR.glob("held_out_*"):
+            copy = Path(shutil.copy2(path, cache_dir))
+            cache_inputs[path.name] = (
+                copy.stat().st_mtime_ns,
+                hashlib.sha256(copy.read_bytes()).hexdigest(),
+            )
+
+    dataset = load_split(split=split, allow_held_out=allow_held_out, cache_dir=cache_dir)
+    fold_start = time.perf_counter()
+    folds = dataset.load_folds(n_workers=n_workers)
+    decoy_folds = dataset.load_decoy_folds(n_workers=n_workers)
+    seq_ids = dataset.seq_ids()
+    timings = {"folds_and_decoys_sec": time.perf_counter() - fold_start}
+    if diagnostic:
+        z_start = time.perf_counter()
+        mfe_zscore_decoy_scores(dataset, n_workers=n_workers)
+        timings["mfe_zscores_sec"] = time.perf_counter() - z_start
+        if cache_inputs != {
+            p.name: (p.stat().st_mtime_ns, hashlib.sha256(p.read_bytes()).hexdigest())
+            for p in cache_dir.glob("held_out_*")
+        }:
+            raise ValueError("Diagnostic requires warm caches")
+        print(f"[virdec] Warm cache reload {timings}", flush=True)
+
+    print(
+        f"[virdec] Loaded split={split!r}: {dataset.n_sequences} seqs, "
+        f"{dataset.n_families} families (SHA-256: {dataset.split_sha256[:12]}...)",
+        flush=True,
+    )
+
+    # 1. Compute all baseline similarity matrices
+    t0 = time.perf_counter()
+    all_base = run_all_baselines(dataset, folds, decoy_folds, n_workers=n_workers)
+    blastn_log1p = blastn_log1p_similarity(dataset)
+    print(f"[virdec] Computed baselines in {time.perf_counter() - t0:.2f}s", flush=True)
+
+    # 2. Compute all individual grammar prototype similarity matrices
+    t1 = time.perf_counter()
+    grammar_mats, grammar_meta = _grammar_matrices(dataset, folds)
     print(f"[virdec] Computed grammar prototypes in {time.perf_counter() - t1:.2f}s", flush=True)
 
     # 3. Build composite VirDec & fair Flat combined comparators
@@ -554,26 +744,14 @@ def run_benchmark(
 
     if locked_cfg is not None:
         comp_specs = locked_cfg["composites"]
-        for cname in (
-            "Flat-Struct-Combined",
-            "Flat-Full-Combined",
-            "VirDec-Struct",
-            "VirDec-Full",
-            "BLASTn+Flat-Struct",
-            "BLASTn+VirDec-Struct",
-        ):
+        for cname in COMPOSITE_INPUTS:
             res_c = build_composite_from_locked_spec(cname, comp_specs[cname], pool)
             composites[cname] = res_c
             pool[cname] = res_c.similarity_matrix
     else:
         composites["Flat-Struct-Combined"] = select_composite_on_dev(
             "Flat-Struct-Combined",
-            (
-                "nspdk_ens_struct_only",
-                "struct_kmer_ens",
-                "ncd_zstd_covar_tokens",
-                "boltzmann_shapes_l5_3_1",
-            ),
+            COMPOSITE_INPUTS["Flat-Struct-Combined"],
             pool,
             dataset,
             weight_grid=DEFAULT_FLAT_STRUCT_4WAY_GRID,
@@ -583,7 +761,7 @@ def run_benchmark(
 
         composites["Flat-Full-Combined"] = select_composite_on_dev(
             "Flat-Full-Combined",
-            ("kmer_k4_5_6", "nspdk_mfe_seq_struct", "struct_kmer_ens"),
+            COMPOSITE_INPUTS["Flat-Full-Combined"],
             pool,
             dataset,
             weight_grid=DEFAULT_3WAY_GRID,
@@ -593,7 +771,7 @@ def run_benchmark(
 
         composites["VirDec-Struct"] = select_composite_on_dev(
             "VirDec-Struct",
-            ("G3_tree_edit_ens", "G4_edit_both_boltz", "G5_covar_repair_boltz"),
+            COMPOSITE_INPUTS["VirDec-Struct"],
             pool,
             dataset,
             weight_grid=DEFAULT_3WAY_GRID,
@@ -603,12 +781,7 @@ def run_benchmark(
 
         composites["VirDec-Full"] = select_composite_on_dev(
             "VirDec-Full",
-            (
-                "G1_raw_sequitur",
-                "G1b_seq_paired_boltz3",
-                "G1b_seq_ctx_boltz5",
-                "VirDec-Struct",
-            ),
+            COMPOSITE_INPUTS["VirDec-Full"],
             pool,
             dataset,
             weight_grid=DEFAULT_VIRDEC_FULL_GRID,
@@ -618,7 +791,7 @@ def run_benchmark(
 
         composites["BLASTn+Flat-Struct"] = select_composite_on_dev(
             "BLASTn+Flat-Struct",
-            ("blastn_log1p", "Flat-Struct-Combined"),
+            COMPOSITE_INPUTS["BLASTn+Flat-Struct"],
             pool,
             dataset,
             weight_grid=DEFAULT_BLAST_RESCUE_GRID,
@@ -628,7 +801,7 @@ def run_benchmark(
 
         composites["BLASTn+VirDec-Struct"] = select_composite_on_dev(
             "BLASTn+VirDec-Struct",
-            ("blastn_log1p", "VirDec-Struct"),
+            COMPOSITE_INPUTS["BLASTn+VirDec-Struct"],
             pool,
             dataset,
             weight_grid=DEFAULT_BLAST_RESCUE_GRID,
@@ -639,28 +812,12 @@ def run_benchmark(
     print(f"[virdec] Built composites in {time.perf_counter() - t2:.2f}s", flush=True)
 
     # Assemble ordered evaluation registry
-    method_order: list[str] = [
-        *PRIMARY_BASELINE_KEYS,
-        "Flat-Struct-Combined",
-        "Flat-Full-Combined",
-        "G1_raw_sequitur",
-        "G1_raw_repair",
-        "G1b_seq_paired_boltz3",
-        "G1b_seq_ctx_boltz5",
-        "G2_struct_repair_boltz",
-        "G2b_shape_repair",
-        "G3_tree_dag_ens",
-        "G3_tree_repair_ens",
-        "G3_tree_edit_ens",
-        "G4_edit_struct_boltz",
-        "G4_edit_both_boltz",
-        "G5_covar_repair_boltz",
-        "VirDec-Struct",
-        "VirDec-Full",
-        "BLASTn+Flat-Struct",
-        "BLASTn+VirDec-Struct",
-    ]
+    confounds = _confound_baselines(dataset)
+    pool.update(confounds)
+    method_order = [*REGISTERED_METHODS, *confounds]
     categories: dict[str, str] = {}
+    for k in confounds:
+        categories[k] = "confound_only"
     for k in PRIMARY_BASELINE_KEYS:
         categories[k] = "baseline"
     categories["Flat-Struct-Combined"] = "baseline_combined"
@@ -671,6 +828,10 @@ def run_benchmark(
     categories["VirDec-Full"] = "virdec_composite"
     categories["BLASTn+Flat-Struct"] = "blast_rescue"
     categories["BLASTn+VirDec-Struct"] = "blast_rescue"
+
+    permutation_diffs = {}
+    if diagnostic:
+        permutation_diffs = _check_full_permutations(dataset, folds, locked_cfg, pool["VirDec-Full"])
 
     # 4. Task 1A evaluation with family-level bootstrap CIs
     t3 = time.perf_counter()
@@ -715,13 +876,33 @@ def run_benchmark(
         ),
     }
 
+    # W4 sensitivity: each atomic split component contributes one mean family MAP
+    # difference. This is descriptive and separate from the preregistered tests.
+    component_tests = []
+    if diagnostic:
+        from scipy.stats import false_discovery_control, wilcoxon
+
+        for _, a, b in WILCOXON_COMPARISONS:
+            by_component: dict[str, list[float]] = {}
+            for acc, row in task1a_results[a].per_family_metrics.items():
+                if "map_lt55" in row:
+                    other = task1a_results[b].per_family_metrics[acc]["map_lt55"]
+                    component = dataset.families[acc].component_id
+                    by_component.setdefault(component, []).append(row["map_lt55"] - other)
+            means = {key: float(np.mean(vals)) for key, vals in by_component.items()}
+            p = float(wilcoxon(list(means.values())).pvalue)
+            component_tests.append({"method_a": a, "method_b": b, "mean_diffs": means, "p": p})
+        adjusted = false_discovery_control([row["p"] for row in component_tests])
+        for row, q in zip(component_tests, adjusted, strict=True):
+            row["bh_fdr"] = float(q)
+
     # 6. Task 1B clustering (sweep on dev, frozen thresholds if locked_cfg provided)
     t4 = time.perf_counter()
     task1b_results: dict[str, dict[str, Any]] = {}
     locked_clustering_thresholds: dict[str, dict[str, float]] = {}
 
-    for name in method_order:
-        if locked_cfg is not None and name in locked_cfg.get("clustering_thresholds", {}):
+    for name in REGISTERED_METHODS:
+        if locked_cfg is not None:
             th = locked_cfg["clustering_thresholds"][name]
             cr_dict = evaluate_clustering_fixed_thresholds(
                 pool[name],
@@ -814,7 +995,7 @@ def run_benchmark(
     print(f"[virdec] Completed low-complexity repeat audit in {time.perf_counter() - t6:.2f}s", flush=True)
 
     # 9. Build frozen pre-registration config
-    locked_prereg = {
+    locked_prereg = locked_cfg if locked_cfg is not None else {
         "schema_version": "1.0.0",
         "source_split": split,
         "source_split_sha256": dataset.split_sha256,
@@ -831,21 +1012,7 @@ def run_benchmark(
             for cname, comp in composites.items()
         },
         "clustering_thresholds": locked_clustering_thresholds,
-        "grammar_hyperparameters": {
-            "G1b_seq_paired_boltz3": {
-                "alphabet": "paired",
-                "top_k": 3,
-                "low_complexity_filter": False,
-            },
-            "G1b_seq_ctx_boltz5": {
-                "alphabet": "context",
-                "top_k": 5,
-                "low_complexity_filter": False,
-            },
-            "G3_tree_edit_ens": {"ensemble": True, "ncd_weight": 0.35},
-            "G4_edit_both_boltz": {"stream": "both", "use_boltzmann": True, "max_edit_cost": 2.0},
-            "G5_covar_repair_boltz": {"use_boltzmann": True},
-        },
+        "grammar_hyperparameters": GRAMMAR_SETTINGS,
     }
 
     # 10. Persist immutable experiment directory
@@ -860,6 +1027,12 @@ def run_benchmark(
             "locked_config": str(locked_config_path) if locked_config_path else None,
             "split_json": str(DEFAULT_SPLIT_JSON),
             "n_methods": len(method_order),
+            "evaluated_split": split,
+            "input_locked_config_sha256": hashlib.sha256(lock_bytes).hexdigest() if lock_bytes else None,
+            "bootstrap_seed": DEFAULT_BOOTSTRAP_SEED,
+            "exploratory_post_audit": diagnostic,
+            "cache_sha256": {name: val[1] for name, val in cache_inputs.items()},
+            "source_sha256": source_hashes,
         },
         command=cmd_final,
         split=split,
@@ -873,14 +1046,18 @@ def run_benchmark(
     f1a, r1a = _build_task1a_rows(method_order, categories, task1a_results)
     _write_csv(out_dir / "task1a_table.csv", f1a, r1a)
 
-    f1b, r1b = _build_task1b_rows(method_order, categories, task1b_results)
+    f1b, r1b = _build_task1b_rows(list(REGISTERED_METHODS), categories, task1b_results)
     _write_csv(out_dir / "task1b_table.csv", f1b, r1b)
 
     f1c, r1c = _build_task1c_rows(task1c_evals)
     _write_csv(out_dir / "task1c_table.csv", f1c, r1c)
 
     exp_run.save_json("outputs/wilcoxon_tests.json", wilcoxon_report)
-    exp_run.save_json("outputs/locked_prereg_config.json", locked_prereg)
+    if lock_bytes is None:
+        exp_run.save_json("outputs/locked_prereg_config.json", locked_prereg)
+    else:
+        with (out_dir / "locked_prereg_config.json").open("xb") as out:
+            out.write(lock_bytes)
     exp_run.save_json("outputs/low_complexity_audit.json", lc_audit)
 
     metrics_payload: dict[str, Any] = {
@@ -917,6 +1094,9 @@ def run_benchmark(
             for cname, comp in composites.items()
         },
         "grammar_metadata": grammar_meta,
+        "component_map_lt55_sensitivity": component_tests,
+        "input_timings": timings,
+        "virdec_full_permutation_max_abs_diff": permutation_diffs,
     }
     exp_run.save_metrics(metrics_payload)
 
@@ -937,6 +1117,12 @@ def run_benchmark(
         composites=composites,
         total_runtime_sec=total_runtime,
     )
+    if diagnostic:
+        notes_md = (
+            "**EXPLORATORY POST-AUDIT DIAGNOSTIC (NOT A NEW BLIND CONFIRMATORY RUN)**\n\n"
+            "The holdout was previously evaluated. Length and length plus GC are retrieval-only "
+            "controls without registered clustering thresholds.\n\n" + notes_md
+        )
     exp_run.save_notes(notes_md)
 
     print(f"[virdec] Saved immutable experiment run to: {exp_run.run_dir}", flush=True)
@@ -981,19 +1167,26 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         default=8,
         help="Worker processes for parallel folding/NSPDK/NCD (default: 8).",
     )
+    parser.add_argument("--exploratory-post-audit", action="store_true",
+                        help="Replay using isolated warm cache copies and check two row permutations.")
     return parser.parse_args(argv)
 
 
 def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
-    run_benchmark(
-        split=args.split,
-        allow_held_out=bool(args.allow_held_out),
-        slug=args.slug,
-        n_bootstrap=int(args.n_bootstrap),
-        locked_config_path=args.locked_config,
-        n_workers=int(args.n_workers),
-    )
+    kwargs = {
+        "split": args.split,
+        "allow_held_out": bool(args.allow_held_out),
+        "slug": args.slug,
+        "n_bootstrap": int(args.n_bootstrap),
+        "locked_config_path": args.locked_config,
+        "n_workers": int(args.n_workers),
+    }
+    if args.exploratory_post_audit:
+        with tempfile.TemporaryDirectory(prefix="virdec-audit-") as tmp:
+            run_benchmark(**kwargs, diagnostic_cache=Path(tmp))
+    else:
+        run_benchmark(**kwargs)
     return 0
 
 

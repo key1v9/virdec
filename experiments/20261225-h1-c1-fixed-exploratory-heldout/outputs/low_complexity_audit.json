@@ -1,0 +1,945 @@
+{
+  "split": "held_out",
+  "n_sequences": 745,
+  "top_k": 100,
+  "grammars": {
+    "raw_sequitur": {
+      "n_rules_total": 4340,
+      "top_k": 100,
+      "all_rules_lc_frac": 0.080645,
+      "all_rules_strict_ent_lt1_frac": 0.082949,
+      "top_k_by_count_lc_frac": 0.21,
+      "top_k_by_count_strict_ent_lt1_frac": 0.43,
+      "top_k_by_weight_lc_frac": 0.0,
+      "top_k_by_weight_strict_ent_lt1_frac": 0.0,
+      "top10_by_count": [
+        {
+          "rule_id": 475,
+          "count": 190,
+          "df": 311,
+          "weight": 4.0201,
+          "expanded_len": 3,
+          "entropy_bits": 0.0,
+          "is_lc": true,
+          "strict_ent_lt1": true,
+          "rule_str": "AAA"
+        },
+        {
+          "rule_id": 494,
+          "count": 164,
+          "df": 307,
+          "weight": 4.0478,
+          "expanded_len": 3,
+          "entropy_bits": 0.9183,
+          "is_lc": false,
+          "strict_ent_lt1": true,
+          "rule_str": "ACC"
+        },
+        {
+          "rule_id": 1545,
+          "count": 159,
+          "df": 230,
+          "weight": 4.6657,
+          "expanded_len": 3,
+          "entropy_bits": 0.9183,
+          "is_lc": false,
+          "strict_ent_lt1": true,
+          "rule_str": "AGA"
+        },
+        {
+          "rule_id": 1690,
+          "count": 158,
+          "df": 240,
+          "weight": 4.5746,
+          "expanded_len": 3,
+          "entropy_bits": 0.9183,
+          "is_lc": false,
+          "strict_ent_lt1": true,
+          "rule_str": "GUU"
+        },
+        {
+          "rule_id": 175,
+          "count": 157,
+          "df": 389,
+          "weight": 3.5408,
+          "expanded_len": 3,
+          "entropy_bits": 0.9183,
+          "is_lc": false,
+          "strict_ent_lt1": true,
+          "rule_str": "GUG"
+        },
+        {
+          "rule_id": 899,
+          "count": 154,
+          "df": 251,
+          "weight": 4.4788,
+          "expanded_len": 3,
+          "entropy_bits": 0.9183,
+          "is_lc": false,
+          "strict_ent_lt1": true,
+          "rule_str": "AUU"
+        },
+        {
+          "rule_id": 39,
+          "count": 154,
+          "df": 294,
+          "weight": 4.1404,
+          "expanded_len": 3,
+          "entropy_bits": 1.585,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "UGA"
+        },
+        {
+          "rule_id": 415,
+          "count": 152,
+          "df": 298,
+          "weight": 4.1115,
+          "expanded_len": 3,
+          "entropy_bits": 0.9183,
+          "is_lc": false,
+          "strict_ent_lt1": true,
+          "rule_str": "AGG"
+        },
+        {
+          "rule_id": 147,
+          "count": 152,
+          "df": 365,
+          "weight": 3.6772,
+          "expanded_len": 3,
+          "entropy_bits": 1.585,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "GUA"
+        },
+        {
+          "rule_id": 185,
+          "count": 148,
+          "df": 297,
+          "weight": 4.1187,
+          "expanded_len": 3,
+          "entropy_bits": 0.9183,
+          "is_lc": false,
+          "strict_ent_lt1": true,
+          "rule_str": "CCA"
+        }
+      ],
+      "top10_by_weight": [
+        {
+          "rule_id": 2702,
+          "count": 2,
+          "df": 2,
+          "weight": 61.1121,
+          "expanded_len": 115,
+          "entropy_bits": 1.9722,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "ACUCGUCCCUCUUCUGCAGACUGCUUACGGUUUCGUCCGUGUUGCAGU"
+        },
+        {
+          "rule_id": 2564,
+          "count": 2,
+          "df": 2,
+          "weight": 60.5068,
+          "expanded_len": 133,
+          "entropy_bits": 1.934,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "UGACAGAGAAGCCCAAAAGGCAACACAGAACGGUAUGUGCGGAUCUUG"
+        },
+        {
+          "rule_id": 2560,
+          "count": 2,
+          "df": 2,
+          "weight": 58.8308,
+          "expanded_len": 116,
+          "entropy_bits": 1.9944,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "UGUUUUGACAAAUAUAUCGUAUAACUCGGUGCACUAAAGGGUUGUCAA"
+        },
+        {
+          "rule_id": 2970,
+          "count": 2,
+          "df": 2,
+          "weight": 58.5446,
+          "expanded_len": 94,
+          "entropy_bits": 1.9458,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "GGGAGAGCUGCCUAUAUGGAAGAGCCCUAAUGUGUAAAAUUAAUUUUA"
+        },
+        {
+          "rule_id": 3797,
+          "count": 2,
+          "df": 2,
+          "weight": 58.4825,
+          "expanded_len": 71,
+          "entropy_bits": 1.9496,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "UGGUGACAGGCUAAGGAUGCCCUUCAGGUACCCCGAGGUAACACGCGA"
+        },
+        {
+          "rule_id": 2133,
+          "count": 2,
+          "df": 2,
+          "weight": 56.4276,
+          "expanded_len": 55,
+          "entropy_bits": 1.9488,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "AUGCCCUUCAGGUACCCCGAGGUAACACGCGACACUCGGGAUCUGAGA"
+        },
+        {
+          "rule_id": 3070,
+          "count": 2,
+          "df": 2,
+          "weight": 56.2757,
+          "expanded_len": 68,
+          "entropy_bits": 1.9561,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "UCGUCGCAUCAUAGACCGCCAGUAGACCUGGGAGCAGAUUCACCGCCG"
+        },
+        {
+          "rule_id": 961,
+          "count": 2,
+          "df": 2,
+          "weight": 54.5558,
+          "expanded_len": 48,
+          "entropy_bits": 1.9566,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "UCGUAACGCGCAAGUCCGUGGCGGAACCGACUACUUUGGGUGUCCGUG"
+        },
+        {
+          "rule_id": 2355,
+          "count": 2,
+          "df": 2,
+          "weight": 54.4396,
+          "expanded_len": 81,
+          "entropy_bits": 1.9864,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "AAGAGAAUGAAUCCUAUGUCGGCGCUCGGUGGUAACCCCUCGCGAGAA"
+        },
+        {
+          "rule_id": 776,
+          "count": 2,
+          "df": 2,
+          "weight": 54.0324,
+          "expanded_len": 51,
+          "entropy_bits": 1.9604,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "AUGCCCUUCAGGUACCCCGAGGUAACACGCGACACUCGGGAUCUGAGA"
+        }
+      ],
+      "top_weight_prefix48_run_ge4": 53
+    },
+    "struct_repair": {
+      "n_rules_total": 8336,
+      "top_k": 100,
+      "all_rules_lc_frac": 0.004918,
+      "all_rules_strict_ent_lt1_frac": 0.004918,
+      "top_k_by_count_lc_frac": 0.04,
+      "top_k_by_count_strict_ent_lt1_frac": 0.04,
+      "top_k_by_weight_lc_frac": 0.0,
+      "top_k_by_weight_strict_ent_lt1_frac": 0.0,
+      "top10_by_count": [
+        {
+          "rule_id": 31,
+          "count": 12611,
+          "df": 562,
+          "weight": 21.2326,
+          "expanded_len": 3,
+          "entropy_bits": 1.585,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "S2 H2 s2"
+        },
+        {
+          "rule_id": 30,
+          "count": 12611,
+          "df": 562,
+          "weight": 16.2205,
+          "expanded_len": 2,
+          "entropy_bits": 1.0,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "S2 H2"
+        },
+        {
+          "rule_id": 33,
+          "count": 10280,
+          "df": 493,
+          "weight": 23.0403,
+          "expanded_len": 3,
+          "entropy_bits": 1.585,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "S3 H2 s3"
+        },
+        {
+          "rule_id": 32,
+          "count": 10280,
+          "df": 493,
+          "weight": 18.437,
+          "expanded_len": 2,
+          "entropy_bits": 1.0,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "S3 H2"
+        },
+        {
+          "rule_id": 34,
+          "count": 9492,
+          "df": 639,
+          "weight": 11.7973,
+          "expanded_len": 2,
+          "entropy_bits": 1.0,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "I1 S1"
+        },
+        {
+          "rule_id": 35,
+          "count": 9464,
+          "df": 641,
+          "weight": 13.146,
+          "expanded_len": 2,
+          "entropy_bits": 1.0,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "s1 I1"
+        },
+        {
+          "rule_id": 36,
+          "count": 7228,
+          "df": 599,
+          "weight": 12.2885,
+          "expanded_len": 2,
+          "entropy_bits": 1.0,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "I2 S1"
+        },
+        {
+          "rule_id": 37,
+          "count": 7018,
+          "df": 489,
+          "weight": 11.7351,
+          "expanded_len": 2,
+          "entropy_bits": 1.0,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "I2 s3"
+        },
+        {
+          "rule_id": 38,
+          "count": 6648,
+          "df": 514,
+          "weight": 11.1709,
+          "expanded_len": 2,
+          "entropy_bits": 1.0,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "I2 S2"
+        },
+        {
+          "rule_id": 39,
+          "count": 6591,
+          "df": 506,
+          "weight": 14.1471,
+          "expanded_len": 2,
+          "entropy_bits": 1.0,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "I1 S2"
+        }
+      ],
+      "top10_by_weight": [
+        {
+          "rule_id": 631,
+          "count": 75,
+          "df": 5,
+          "weight": 80.2902,
+          "expanded_len": 14,
+          "entropy_bits": 2.9502,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "S4 I1 S1 B1 S2 I1 S2 H2 s2 I1 s2 s1"
+        },
+        {
+          "rule_id": 615,
+          "count": 77,
+          "df": 5,
+          "weight": 77.6952,
+          "expanded_len": 11,
+          "entropy_bits": 2.6635,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "B1 S2 I1 S2 H2 s2 I1 s2 s1 I1 s4"
+        },
+        {
+          "rule_id": 1454,
+          "count": 28,
+          "df": 5,
+          "weight": 73.7345,
+          "expanded_len": 22,
+          "entropy_bits": 3.5726,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "S3 H2 s3 M1 S2 H3 s2 M4 S4 I1 S1 B1"
+        },
+        {
+          "rule_id": 812,
+          "count": 57,
+          "df": 4,
+          "weight": 73.6044,
+          "expanded_len": 12,
+          "entropy_bits": 2.585,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "S4 I2 S1 I2 S1 H2 s1 I2 s1 I2 s4 B1"
+        },
+        {
+          "rule_id": 1161,
+          "count": 36,
+          "df": 4,
+          "weight": 71.3399,
+          "expanded_len": 16,
+          "entropy_bits": 3.0306,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "B1 s3 M3 S2 S3 H3 s3 B1 s2 M2 S3 S2"
+        },
+        {
+          "rule_id": 297,
+          "count": 210,
+          "df": 15,
+          "weight": 71.2885,
+          "expanded_len": 13,
+          "entropy_bits": 2.8731,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "B3 S3 H2 s3 s3 S2 H2 s2 M2 S2 H2 s2"
+        },
+        {
+          "rule_id": 791,
+          "count": 59,
+          "df": 5,
+          "weight": 70.9908,
+          "expanded_len": 12,
+          "entropy_bits": 2.9183,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "S3 H3 s3 B1 s2 M2 S3 S2 H2 s2 B1 s3"
+        },
+        {
+          "rule_id": 1224,
+          "count": 34,
+          "df": 4,
+          "weight": 69.9763,
+          "expanded_len": 19,
+          "entropy_bits": 3.2158,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "B2 S3 I1 S3 I1 S2 S1 I1 S1 H2 s1 I1"
+        },
+        {
+          "rule_id": 1095,
+          "count": 39,
+          "df": 3,
+          "weight": 69.62,
+          "expanded_len": 9,
+          "entropy_bits": 3.1699,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "I3 S4 M1 S1 B1 S2 H2 s2 s1"
+        },
+        {
+          "rule_id": 1620,
+          "count": 25,
+          "df": 2,
+          "weight": 69.2165,
+          "expanded_len": 12,
+          "entropy_bits": 2.585,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "I2 S2 I2 S2 H2 s2 I2 s2 I2 s1 I1 s3"
+        }
+      ]
+    },
+    "edit_grammar": {
+      "n_rules_total": 1728,
+      "top_k": 100,
+      "all_rules_lc_frac": 0.003472,
+      "all_rules_strict_ent_lt1_frac": 0.003472,
+      "top_k_by_count_lc_frac": 0.04,
+      "top_k_by_count_strict_ent_lt1_frac": 0.04,
+      "top_k_by_weight_lc_frac": 0.01,
+      "top_k_by_weight_strict_ent_lt1_frac": 0.01,
+      "top10_by_count": [
+        {
+          "rule_id": 718,
+          "count": 77067,
+          "df": 42,
+          "weight": 17.254,
+          "expanded_len": 3,
+          "entropy_bits": 1.585,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "SHs: S2 H2 s2"
+        },
+        {
+          "rule_id": 706,
+          "count": 62240,
+          "df": 16,
+          "weight": 13.615,
+          "expanded_len": 2,
+          "entropy_bits": 1.0,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "S: I1 S1"
+        },
+        {
+          "rule_id": 1165,
+          "count": 59854,
+          "df": 36,
+          "weight": 12.7682,
+          "expanded_len": 2,
+          "entropy_bits": 1.0,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "s: I2 s3"
+        },
+        {
+          "rule_id": 1164,
+          "count": 48065,
+          "df": 15,
+          "weight": 13.6039,
+          "expanded_len": 2,
+          "entropy_bits": 1.0,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "s: s1 I1"
+        },
+        {
+          "rule_id": 707,
+          "count": 42017,
+          "df": 34,
+          "weight": 13.9922,
+          "expanded_len": 3,
+          "entropy_bits": 0.9183,
+          "is_lc": true,
+          "strict_ent_lt1": true,
+          "rule_str": "S: S2 I2 S2"
+        },
+        {
+          "rule_id": 710,
+          "count": 33114,
+          "df": 24,
+          "weight": 14.4726,
+          "expanded_len": 2,
+          "entropy_bits": 1.0,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "SH: S2 H2"
+        },
+        {
+          "rule_id": 460,
+          "count": 24245,
+          "df": 55,
+          "weight": 12.2111,
+          "expanded_len": 2,
+          "entropy_bits": 1.0,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "MS: M2 S3"
+        },
+        {
+          "rule_id": 160,
+          "count": 22404,
+          "df": 42,
+          "weight": 12.358,
+          "expanded_len": 2,
+          "entropy_bits": 1.0,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "Hs: H2 s4"
+        },
+        {
+          "rule_id": 159,
+          "count": 21106,
+          "df": 15,
+          "weight": 12.9372,
+          "expanded_len": 2,
+          "entropy_bits": 1.0,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "Hs: H2 s1"
+        },
+        {
+          "rule_id": 1300,
+          "count": 20963,
+          "df": 51,
+          "weight": 13.1629,
+          "expanded_len": 3,
+          "entropy_bits": 1.585,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "sMS: s2 M2 S2"
+        }
+      ],
+      "top10_by_weight": [
+        {
+          "rule_id": 726,
+          "count": 222,
+          "df": 1,
+          "weight": 17.7294,
+          "expanded_len": 11,
+          "entropy_bits": 2.4131,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "SHs: I2 S3 S3 H2 s3 B3 s3 I2 s1 I2 s3"
+        },
+        {
+          "rule_id": 718,
+          "count": 77067,
+          "df": 42,
+          "weight": 17.254,
+          "expanded_len": 3,
+          "entropy_bits": 1.585,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "SHs: S2 H2 s2"
+        },
+        {
+          "rule_id": 861,
+          "count": 1565,
+          "df": 22,
+          "weight": 16.8647,
+          "expanded_len": 7,
+          "entropy_bits": 1.9502,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "SHsMSHs: S2 H2 s2 M2 S2 H2 s2"
+        },
+        {
+          "rule_id": 1633,
+          "count": 549,
+          "df": 13,
+          "weight": 16.3975,
+          "expanded_len": 7,
+          "entropy_bits": 2.2359,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "sSHsMSH: s3 S2 H2 s2 M2 S2 H2"
+        },
+        {
+          "rule_id": 720,
+          "count": 2605,
+          "df": 5,
+          "weight": 16.3468,
+          "expanded_len": 7,
+          "entropy_bits": 2.5216,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "SHs: S1 I1 S3 H2 s3 I1 s1"
+        },
+        {
+          "rule_id": 724,
+          "count": 770,
+          "df": 2,
+          "weight": 16.1505,
+          "expanded_len": 7,
+          "entropy_bits": 2.2359,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "SHs: I2 S3 S3 H2 s3 B3 s3"
+        },
+        {
+          "rule_id": 722,
+          "count": 786,
+          "df": 2,
+          "weight": 16.1382,
+          "expanded_len": 7,
+          "entropy_bits": 2.5216,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "SHs: S3 I1 S1 H2 s1 I1 s3"
+        },
+        {
+          "rule_id": 250,
+          "count": 1764,
+          "df": 30,
+          "weight": 16.0437,
+          "expanded_len": 6,
+          "entropy_bits": 1.9183,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "HsMSHs: H2 s2 M2 S2 H2 s2"
+        },
+        {
+          "rule_id": 853,
+          "count": 1290,
+          "df": 25,
+          "weight": 16.005,
+          "expanded_len": 6,
+          "entropy_bits": 1.9183,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "SHsMSH: S2 H2 s2 M2 S2 H2"
+        },
+        {
+          "rule_id": 959,
+          "count": 346,
+          "df": 2,
+          "weight": 15.8625,
+          "expanded_len": 7,
+          "entropy_bits": 2.2359,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "SHsS: S3 B3 S3 H2 s3 s3 S2"
+        }
+      ]
+    },
+    "tree_repair": {
+      "n_rules_total": 4230,
+      "top_k": 100,
+      "all_rules_lc_frac": 0.003546,
+      "all_rules_strict_ent_lt1_frac": 0.003546,
+      "top_k_by_count_lc_frac": 0.04,
+      "top_k_by_count_strict_ent_lt1_frac": 0.04,
+      "top_k_by_weight_lc_frac": 0.0,
+      "top_k_by_weight_strict_ent_lt1_frac": 0.0,
+      "top10_by_count": [
+        {
+          "rule_id": 55,
+          "count": 8993,
+          "df": 496,
+          "weight": 2.3094,
+          "expanded_len": 2,
+          "entropy_bits": 1.0,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "STEM:2(HAIRPIN:2)"
+        },
+        {
+          "rule_id": 56,
+          "count": 8833,
+          "df": 608,
+          "weight": 3.5954,
+          "expanded_len": 2,
+          "entropy_bits": 1.0,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "INTERNAL:1:1(STEM:1(?0))"
+        },
+        {
+          "rule_id": 57,
+          "count": 6956,
+          "df": 413,
+          "weight": 3.1647,
+          "expanded_len": 2,
+          "entropy_bits": 1.0,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "STEM:3(HAIRPIN:2)"
+        },
+        {
+          "rule_id": 58,
+          "count": 5572,
+          "df": 541,
+          "weight": 3.9467,
+          "expanded_len": 2,
+          "entropy_bits": 1.0,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "INTERNAL:2:2(STEM:1(?0))"
+        },
+        {
+          "rule_id": 59,
+          "count": 5414,
+          "df": 472,
+          "weight": 4.384,
+          "expanded_len": 2,
+          "entropy_bits": 1.0,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "__SEQ__(STEM:2(?0),BULGE:R:1)"
+        },
+        {
+          "rule_id": 60,
+          "count": 5030,
+          "df": 380,
+          "weight": 3.9074,
+          "expanded_len": 2,
+          "entropy_bits": 1.0,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "__SEQ__(STEM:3(HAIRPIN:2),?0)"
+        },
+        {
+          "rule_id": 61,
+          "count": 4982,
+          "df": 499,
+          "weight": 5.3384,
+          "expanded_len": 2,
+          "entropy_bits": 1.0,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "__SEQ__(STEM:1(?0),BULGE:R:1)"
+        },
+        {
+          "rule_id": 62,
+          "count": 4884,
+          "df": 540,
+          "weight": 4.3312,
+          "expanded_len": 2,
+          "entropy_bits": 1.0,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "__SEQ__(BULGE:L:1,STEM:1(?0))"
+        },
+        {
+          "rule_id": 64,
+          "count": 2453,
+          "df": 330,
+          "weight": 6.1683,
+          "expanded_len": 2,
+          "entropy_bits": 1.0,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "MULTILOOP:2(STEM:2(?0),?1)"
+        },
+        {
+          "rule_id": 63,
+          "count": 2258,
+          "df": 307,
+          "weight": 3.36,
+          "expanded_len": 2,
+          "entropy_bits": 0.0,
+          "is_lc": true,
+          "strict_ent_lt1": true,
+          "rule_str": "__SEQ__(STEM:2(?0),STEM:2(?1),?2)"
+        }
+      ],
+      "top10_by_weight": [
+        {
+          "rule_id": 3093,
+          "count": 7,
+          "df": 2,
+          "weight": 161.89,
+          "expanded_len": 21,
+          "entropy_bits": 2.7793,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "INTERNAL:1:2(STEM:2(INTERNAL:1:2(STEM:3(INTERNAL:2:2(STE"
+        },
+        {
+          "rule_id": 1688,
+          "count": 14,
+          "df": 2,
+          "weight": 133.5853,
+          "expanded_len": 18,
+          "entropy_bits": 3.1972,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "INTERNAL:1:1(STEM:2(MULTILOOP:4(STEM:3(HAIRPIN:1),STEM:4"
+        },
+        {
+          "rule_id": 2778,
+          "count": 8,
+          "df": 3,
+          "weight": 129.2195,
+          "expanded_len": 26,
+          "entropy_bits": 3.3056,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "STEM:2(MULTILOOP:5(STEM:3(HAIRPIN:2),STEM:2(HAIRPIN:3),S"
+        },
+        {
+          "rule_id": 2739,
+          "count": 8,
+          "df": 2,
+          "weight": 127.4374,
+          "expanded_len": 18,
+          "entropy_bits": 3.1133,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "ROOT(STEM:4(MULTILOOP:4(STEM:3(BULGE:L:3,STEM:3(HAIRPIN:"
+        },
+        {
+          "rule_id": 3400,
+          "count": 6,
+          "df": 2,
+          "weight": 125.2938,
+          "expanded_len": 21,
+          "entropy_bits": 3.1416,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "ROOT(STEM:3(MULTILOOP:4(STEM:3(BULGE:L:1,STEM:2(HAIRPIN:"
+        },
+        {
+          "rule_id": 3991,
+          "count": 4,
+          "df": 2,
+          "weight": 124.8444,
+          "expanded_len": 18,
+          "entropy_bits": 2.8219,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "__SEQ__(STEM:3(HAIRPIN:2),STEM:3(STEM:2(INTERNAL:2:1(STE"
+        },
+        {
+          "rule_id": 4184,
+          "count": 3,
+          "df": 2,
+          "weight": 124.1419,
+          "expanded_len": 25,
+          "entropy_bits": 3.3991,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "ROOT(STEM:5(MULTILOOP:4(STEM:3(INTERNAL:4:2(STEM:3(HAIRP"
+        },
+        {
+          "rule_id": 1810,
+          "count": 13,
+          "df": 2,
+          "weight": 123.6385,
+          "expanded_len": 15,
+          "entropy_bits": 2.8226,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "__SEQ__(STEM:3(BULGE:L:3,STEM:3(HAIRPIN:2)),STEM:3(INTER"
+        },
+        {
+          "rule_id": 4182,
+          "count": 3,
+          "df": 2,
+          "weight": 119.5327,
+          "expanded_len": 27,
+          "entropy_bits": 3.6023,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "ROOT(STEM:5(MULTILOOP:4(STEM:3(INTERNAL:1:1(STEM:1(BULGE"
+        },
+        {
+          "rule_id": 1913,
+          "count": 12,
+          "df": 3,
+          "weight": 118.239,
+          "expanded_len": 16,
+          "entropy_bits": 2.2806,
+          "is_lc": false,
+          "strict_ent_lt1": false,
+          "rule_str": "INTERNAL:1:2(STEM:2(INTERNAL:1:2(STEM:3(INTERNAL:2:2(STE"
+        }
+      ]
+    }
+  },
+  "filter_ablation": {}
+}

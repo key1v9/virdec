@@ -29,6 +29,7 @@ from dataclasses import dataclass
 import numpy as np
 from scipy.sparse import csr_matrix, hstack
 
+from virdec.grammars._canonical import content_key, restore_rows
 from virdec.grammars.tree_repair import (
     OrderedTreeNode,
     TreeDAG,
@@ -64,6 +65,7 @@ class _RNAEnsembleCorpus:
 
     n_seqs: int
     rna_trees: list[RNATreeNode]
+    order: list[int]
     # seq_entries[seq_idx] = list of (rna_tree_idx, boltzmann_prob, sample_count)
     seq_entries: list[list[tuple[int, float, int]]]
 
@@ -79,7 +81,13 @@ def _extract_rna_ensemble_corpus(
     key_to_idx: dict[tuple[str, str], int] = {}
     seq_entries: list[list[tuple[int, float, int]]] = []
 
-    for feat in fold_list:
+    def fold_key(i: int) -> tuple[str, bytes]:
+        f = fold_list[i]
+        return content_key((f.sequence, f.mfe_structure, f.boltzmann_structures if ensemble else ()))
+
+    order = sorted(range(len(fold_list)), key=fold_key)
+    for i in order:
+        feat = fold_list[i]
         seq = feat.sequence
         if ensemble and feat.boltzmann_structures:
             counts = Counter(feat.boltzmann_structures)
@@ -106,6 +114,7 @@ def _extract_rna_ensemble_corpus(
     return _RNAEnsembleCorpus(
         n_seqs=len(fold_list),
         rna_trees=rna_trees,
+        order=order,
         seq_entries=seq_entries,
     )
 
@@ -167,7 +176,7 @@ def _project_corpus_view(
         unique_trees=unique_trees,
         unique_mults=unique_mults,
         unique_weights=unique_weights,
-        seq_unique_entries=seq_unique_entries,
+        seq_unique_entries=restore_rows(seq_unique_entries, rna_corpus.order),
     )
 
 
@@ -379,7 +388,7 @@ def _build_repair_feature_blocks(
         return empty, (empty if include_consolidated else None)
 
     uid_activations = [
-        grammar.unique_tree_rule_activations(uid) for uid in range(len(vcorp.unique_trees))
+        grammar.tree_rule_activations(uid) for uid in range(len(vcorp.unique_trees))
     ]
 
     # Exact LCFTG rule activation matrix (Hellinger-pooled, per-occurrence MDL x IDF x depth)

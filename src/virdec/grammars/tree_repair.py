@@ -37,6 +37,7 @@ from collections.abc import Iterator, Sequence
 from dataclasses import dataclass
 from typing import Literal
 
+from virdec.grammars._canonical import content_key
 from virdec.representations.tokens import stem_length_bin
 from virdec.representations.tree import RNATreeNode
 
@@ -354,6 +355,10 @@ class TreeDAG:
         ]
 
 
+def _tree_key(tree: OrderedTreeNode) -> tuple[str, bytes]:
+    return content_key([(node.label, len(node.children)) for node in tree.iter_preorder()])
+
+
 def build_tree_dag(
     trees: Sequence[OrderedTreeNode],
     *,
@@ -394,11 +399,10 @@ def build_tree_dag(
     brackets: list[str] = []
     raw_counts: list[int] = []
     weighted_counts: list[float] = []
-    doc_freqs: list[int] = []
-    last_doc_seen: list[int] = []
+    documents: list[set[int]] = []
 
-    tree_roots: list[int] = []
-    tree_dag_counts: list[dict[int, int]] = []
+    tree_roots = [0] * n_trees
+    tree_dag_counts: list[dict[int, int]] = [{} for _ in trees]
     unique_labels: set[str] = set()
 
     def _intern(node: OrderedTreeNode, local_counts: dict[int, int]) -> int:
@@ -421,27 +425,25 @@ def build_tree_dag(
                 brackets.append(f"{node.label}({','.join(brackets[c] for c in c_ids)})")
             raw_counts.append(0)
             weighted_counts.append(0.0)
-            doc_freqs.append(0)
-            last_doc_seen.append(-1)
+            documents.append(set())
         local_counts[did] = local_counts.get(did, 0) + 1
         return did
 
-    for idx, tree in enumerate(trees):
+    for idx in sorted(range(n_trees), key=lambda i: _tree_key(trees[i])):
+        tree = trees[idx]
         mult = int(tree_multiplicities[idx]) if tree_multiplicities is not None else 1
         w = float(tree_weights[idx]) if tree_weights is not None else float(mult)
         doc_id = int(tree_doc_ids[idx]) if tree_doc_ids is not None else idx
 
         local_counts: dict[int, int] = {}
         root_id = _intern(tree, local_counts)
-        tree_roots.append(root_id)
-        tree_dag_counts.append(local_counts)
+        tree_roots[idx] = root_id
+        tree_dag_counts[idx] = local_counts
 
         for did, cnt in local_counts.items():
             raw_counts[did] += cnt * mult
             weighted_counts[did] += cnt * w
-            if last_doc_seen[did] != doc_id:
-                last_doc_seen[did] = doc_id
-                doc_freqs[did] += 1
+            documents[did].add(doc_id)
 
     # Bits per tree node (symbol ID + 2 bits balanced-tree overhead)
     vocab_bits = math.log2(max(2, len(unique_labels) + len(labels) + 1)) + 2.0
@@ -468,7 +470,7 @@ def build_tree_dag(
                 height=heights[did],
                 count=f,
                 weighted_count=weighted_counts[did],
-                doc_freq=doc_freqs[did],
+                doc_freq=len(documents[did]),
                 mdl_savings=mdl_save,
                 bracket=brackets[did],
             )
@@ -760,30 +762,24 @@ def induce_tree_repair(
     unique_mults: list[int] = []
     tree_to_unique: list[int] = [0] * n_in
 
-    if deduplicate:
-        bracket_to_uid: dict[str, int] = {}
-        for idx, t in enumerate(trees):
-            mult = int(tree_multiplicities[idx]) if tree_multiplicities is not None else 1
-            if mult <= 0:
-                raise ValueError(f"tree_multiplicities[{idx}] must be positive, got {mult}")
-            b = t.to_bracket_string()
-            uid = bracket_to_uid.get(b)
-            if uid is None:
-                uid = len(unique_trees)
-                bracket_to_uid[b] = uid
-                unique_trees.append(t)
-                unique_mults.append(mult)
-            else:
-                unique_mults[uid] += mult
-            tree_to_unique[idx] = uid
-    else:
-        unique_trees = list(trees)
-        unique_mults = (
-            [int(m) for m in tree_multiplicities]
-            if tree_multiplicities is not None
-            else [1] * n_in
-        )
-        tree_to_unique = list(range(n_in))
+    # Canonical preorder content fixes terminal IDs, packed heap ties and
+    # the traversal of overlapping matches. Only the inverse map uses indices.
+    tree_ids: dict[OrderedTreeNode, int] = {}
+    for idx in sorted(range(n_in), key=lambda i: _tree_key(trees[i])):
+        tree = trees[idx]
+        mult = int(tree_multiplicities[idx]) if tree_multiplicities is not None else 1
+        if mult <= 0:
+            raise ValueError(f"tree_multiplicities[{idx}] must be positive, got {mult}")
+        uid = tree_ids.get(tree) if deduplicate else None
+        if uid is None:
+            uid = len(unique_trees)
+            if deduplicate:
+                tree_ids[tree] = uid
+            unique_trees.append(tree)
+            unique_mults.append(mult)
+        else:
+            unique_mults[uid] += mult
+        tree_to_unique[idx] = uid
 
     # Step 2: LC-RS binarization into flat node arrays with null-eliminated ranked terminals
     term_to_sym: dict[tuple[str, int], int] = {}

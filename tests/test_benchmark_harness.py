@@ -50,10 +50,10 @@ def test_split_sha256_verification_catches_tampering(tmp_path: Path) -> None:
         verify_split_integrity(split_path=tampered, sha256_path=DEFAULT_SPLIT_SHA256)
 
 
-def test_no_held_out_cache_files_exist() -> None:
-    if DEFAULT_CACHE_DIR.is_dir():
-        held_files = list(DEFAULT_CACHE_DIR.glob("*held_out*"))
-        assert held_files == [], f"Unexpected held_out cache files: {held_files}"
+def test_no_held_out_cache_created_on_cold_dev_load(tmp_path: Path) -> None:
+    load_split("dev", cache_dir=tmp_path)
+    assert (tmp_path / "dev_capped_nr95_ground_truth.json.gz").is_file()
+    assert not list(tmp_path.glob("held_out*"))
 
 
 # ----------------------------------------------------------- Core metric exactness

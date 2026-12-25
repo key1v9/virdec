@@ -7,7 +7,7 @@ Implements Phase 2 `bench-dev-eval` components strictly without touching `held_o
   2. Boltzmann sequence + structural-context Sequitur (`seq_struct_boltzmann_sequitur_decompiler`)
      and filtered raw Sequitur (`raw_sequitur_filtered_decompiler`).
   3. Principled, tiny-grid composite similarity builders:
-     - `VirDec-Struct`: pure structure / zero raw sequence (`G3_tree_edit_ens` +
+     - `VirDec-Struct`: structure-enriched (`G3_tree_edit_ens` +
        `G4_edit_both_boltz` + `G5_covar_repair_boltz`).
      - `VirDec-Full`: dual sequence + structure grammar (`G1_raw_sequitur` +
        Boltzmann seq-struct Sequitur + `VirDec-Struct`).
@@ -23,6 +23,7 @@ Implements Phase 2 `bench-dev-eval` components strictly without touching `held_o
 from __future__ import annotations
 
 import math
+import re
 import time
 from collections import Counter
 from collections.abc import Mapping, Sequence
@@ -307,7 +308,7 @@ def raw_sequitur_filtered_decompiler(
     nt_seqs = [list(normalize_rna(rec.sequence)) for rec in dataset.sequences]
     g = induce_sequitur_grammar(nt_seqs)
     sim, n_filtered = _build_sequitur_similarity_filtered(
-        g.start_sequences,
+        g.feature_sequences(),
         g.rules,
         g.vocab,
         alpha_depth=alpha_depth,
@@ -380,6 +381,7 @@ def seq_struct_boltzmann_sequitur_decompiler(
         seq_refs.append(refs)
 
     g = induce_sequitur_grammar(corpus)
+    starts = g.feature_sequences()
     n_seqs = len(seq_refs)
     vsz = g.vocab_size
     n_feats = vsz + g.n_rules
@@ -390,7 +392,7 @@ def seq_struct_boltzmann_sequitur_decompiler(
     for refs in seq_refs:
         acc: dict[int, float] = {}
         for c_idx, prob in refs:
-            for sym in g.start_sequences[c_idx]:
+            for sym in starts[c_idx]:
                 acc[sym] = acc.get(sym, 0.0) + prob
                 if sym >= vsz:
                     for d_rid in g.rules[sym].descendant_rules:
@@ -590,7 +592,8 @@ def audit_grammar_low_complexity(
     nt_seqs = [list(normalize_rna(rec.sequence)) for rec in dataset.sequences]
     g_seq = induce_sequitur_grammar(nt_seqs)
     seq_df: Counter[int] = Counter()
-    for s in g_seq.start_sequences:
+    raw_starts = g_seq.feature_sequences()
+    for s in raw_starts:
         seen = set()
         for sym in s:
             if sym >= g_seq.vocab_size:
@@ -625,6 +628,12 @@ def audit_grammar_low_complexity(
             }
         )
     audit_report["grammars"]["raw_sequitur"] = _summarize_top_k_audit(seq_records, top_k=top_k)
+
+    # The whole-rule predicate misses local tracts. Match the audit's displayed prefixes.
+    top_raw = sorted(seq_records, key=lambda r: (-r["weight"], -r["count"], r["rule_str"]))[:top_k]
+    audit_report["grammars"]["raw_sequitur"]["top_weight_prefix48_run_ge4"] = sum(
+        bool(re.search(r"(.)\1{3,}", r["rule_str"])) for r in top_raw
+    )
 
     # ---- 2. struct_repair ----
     s_corpus, _s_ens, s_refs = _extract_unique_boltzmann_ensembles(
@@ -709,7 +718,7 @@ def audit_grammar_low_complexity(
         max_rules=8192,
         deduplicate=False,
     )
-    uid_acts = [g_tr.unique_tree_rule_activations(uid) for uid in range(len(vcorp.unique_trees))]
+    uid_acts = [g_tr.tree_rule_activations(uid) for uid in range(len(vcorp.unique_trees))]
     tr_df: Counter[int] = Counter()
     for entries in vcorp.seq_unique_entries:
         seen = set()
@@ -762,10 +771,10 @@ def audit_grammar_low_complexity(
             }
 
         sim_seq_raw, _ = _build_sequitur_similarity_filtered(
-            g_seq.start_sequences, g_seq.rules, g_seq.vocab, low_complexity_filter=False
+            raw_starts, g_seq.rules, g_seq.vocab, low_complexity_filter=False
         )
         sim_seq_filt, n_seq_filt = _build_sequitur_similarity_filtered(
-            g_seq.start_sequences, g_seq.rules, g_seq.vocab, low_complexity_filter=True
+            raw_starts, g_seq.rules, g_seq.vocab, low_complexity_filter=True
         )
         sim_sr_raw, _ = _repair_similarity_with_lc_filter(
             g_sr, sr_parsed, low_complexity_filter=False
@@ -842,7 +851,7 @@ def combine_similarity_matrices(
             raise ValueError(f"Shape mismatch: expected {(n, n)}, got {m64.shape}")
         m64 = 0.5 * (m64 + m64.T)
         if mode == "zscore":
-            off = m64[iu, ju]
+            off = np.sort(m64[iu, ju])  # identical reduction order under row permutations
             mu = float(np.mean(off)) if off.size else 0.0
             sd = float(np.std(off)) if off.size else 1.0
             sd = sd if sd > 1e-12 else 1.0

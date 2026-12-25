@@ -28,6 +28,7 @@ from typing import Any
 import numpy as np
 from scipy.sparse import csr_matrix
 
+from virdec.grammars._canonical import canonical_streams, restore_rows
 from virdec.grammars.sequitur import kt_universal_code_bits
 
 _LN2 = math.log(2.0)
@@ -266,6 +267,9 @@ def induce_repair_grammar(
     if min_count < 2:
         raise ValueError(f"min_count must be >= 2, got {min_count}")
 
+    # Packed digram keys break heap ties by symbol ID. Allocate those IDs in
+    # content order, including the scan that handles overlapping occurrences.
+    sequences, order = canonical_streams(sequences)
     if vocab is None:
         token_to_id: dict[str, int] = {}
         vocab_list: list[str] = []
@@ -310,7 +314,7 @@ def induce_repair_grammar(
         return RePairGrammar(
             vocab=vocab_list,
             token_to_id=token_to_id,
-            compressed_sequences=comp_seqs,
+            compressed_sequences=restore_rows(comp_seqs, order),
             rules={},
             rule_order=[],
             pair_to_rule={},
@@ -562,7 +566,7 @@ def induce_repair_grammar(
     return RePairGrammar(
         vocab=vocab_list,
         token_to_id=token_to_id,
-        compressed_sequences=compressed_sequences,
+        compressed_sequences=restore_rows(compressed_sequences, order),
         rules=rules,
         rule_order=rule_order,
         pair_to_rule=pair_to_rule,

@@ -209,7 +209,7 @@ def raw_sequitur_decompiler(
     nt_seqs = [list(normalize_rna(rec.sequence)) for rec in dataset.sequences]
     g = induce_sequitur_grammar(nt_seqs)
     sim = _build_sequitur_similarity(
-        g.start_sequences, g.rules, g.vocab_size, alpha_depth=alpha_depth
+        g.feature_sequences(), g.rules, g.vocab_size, alpha_depth=alpha_depth
     )
     dt = time.perf_counter() - t0
     return DecompilerResult(

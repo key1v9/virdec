@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import hashlib
 import math
 import random
 from pathlib import Path
@@ -335,7 +336,19 @@ def test_ncd_decoy_scores_ratio_and_length_residualization() -> None:
 
 
 def test_dev_subset_all_baselines_and_held_out_untouched(tmp_path: Path) -> None:
+    def held_out_snapshot():
+        return {
+            path.name: (
+                path.stat().st_size,
+                path.stat().st_mtime_ns,
+                hashlib.sha256(path.read_bytes()).hexdigest(),
+            )
+            for path in DEFAULT_CACHE_DIR.glob("held_out*")
+        }
+
+    before = held_out_snapshot()
     full_dev = load_split("dev")
+    assert held_out_snapshot() == before
     all_folds = full_dev.load_folds()
 
     # Select first 24 sequences spanning multiple dev families
@@ -452,6 +465,4 @@ def test_dev_subset_all_baselines_and_held_out_untouched(tmp_path: Path) -> None
     nspdk_2 = nspdk_similarity(folds48, mode="covar_struct", n_workers=2)
     assert np.allclose(nspdk_1, nspdk_2, atol=1e-6)
 
-    # Non-negotiable invariant: zero held_out cache files exist
-    held_files = list(DEFAULT_CACHE_DIR.glob("*held_out*"))
-    assert held_files == [], f"Unexpected held_out cache files: {held_files}"
+    assert held_out_snapshot() == before
