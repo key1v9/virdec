@@ -1,0 +1,1 @@
+uv run python scripts/run_h1_benchmark.py --split dev --slug h1-dev-full --n-bootstrap 1000

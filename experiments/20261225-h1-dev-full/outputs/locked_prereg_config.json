@@ -1,0 +1,316 @@
+{
+  "schema_version": "1.0.0",
+  "source_split": "dev",
+  "source_split_sha256": "de0740875709f6ad2b3d73bb5c5467676744b61a20fc2847971b72cebb4f1d04",
+  "selection_objective": "0.5 * twilight_lt55_auprc + 0.5 * macro_map_lt55",
+  "composites": {
+    "Flat-Struct-Combined": {
+      "components": [
+        "nspdk_ens_struct_only",
+        "struct_kmer_ens",
+        "ncd_zstd_covar_tokens",
+        "boltzmann_shapes_l5_3_1"
+      ],
+      "weights": [
+        0.2,
+        0.35,
+        0.35,
+        0.1
+      ],
+      "mode": "raw",
+      "dev_selection_score": 0.148112
+    },
+    "Flat-Full-Combined": {
+      "components": [
+        "kmer_k4_5_6",
+        "nspdk_mfe_seq_struct",
+        "struct_kmer_ens"
+      ],
+      "weights": [
+        0.4,
+        0.4,
+        0.2
+      ],
+      "mode": "raw",
+      "dev_selection_score": 0.23279
+    },
+    "VirDec-Struct": {
+      "components": [
+        "G3_tree_edit_ens",
+        "G4_edit_both_boltz",
+        "G5_covar_repair_boltz"
+      ],
+      "weights": [
+        0.5,
+        0.25,
+        0.25
+      ],
+      "mode": "zscore",
+      "dev_selection_score": 0.131925
+    },
+    "VirDec-Full": {
+      "components": [
+        "G1_raw_sequitur",
+        "G1b_seq_paired_boltz3",
+        "G1b_seq_ctx_boltz5",
+        "VirDec-Struct"
+      ],
+      "weights": [
+        0.3,
+        0.2,
+        0.2,
+        0.3
+      ],
+      "mode": "zscore",
+      "dev_selection_score": 0.282635
+    },
+    "BLASTn+Flat-Struct": {
+      "components": [
+        "blastn_log1p",
+        "Flat-Struct-Combined"
+      ],
+      "weights": [
+        0.4,
+        0.6
+      ],
+      "mode": "zscore",
+      "dev_selection_score": 0.237099
+    },
+    "BLASTn+VirDec-Struct": {
+      "components": [
+        "blastn_log1p",
+        "VirDec-Struct"
+      ],
+      "weights": [
+        0.6,
+        0.4
+      ],
+      "mode": "zscore",
+      "dev_selection_score": 0.225096
+    }
+  },
+  "clustering_thresholds": {
+    "blastn_bitscore": {
+      "agglomerative_overall": 0.969672,
+      "agglomerative_twilight": 0.985016,
+      "connected_components_overall": 39.200001,
+      "connected_components_twilight": 39.200001
+    },
+    "kmer_k4": {
+      "agglomerative_overall": 0.525115,
+      "agglomerative_twilight": 0.663769,
+      "connected_components_overall": 0.662918,
+      "connected_components_twilight": 0.578502
+    },
+    "kmer_k4_5_6": {
+      "agglomerative_overall": 0.786186,
+      "agglomerative_twilight": 0.868216,
+      "connected_components_overall": 0.347527,
+      "connected_components_twilight": 0.347527
+    },
+    "mfe_feature_rbf": {
+      "agglomerative_overall": 0.129566,
+      "agglomerative_twilight": 0.174307,
+      "connected_components_overall": 0.982431,
+      "connected_components_twilight": 0.982431
+    },
+    "nspdk_mfe_seq_struct": {
+      "agglomerative_overall": 0.663443,
+      "agglomerative_twilight": 0.663443,
+      "connected_components_overall": 0.487758,
+      "connected_components_twilight": 0.487758
+    },
+    "nspdk_ens_seq_struct": {
+      "agglomerative_overall": 0.62767,
+      "agglomerative_twilight": 0.62767,
+      "connected_components_overall": 0.542059,
+      "connected_components_twilight": 0.542059
+    },
+    "nspdk_ens_struct_only": {
+      "agglomerative_overall": 0.135336,
+      "agglomerative_twilight": 0.175697,
+      "connected_components_overall": 0.960606,
+      "connected_components_twilight": 0.960606
+    },
+    "nspdk_ens_covar_struct": {
+      "agglomerative_overall": 0.322412,
+      "agglomerative_twilight": 0.391529,
+      "connected_components_overall": 0.846116,
+      "connected_components_twilight": 0.786376
+    },
+    "boltzmann_shapes_l5_3_1": {
+      "agglomerative_overall": 0.648311,
+      "agglomerative_twilight": 0.715247,
+      "connected_components_overall": 0.607086,
+      "connected_components_twilight": 0.607086
+    },
+    "struct_kmer_ens": {
+      "agglomerative_overall": 0.902529,
+      "agglomerative_twilight": 0.940526,
+      "connected_components_overall": 0.533824,
+      "connected_components_twilight": 0.533824
+    },
+    "covar_kmer_ens": {
+      "agglomerative_overall": 0.889628,
+      "agglomerative_twilight": 0.889628,
+      "connected_components_overall": 0.411436,
+      "connected_components_twilight": 0.411436
+    },
+    "ncd_zlib_raw_seq": {
+      "agglomerative_overall": 0.41168,
+      "agglomerative_twilight": 0.479112,
+      "connected_components_overall": 0.692308,
+      "connected_components_twilight": 0.619048
+    },
+    "ncd_zlib_structural_tokens": {
+      "agglomerative_overall": 0.460746,
+      "agglomerative_twilight": 0.472716,
+      "connected_components_overall": 0.730769,
+      "connected_components_twilight": 0.730769
+    },
+    "ncd_zlib_covar_tokens": {
+      "agglomerative_overall": 0.527393,
+      "agglomerative_twilight": 0.527393,
+      "connected_components_overall": 0.666667,
+      "connected_components_twilight": 0.666667
+    },
+    "ncd_zstd_covar_tokens": {
+      "agglomerative_overall": 0.514239,
+      "agglomerative_twilight": 0.547021,
+      "connected_components_overall": 0.745455,
+      "connected_components_twilight": 0.622642
+    },
+    "Flat-Struct-Combined": {
+      "agglomerative_overall": 0.658226,
+      "agglomerative_twilight": 0.712236,
+      "connected_components_overall": 0.674188,
+      "connected_components_twilight": 0.484013
+    },
+    "Flat-Full-Combined": {
+      "agglomerative_overall": 0.774546,
+      "agglomerative_twilight": 0.827456,
+      "connected_components_overall": 0.3236,
+      "connected_components_twilight": 0.3236
+    },
+    "G1_raw_sequitur": {
+      "agglomerative_overall": 0.927058,
+      "agglomerative_twilight": 0.927058,
+      "connected_components_overall": 0.43442,
+      "connected_components_twilight": 0.43442
+    },
+    "G1_raw_repair": {
+      "agglomerative_overall": 0.000845,
+      "agglomerative_twilight": 0.000574,
+      "connected_components_overall": 0.999965,
+      "connected_components_twilight": 0.999965
+    },
+    "G1b_seq_paired_boltz3": {
+      "agglomerative_overall": 0.941948,
+      "agglomerative_twilight": 0.941948,
+      "connected_components_overall": 0.356443,
+      "connected_components_twilight": 0.356443
+    },
+    "G1b_seq_ctx_boltz5": {
+      "agglomerative_overall": 0.945304,
+      "agglomerative_twilight": 0.960956,
+      "connected_components_overall": 0.156532,
+      "connected_components_twilight": 0.156532
+    },
+    "G2_struct_repair_boltz": {
+      "agglomerative_overall": 0.678909,
+      "agglomerative_twilight": 0.678909,
+      "connected_components_overall": 0.686282,
+      "connected_components_twilight": 0.686282
+    },
+    "G2b_shape_repair": {
+      "agglomerative_overall": 0.02112,
+      "agglomerative_twilight": 0.026932,
+      "connected_components_overall": 0.998636,
+      "connected_components_twilight": 0.998636
+    },
+    "G3_tree_dag_ens": {
+      "agglomerative_overall": 0.953541,
+      "agglomerative_twilight": 0.953541,
+      "connected_components_overall": 0.503391,
+      "connected_components_twilight": 0.503391
+    },
+    "G3_tree_repair_ens": {
+      "agglomerative_overall": 0.895213,
+      "agglomerative_twilight": 0.895213,
+      "connected_components_overall": 0.530528,
+      "connected_components_twilight": 0.530528
+    },
+    "G3_tree_edit_ens": {
+      "agglomerative_overall": 0.897253,
+      "agglomerative_twilight": 0.897253,
+      "connected_components_overall": 0.481723,
+      "connected_components_twilight": 0.223409
+    },
+    "G4_edit_struct_boltz": {
+      "agglomerative_overall": 0.399781,
+      "agglomerative_twilight": 0.466794,
+      "connected_components_overall": 0.780686,
+      "connected_components_twilight": 0.780686
+    },
+    "G4_edit_both_boltz": {
+      "agglomerative_overall": 0.382972,
+      "agglomerative_twilight": 0.382972,
+      "connected_components_overall": 0.759849,
+      "connected_components_twilight": 0.759849
+    },
+    "G5_covar_repair_boltz": {
+      "agglomerative_overall": 0.675983,
+      "agglomerative_twilight": 0.702685,
+      "connected_components_overall": 0.616948,
+      "connected_components_twilight": 0.616948
+    },
+    "VirDec-Struct": {
+      "agglomerative_overall": 0.807729,
+      "agglomerative_twilight": 0.839319,
+      "connected_components_overall": 0.270547,
+      "connected_components_twilight": 0.270547
+    },
+    "VirDec-Full": {
+      "agglomerative_overall": 0.915218,
+      "agglomerative_twilight": 0.915218,
+      "connected_components_overall": 0.193638,
+      "connected_components_twilight": 0.139835
+    },
+    "BLASTn+Flat-Struct": {
+      "agglomerative_overall": 0.678947,
+      "agglomerative_twilight": 0.748456,
+      "connected_components_overall": 0.460935,
+      "connected_components_twilight": 0.460935
+    },
+    "BLASTn+VirDec-Struct": {
+      "agglomerative_overall": 0.865566,
+      "agglomerative_twilight": 0.865566,
+      "connected_components_overall": 0.424559,
+      "connected_components_twilight": 0.424559
+    }
+  },
+  "grammar_hyperparameters": {
+    "G1b_seq_paired_boltz3": {
+      "alphabet": "paired",
+      "top_k": 3,
+      "low_complexity_filter": false
+    },
+    "G1b_seq_ctx_boltz5": {
+      "alphabet": "context",
+      "top_k": 5,
+      "low_complexity_filter": false
+    },
+    "G3_tree_edit_ens": {
+      "ensemble": true,
+      "ncd_weight": 0.35
+    },
+    "G4_edit_both_boltz": {
+      "stream": "both",
+      "use_boltzmann": true,
+      "max_edit_cost": 2.0
+    },
+    "G5_covar_repair_boltz": {
+      "use_boltzmann": true
+    }
+  }
+}
