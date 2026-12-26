@@ -1,0 +1,2351 @@
+{
+  "seed": 20261225,
+  "window_nt": 120,
+  "step_nt": 60,
+  "primary_grid_parity": 0,
+  "primary_cap_per_accession": 20,
+  "n_workers": 4,
+  "n_boltzmann_samples": 20,
+  "n_mfe_null_shuffles": 20,
+  "n_matched_grammar_shuffles": 1,
+  "temperature_c": 37.0,
+  "zstd_level": 19,
+  "cm_evalue": 0.01,
+  "cm_overlap_min_nt": 1,
+  "rfam_model_count": 281,
+  "fremin_rna_model_count": 1511,
+  "git_commit": "d7555ab9c03c9715e85f7617f54dc2f1cfb5aee4",
+  "git_dirty": true,
+  "source_sha256": {
+    "scripts/run_h3_profile.py": "92e3dd6ce4158fe1838dbd2ce5882340679be9c5aeae46d046f151dc9e4be36d",
+    "src/virdec/discover/window_scanner.py": "6fa748285e1f0c942ebc6acf6b5741d2acca2ce29fe42ef0a48d4dfe3ed004e5"
+  },
+  "software": {
+    "python": "3.13.12",
+    "viennarna": "2.8.0",
+    "infernal": "1.1.5",
+    "zstandard": "0.26.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pandas": "3.1.2",
+    "polars": "2.2.0"
+  },
+  "inputs": {
+    "index": {
+      "path": "data/manifests/refseq_tier1_index.tsv.gz",
+      "sha256": "c2164bf43581c7d0dc1cf29e95cc43818cfef184a46c1b5b6ac9760cc8a090d6"
+    },
+    "fasta": {
+      "path": "data/raw/refseq_viral/tier1_genomes.fna",
+      "sha256": "1d93f9986156a1c2c0a9d4525fd842adb7833038c35775fed2de1d8297281df6"
+    },
+    "cds": {
+      "path": "data/raw/refseq_viral/tier1_cds.bed",
+      "sha256": "5080aed3869248c58f7a6dbe80736ecefa74e3460ea0c1ba7ccb0f656cb0bf10"
+    },
+    "rfam_cm": {
+      "path": "data/raw/rfam/Rfam.cm.gz",
+      "sha256": "12ee654602c581f5a6da414e7525c89ce1d826d4adeea0c7358db89c756197b8"
+    },
+    "rfam_families": {
+      "path": "data/manifests/rfam_viral_families.tsv",
+      "sha256": "ba228416e49d7e9fb8ec4b2822c48068711ae87ee0fc3d6fa36a83f5bfd2729c"
+    },
+    "fremin_cm": {
+      "path": "data/raw/fremin2023/RNAVirus.cm",
+      "sha256": "c696646f037642ad2d3772bfa7ba0c0bda169095b44d0f3153ab5a54eba528c7"
+    }
+  },
+  "panel": [
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Steitzviridae",
+      "accession": "NC_074340.1",
+      "taxid": "2786343",
+      "length_bp": 3786
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Atkinsviridae",
+      "accession": "NC_073818.1",
+      "taxid": "2786816",
+      "length_bp": 3867
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Fiersviridae",
+      "accession": "NC_073983.1",
+      "taxid": "2786433",
+      "length_bp": 3295
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Steitzviridae",
+      "accession": "NC_074610.1",
+      "taxid": "2786303",
+      "length_bp": 4646
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Atkinsviridae",
+      "accession": "NC_073815.1",
+      "taxid": "2786659",
+      "length_bp": 3452
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Fiersviridae",
+      "accession": "NC_074127.1",
+      "taxid": "2786512",
+      "length_bp": 3591
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Steitzviridae",
+      "accession": "NC_074295.1",
+      "taxid": "2786341",
+      "length_bp": 3798
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Atkinsviridae",
+      "accession": "NC_073829.1",
+      "taxid": "2786738",
+      "length_bp": 3736
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Fiersviridae",
+      "accession": "NC_074028.1",
+      "taxid": "2786477",
+      "length_bp": 3784
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Steitzviridae",
+      "accession": "NC_074365.1",
+      "taxid": "2786542",
+      "length_bp": 4583
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Atkinsviridae",
+      "accession": "NC_073768.1",
+      "taxid": "2786003",
+      "length_bp": 3727
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Fiersviridae",
+      "accession": "NC_138367.1",
+      "taxid": "3413333",
+      "length_bp": 4221
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Steitzviridae",
+      "accession": "NC_074294.1",
+      "taxid": "2786759",
+      "length_bp": 3720
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Atkinsviridae",
+      "accession": "NC_073765.1",
+      "taxid": "2786643",
+      "length_bp": 3670
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Fiersviridae",
+      "accession": "NC_073914.1",
+      "taxid": "2786630",
+      "length_bp": 3524
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Steitzviridae",
+      "accession": "NC_074534.1",
+      "taxid": "2786085",
+      "length_bp": 4219
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Atkinsviridae",
+      "accession": "NC_073798.1",
+      "taxid": "2786726",
+      "length_bp": 3923
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Fiersviridae",
+      "accession": "NC_073970.1",
+      "taxid": "2786409",
+      "length_bp": 4145
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Steitzviridae",
+      "accession": "NC_074248.1",
+      "taxid": "2785998",
+      "length_bp": 3805
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Atkinsviridae",
+      "accession": "NC_073791.1",
+      "taxid": "2786818",
+      "length_bp": 4044
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Fiersviridae",
+      "accession": "NC_138368.1",
+      "taxid": "3431548",
+      "length_bp": 3736
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Steitzviridae",
+      "accession": "NC_074386.1",
+      "taxid": "2786460",
+      "length_bp": 4144
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Atkinsviridae",
+      "accession": "NC_073808.1",
+      "taxid": "2786753",
+      "length_bp": 3991
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Fiersviridae",
+      "accession": "NC_074072.1",
+      "taxid": "2786047",
+      "length_bp": 4350
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Steitzviridae",
+      "accession": "NC_074507.1",
+      "taxid": "2786693",
+      "length_bp": 3863
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Atkinsviridae",
+      "accession": "NC_073837.1",
+      "taxid": "2786779",
+      "length_bp": 3933
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Fiersviridae",
+      "accession": "NC_073910.1",
+      "taxid": "2786432",
+      "length_bp": 4343
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Steitzviridae",
+      "accession": "NC_074338.1",
+      "taxid": "2786328",
+      "length_bp": 3927
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Atkinsviridae",
+      "accession": "NC_073830.1",
+      "taxid": "2786742",
+      "length_bp": 3753
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Fiersviridae",
+      "accession": "NC_074058.1",
+      "taxid": "2785994",
+      "length_bp": 3303
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Steitzviridae",
+      "accession": "NC_074529.1",
+      "taxid": "2786007",
+      "length_bp": 4110
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Atkinsviridae",
+      "accession": "NC_073782.1",
+      "taxid": "2786484",
+      "length_bp": 3545
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Fiersviridae",
+      "accession": "NC_074081.1",
+      "taxid": "2786073",
+      "length_bp": 4250
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Steitzviridae",
+      "accession": "NC_019453.1",
+      "taxid": "767473",
+      "length_bp": 3762
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Atkinsviridae",
+      "accession": "NC_073816.1",
+      "taxid": "2786744",
+      "length_bp": 3680
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Fiersviridae",
+      "accession": "NC_074061.1",
+      "taxid": "2786452",
+      "length_bp": 4402
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Steitzviridae",
+      "accession": "NC_074423.1",
+      "taxid": "2786552",
+      "length_bp": 3629
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Atkinsviridae",
+      "accession": "NC_073819.1",
+      "taxid": "2786074",
+      "length_bp": 4265
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Fiersviridae",
+      "accession": "NC_074118.1",
+      "taxid": "2786521",
+      "length_bp": 3734
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Steitzviridae",
+      "accession": "NC_074438.1",
+      "taxid": "2786348",
+      "length_bp": 3717
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Atkinsviridae",
+      "accession": "NC_073787.1",
+      "taxid": "2786081",
+      "length_bp": 3529
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Fiersviridae",
+      "accession": "NC_074111.1",
+      "taxid": "2786683",
+      "length_bp": 4313
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Steitzviridae",
+      "accession": "NC_074624.1",
+      "taxid": "2786114",
+      "length_bp": 4074
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Atkinsviridae",
+      "accession": "NC_073817.1",
+      "taxid": "2786732",
+      "length_bp": 3592
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Fiersviridae",
+      "accession": "NC_074100.1",
+      "taxid": "2786582",
+      "length_bp": 3567
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Steitzviridae",
+      "accession": "NC_074416.1",
+      "taxid": "2786546",
+      "length_bp": 3709
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Atkinsviridae",
+      "accession": "NC_073806.1",
+      "taxid": "2786329",
+      "length_bp": 3924
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Fiersviridae",
+      "accession": "NC_074114.1",
+      "taxid": "2786280",
+      "length_bp": 3836
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Steitzviridae",
+      "accession": "NC_074254.1",
+      "taxid": "2786323",
+      "length_bp": 3978
+    },
+    {
+      "group": "leviviricetes_ssrna_phage",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Atkinsviridae",
+      "accession": "NC_073762.1",
+      "taxid": "2786140",
+      "length_bp": 3878
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Coronaviridae",
+      "accession": "NC_018871.1",
+      "taxid": "1241933",
+      "length_bp": 28494
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Betaflexiviridae",
+      "accession": "NC_026616.2",
+      "taxid": "165250",
+      "length_bp": 8041
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Botourmiaviridae",
+      "accession": "NC_076759.1",
+      "taxid": "2686492",
+      "length_bp": 2347
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Flaviviridae",
+      "accession": "NC_024112.1",
+      "taxid": "1172985",
+      "length_bp": 2847
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Tombusviridae",
+      "accession": "NC_007017.2",
+      "taxid": "167019",
+      "length_bp": 3883
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Picornaviridae",
+      "accession": "NC_075281.1",
+      "taxid": "2870359",
+      "length_bp": 7917
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Secoviridae",
+      "accession": "NC_078840.1",
+      "taxid": "1964552",
+      "length_bp": 3830
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Potyviridae",
+      "accession": "NC_005778.1",
+      "taxid": "52280",
+      "length_bp": 9711
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Coronaviridae",
+      "accession": "NC_030886.1",
+      "taxid": "1892416",
+      "length_bp": 30161
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Betaflexiviridae",
+      "accession": "NC_076865.1",
+      "taxid": "2754817",
+      "length_bp": 8645
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Botourmiaviridae",
+      "accession": "NC_076830.1",
+      "taxid": "2735955",
+      "length_bp": 3376
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Flaviviridae",
+      "accession": "NC_026620.1",
+      "taxid": "64299",
+      "length_bp": 10125
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Tombusviridae",
+      "accession": "NC_001339.1",
+      "taxid": "12142",
+      "length_bp": 4789
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Picornaviridae",
+      "accession": "NC_038309.1",
+      "taxid": "442851",
+      "length_bp": 7295
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Secoviridae",
+      "accession": "NC_005096.1",
+      "taxid": "12282",
+      "length_bp": 3929
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Potyviridae",
+      "accession": "NC_055470.1",
+      "taxid": "1972994",
+      "length_bp": 9998
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Coronaviridae",
+      "accession": "NC_005831.2",
+      "taxid": "277944",
+      "length_bp": 27553
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Betaflexiviridae",
+      "accession": "NC_003689.1",
+      "taxid": "42882",
+      "length_bp": 7383
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Botourmiaviridae",
+      "accession": "NC_076386.1",
+      "taxid": "2587556",
+      "length_bp": 2852
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Flaviviridae",
+      "accession": "NC_043113.1",
+      "taxid": "64298",
+      "length_bp": 1011
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Tombusviridae",
+      "accession": "NC_004995.1",
+      "taxid": "199361",
+      "length_bp": 4048
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Picornaviridae",
+      "accession": "NC_038318.1",
+      "taxid": "1074428",
+      "length_bp": 6964
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Secoviridae",
+      "accession": "NC_039073.1",
+      "taxid": "1849838",
+      "length_bp": 5668
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Potyviridae",
+      "accession": "NC_027706.1",
+      "taxid": "1688637",
+      "length_bp": 9829
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Coronaviridae",
+      "accession": "NC_016995.1",
+      "taxid": "1159908",
+      "length_bp": 26227
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Betaflexiviridae",
+      "accession": "NC_020996.1",
+      "taxid": "1312929",
+      "length_bp": 8397
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Botourmiaviridae",
+      "accession": "NC_076779.1",
+      "taxid": "2686519",
+      "length_bp": 2412
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Flaviviridae",
+      "accession": "NC_043110.1",
+      "taxid": "38837",
+      "length_bp": 10182
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Tombusviridae",
+      "accession": "NC_027211.1",
+      "taxid": "2560614",
+      "length_bp": 4991
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Picornaviridae",
+      "accession": "NC_038315.1",
+      "taxid": "1987142",
+      "length_bp": 7563
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Secoviridae",
+      "accession": "NC_078626.1",
+      "taxid": "2726258",
+      "length_bp": 6128
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Potyviridae",
+      "accession": "NC_003224.1",
+      "taxid": "12232",
+      "length_bp": 9591
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Coronaviridae",
+      "accession": "NC_054003.1",
+      "taxid": "1906673",
+      "length_bp": 28170
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Betaflexiviridae",
+      "accession": "NC_008552.1",
+      "taxid": "367682",
+      "length_bp": 8281
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Botourmiaviridae",
+      "accession": "NC_076836.1",
+      "taxid": "2735947",
+      "length_bp": 2877
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Flaviviridae",
+      "accession": "NC_028395.1",
+      "taxid": "1746070",
+      "length_bp": 2770
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Tombusviridae",
+      "accession": "NC_011515.1",
+      "taxid": "68033",
+      "length_bp": 4193
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Picornaviridae",
+      "accession": "NC_018400.1",
+      "taxid": "2764087",
+      "length_bp": 8496
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Secoviridae",
+      "accession": "NC_003791.1",
+      "taxid": "173976",
+      "length_bp": 7471
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Potyviridae",
+      "accession": "NC_002349.1",
+      "taxid": "75746",
+      "length_bp": 3659
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Coronaviridae",
+      "accession": "NC_003045.1",
+      "taxid": "11128",
+      "length_bp": 31028
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Betaflexiviridae",
+      "accession": "NC_038966.1",
+      "taxid": "1702121",
+      "length_bp": 8881
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Botourmiaviridae",
+      "accession": "NC_076785.1",
+      "taxid": "2686526",
+      "length_bp": 2568
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Flaviviridae",
+      "accession": "NC_000943.1",
+      "taxid": "11079",
+      "length_bp": 11014
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Tombusviridae",
+      "accession": "NC_030742.1",
+      "taxid": "1884832",
+      "length_bp": 3935
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Picornaviridae",
+      "accession": "NC_013695.1",
+      "taxid": "1330521",
+      "length_bp": 7379
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Secoviridae",
+      "accession": "NC_038759.1",
+      "taxid": "1131416",
+      "length_bp": 3294
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Potyviridae",
+      "accession": "NC_007180.1",
+      "taxid": "299200",
+      "length_bp": 9723
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Coronaviridae",
+      "accession": "NC_054004.1",
+      "taxid": "2691598",
+      "length_bp": 28169
+    },
+    {
+      "group": "euk_pos_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "IV (+ssRNA)",
+      "viral_family": "Betaflexiviridae",
+      "accession": "NC_025388.1",
+      "taxid": "351427",
+      "length_bp": 9409
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Phenuiviridae",
+      "accession": "NC_021242.1",
+      "taxid": "1219465",
+      "length_bp": 6341
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Hantaviridae",
+      "accession": "NC_034407.1",
+      "taxid": "1400425",
+      "length_bp": 6551
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Paramyxoviridae",
+      "accession": "NC_043539.1",
+      "taxid": "2116559",
+      "length_bp": 17940
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Rhabdoviridae",
+      "accession": "NC_079052.1",
+      "taxid": "2824647",
+      "length_bp": 5849
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Peribunyaviridae",
+      "accession": "NC_078893.1",
+      "taxid": "2748233",
+      "length_bp": 4905
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Arenaviridae",
+      "accession": "NC_078102.1",
+      "taxid": "2201415",
+      "length_bp": 3260
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Phenuiviridae",
+      "accession": "NC_078083.1",
+      "taxid": "2846448",
+      "length_bp": 4662
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Hantaviridae",
+      "accession": "NC_038274.1",
+      "taxid": "564878",
+      "length_bp": 3604
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Paramyxoviridae",
+      "accession": "NC_001552.1",
+      "taxid": "3052731",
+      "length_bp": 15384
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Rhabdoviridae",
+      "accession": "NC_079120.1",
+      "taxid": "2793725",
+      "length_bp": 6397
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Peribunyaviridae",
+      "accession": "NC_043598.1",
+      "taxid": "159140",
+      "length_bp": 946
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Arenaviridae",
+      "accession": "NC_077807.1",
+      "taxid": "3052303",
+      "length_bp": 3376
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Phenuiviridae",
+      "accession": "NC_079013.1",
+      "taxid": "2835654",
+      "length_bp": 4408
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Hantaviridae",
+      "accession": "NC_055377.1",
+      "taxid": "1744961",
+      "length_bp": 3408
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Paramyxoviridae",
+      "accession": "NC_140757.1",
+      "taxid": "3056793",
+      "length_bp": 20502
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Rhabdoviridae",
+      "accession": "NC_117252.1",
+      "taxid": "2963947",
+      "length_bp": 13765
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Peribunyaviridae",
+      "accession": "NC_078917.1",
+      "taxid": "442713",
+      "length_bp": 7191
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Arenaviridae",
+      "accession": "NC_013057.1",
+      "taxid": "573900",
+      "length_bp": 3383
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Phenuiviridae",
+      "accession": "NC_078104.1",
+      "taxid": "2484986",
+      "length_bp": 2740
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Hantaviridae",
+      "accession": "NC_010708.1",
+      "taxid": "1980493",
+      "length_bp": 3621
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Paramyxoviridae",
+      "accession": "NC_028362.1",
+      "taxid": "1529392",
+      "length_bp": 15618
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Rhabdoviridae",
+      "accession": "NC_013135.1",
+      "taxid": "666363",
+      "length_bp": 12390
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Peribunyaviridae",
+      "accession": "NC_043694.1",
+      "taxid": "3052444",
+      "length_bp": 4365
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Arenaviridae",
+      "accession": "NC_040762.1",
+      "taxid": "2850049",
+      "length_bp": 3400
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Phenuiviridae",
+      "accession": "NC_078078.1",
+      "taxid": "206160",
+      "length_bp": 4213
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Hantaviridae",
+      "accession": "NC_038446.1",
+      "taxid": "469960",
+      "length_bp": 1873
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Paramyxoviridae",
+      "accession": "NC_039195.1",
+      "taxid": "2560318",
+      "length_bp": 15342
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Rhabdoviridae",
+      "accession": "NC_039206.1",
+      "taxid": "1972568",
+      "length_bp": 11121
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Peribunyaviridae",
+      "accession": "NC_034495.1",
+      "taxid": "292278",
+      "length_bp": 6894
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Arenaviridae",
+      "accession": "NC_055444.1",
+      "taxid": "2447920",
+      "length_bp": 5945
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Phenuiviridae",
+      "accession": "NC_043045.1",
+      "taxid": "1457166",
+      "length_bp": 6367
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Hantaviridae",
+      "accession": "NC_055638.1",
+      "taxid": "3051403",
+      "length_bp": 3804
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Paramyxoviridae",
+      "accession": "NC_074766.1",
+      "taxid": "28274",
+      "length_bp": 15054
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Rhabdoviridae",
+      "accession": "NC_143378.1",
+      "taxid": "2800914",
+      "length_bp": 13816
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Peribunyaviridae",
+      "accession": "NC_038730.1",
+      "taxid": "35313",
+      "length_bp": 5002
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Arenaviridae",
+      "accession": "NC_078285.1",
+      "taxid": "2587489",
+      "length_bp": 1924
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Phenuiviridae",
+      "accession": "NC_055415.1",
+      "taxid": "391640",
+      "length_bp": 1864
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Hantaviridae",
+      "accession": "NC_078483.1",
+      "taxid": "2847821",
+      "length_bp": 1788
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Paramyxoviridae",
+      "accession": "NC_131367.1",
+      "taxid": "2877502",
+      "length_bp": 16128
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Rhabdoviridae",
+      "accession": "NC_076933.1",
+      "taxid": "864695",
+      "length_bp": 10977
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Peribunyaviridae",
+      "accession": "NC_043558.1",
+      "taxid": "35511",
+      "length_bp": 991
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Arenaviridae",
+      "accession": "NC_023765.1",
+      "taxid": "1382279",
+      "length_bp": 6935
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Phenuiviridae",
+      "accession": "NC_078069.1",
+      "taxid": "2847813",
+      "length_bp": 3329
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Hantaviridae",
+      "accession": "NC_034474.1",
+      "taxid": "3052473",
+      "length_bp": 3637
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Paramyxoviridae",
+      "accession": "NC_117099.1",
+      "taxid": "2928979",
+      "length_bp": 15887
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Rhabdoviridae",
+      "accession": "NC_028230.1",
+      "taxid": "1620892",
+      "length_bp": 12020
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Peribunyaviridae",
+      "accession": "NC_043689.1",
+      "taxid": "35318",
+      "length_bp": 1049
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Arenaviridae",
+      "accession": "NC_018710.1",
+      "taxid": "1134579",
+      "length_bp": 3419
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Phenuiviridae",
+      "accession": "NC_055364.1",
+      "taxid": "1460451",
+      "length_bp": 3422
+    },
+    {
+      "group": "neg_ssrna",
+      "realm": "Riboviria",
+      "baltimore": "V (-ssRNA)",
+      "viral_family": "Hantaviridae",
+      "accession": "NC_034516.1",
+      "taxid": "3052496",
+      "length_bp": 3651
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Sedoreoviridae",
+      "accession": "NC_007755.1",
+      "taxid": "356862",
+      "length_bp": 1784
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Partitiviridae",
+      "accession": "NC_038916.1",
+      "taxid": "529380",
+      "length_bp": 1920
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Spinareoviridae",
+      "accession": "NC_055258.1",
+      "taxid": "2014339",
+      "length_bp": 1902
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Sedoreoviridae",
+      "accession": "NC_135610.1",
+      "taxid": "2682576",
+      "length_bp": 684
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Partitiviridae",
+      "accession": "NC_037096.1",
+      "taxid": "369643",
+      "length_bp": 1512
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Spinareoviridae",
+      "accession": "NC_003737.1",
+      "taxid": "10990",
+      "length_bp": 2645
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Sedoreoviridae",
+      "accession": "NC_021633.1",
+      "taxid": "994994",
+      "length_bp": 1309
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Partitiviridae",
+      "accession": "NC_015494.1",
+      "taxid": "882768",
+      "length_bp": 1696
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Spinareoviridae",
+      "accession": "NC_025845.1",
+      "taxid": "1577776",
+      "length_bp": 4051
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Sedoreoviridae",
+      "accession": "NC_038571.1",
+      "taxid": "40053",
+      "length_bp": 1683
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Partitiviridae",
+      "accession": "NC_038830.1",
+      "taxid": "1469905",
+      "length_bp": 1806
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Spinareoviridae",
+      "accession": "NC_007156.1",
+      "taxid": "77698",
+      "length_bp": 1843
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Sedoreoviridae",
+      "accession": "NC_004206.1",
+      "taxid": "104580",
+      "length_bp": 946
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Partitiviridae",
+      "accession": "NC_021098.1",
+      "taxid": "1323523",
+      "length_bp": 2431
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Spinareoviridae",
+      "accession": "NC_003023.1",
+      "taxid": "205895",
+      "length_bp": 1332
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Sedoreoviridae",
+      "accession": "NC_006009.1",
+      "taxid": "40050",
+      "length_bp": 758
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Partitiviridae",
+      "accession": "NC_017989.1",
+      "taxid": "1183241",
+      "length_bp": 1577
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Spinareoviridae",
+      "accession": "NC_023820.1",
+      "taxid": "1462685",
+      "length_bp": 2130
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Sedoreoviridae",
+      "accession": "NC_007746.1",
+      "taxid": "246280",
+      "length_bp": 897
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Partitiviridae",
+      "accession": "NC_030878.1",
+      "taxid": "1849533",
+      "length_bp": 2403
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Spinareoviridae",
+      "accession": "NC_010743.1",
+      "taxid": "311228",
+      "length_bp": 4127
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Sedoreoviridae",
+      "accession": "NC_014514.1",
+      "taxid": "884200",
+      "length_bp": 2104
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Partitiviridae",
+      "accession": "NC_028251.1",
+      "taxid": "1573459",
+      "length_bp": 2462
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Spinareoviridae",
+      "accession": "NC_005175.1",
+      "taxid": "185782",
+      "length_bp": 909
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Sedoreoviridae",
+      "accession": "NC_007664.1",
+      "taxid": "306276",
+      "length_bp": 1082
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Partitiviridae",
+      "accession": "NC_010349.1",
+      "taxid": "425010",
+      "length_bp": 1793
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Spinareoviridae",
+      "accession": "NC_003758.1",
+      "taxid": "42475",
+      "length_bp": 1914
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Sedoreoviridae",
+      "accession": "NC_135475.1",
+      "taxid": "2682575",
+      "length_bp": 742
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Partitiviridae",
+      "accession": "NC_040397.1",
+      "taxid": "2045504",
+      "length_bp": 1990
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Spinareoviridae",
+      "accession": "NC_004184.1",
+      "taxid": "46839",
+      "length_bp": 3157
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Sedoreoviridae",
+      "accession": "NC_014524.1",
+      "taxid": "204269",
+      "length_bp": 1936
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Partitiviridae",
+      "accession": "NC_013110.1",
+      "taxid": "479713",
+      "length_bp": 2344
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Spinareoviridae",
+      "accession": "NC_003007.1",
+      "taxid": "205908",
+      "length_bp": 4056
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Sedoreoviridae",
+      "accession": "NC_012538.1",
+      "taxid": "411854",
+      "length_bp": 2559
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Partitiviridae",
+      "accession": "NC_003471.1",
+      "taxid": "37961",
+      "length_bp": 2135
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Spinareoviridae",
+      "accession": "NC_008733.1",
+      "taxid": "185954",
+      "length_bp": 4501
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Sedoreoviridae",
+      "accession": "NC_043183.1",
+      "taxid": "273810",
+      "length_bp": 2710
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Partitiviridae",
+      "accession": "NC_038827.1",
+      "taxid": "942041",
+      "length_bp": 2027
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Spinareoviridae",
+      "accession": "NC_038637.1",
+      "taxid": "994485",
+      "length_bp": 2057
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Sedoreoviridae",
+      "accession": "NC_022625.1",
+      "taxid": "1408137",
+      "length_bp": 811
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Partitiviridae",
+      "accession": "NC_007222.1",
+      "taxid": "296210",
+      "length_bp": 1500
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Spinareoviridae",
+      "accession": "NC_043367.1",
+      "taxid": "37368",
+      "length_bp": 1318
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Sedoreoviridae",
+      "accession": "NC_011507.2",
+      "taxid": "28875",
+      "length_bp": 3302
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Partitiviridae",
+      "accession": "NC_030480.1",
+      "taxid": "1685502",
+      "length_bp": 1682
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Spinareoviridae",
+      "accession": "NC_025803.1",
+      "taxid": "1388882",
+      "length_bp": 3944
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Sedoreoviridae",
+      "accession": "NC_040412.1",
+      "taxid": "1340801",
+      "length_bp": 981
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Partitiviridae",
+      "accession": "NC_040756.1",
+      "taxid": "2250452",
+      "length_bp": 1638
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Spinareoviridae",
+      "accession": "NC_078119.1",
+      "taxid": "226613",
+      "length_bp": 3928
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Sedoreoviridae",
+      "accession": "NC_038944.1",
+      "taxid": "10987",
+      "length_bp": 1726
+    },
+    {
+      "group": "dsrna",
+      "realm": "Riboviria",
+      "baltimore": "III (dsRNA)",
+      "viral_family": "Partitiviridae",
+      "accession": "NC_028494.1",
+      "taxid": "1756157",
+      "length_bp": 1576
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Duplodnaviria",
+      "baltimore": "I (dsDNA)",
+      "viral_family": "Connertonviridae",
+      "accession": "NC_041832.1",
+      "taxid": "2920889",
+      "length_bp": 14701
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Varidnaviria",
+      "baltimore": "I (dsDNA)",
+      "viral_family": "Tectiviridae",
+      "accession": "NC_005258.1",
+      "taxid": "236750",
+      "length_bp": 14935
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "Paulinoviridae",
+      "accession": "NC_003460.1",
+      "taxid": "189836",
+      "length_bp": 5804
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "Alphagokushoviridae",
+      "accession": "NC_015785.1",
+      "taxid": "913970",
+      "length_bp": 5514
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "Plectroviridae",
+      "accession": "NC_073761.1",
+      "taxid": "3071296",
+      "length_bp": 7878
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Duplodnaviria",
+      "baltimore": "I (dsDNA)",
+      "viral_family": "unclassified",
+      "accession": "NC_070767.1",
+      "taxid": "2419947",
+      "length_bp": 14927
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Varidnaviria",
+      "baltimore": "I (dsDNA)",
+      "viral_family": "Corticoviridae",
+      "accession": "NC_042121.1",
+      "taxid": "2099852",
+      "length_bp": 10584
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "Pieniviridae",
+      "accession": "NC_040341.1",
+      "taxid": "2219217",
+      "length_bp": 6357
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Varidnaviria",
+      "baltimore": "I (dsDNA)",
+      "viral_family": "Finnlakeviridae",
+      "accession": "NC_047837.1",
+      "taxid": "2023716",
+      "length_bp": 9174
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "Eubullaviridae",
+      "accession": "NC_001422.1",
+      "taxid": "2886930",
+      "length_bp": 5386
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "Groupodiviridae",
+      "accession": "NC_018862.1",
+      "taxid": "1234888",
+      "length_bp": 4472
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Duplodnaviria",
+      "baltimore": "I (dsDNA)",
+      "viral_family": "Demerecviridae",
+      "accession": "NC_042564.1",
+      "taxid": "2932881",
+      "length_bp": 14504
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "Pleolipoviridae",
+      "accession": "NC_048157.1",
+      "taxid": "2507576",
+      "length_bp": 9296
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "Pichoviridae",
+      "accession": "NC_027638.1",
+      "taxid": "1655651",
+      "length_bp": 4671
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "Inoviridae",
+      "accession": "NC_073750.1",
+      "taxid": "2652757",
+      "length_bp": 7180
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "Betagokushoviridae",
+      "accession": "NC_027637.1",
+      "taxid": "1655650",
+      "length_bp": 4656
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Varidnaviria",
+      "baltimore": "I (dsDNA)",
+      "viral_family": "Autolykiviridae",
+      "accession": "NC_055062.1",
+      "taxid": "1881268",
+      "length_bp": 10611
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Varidnaviria",
+      "baltimore": "I (dsDNA)",
+      "viral_family": "Tectiviridae",
+      "accession": "NC_074561.1",
+      "taxid": "1260287",
+      "length_bp": 14444
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "Paulinoviridae",
+      "accession": "NC_045425.1",
+      "taxid": "1640445",
+      "length_bp": 5688
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "Alphagokushoviridae",
+      "accession": "NC_003438.1",
+      "taxid": "2928746",
+      "length_bp": 4421
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "Plectroviridae",
+      "accession": "NC_001341.1",
+      "taxid": "1977403",
+      "length_bp": 4491
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "unclassified",
+      "accession": "NC_040374.1",
+      "taxid": "2219136",
+      "length_bp": 5004
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Varidnaviria",
+      "baltimore": "I (dsDNA)",
+      "viral_family": "Corticoviridae",
+      "accession": "NC_000867.1",
+      "taxid": "2905728",
+      "length_bp": 10079
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "Eubullaviridae",
+      "accession": "NC_007825.1",
+      "taxid": "338108",
+      "length_bp": 5538
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "Pleolipoviridae",
+      "accession": "NC_047928.1",
+      "taxid": "1879051",
+      "length_bp": 11648
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "Pichoviridae",
+      "accession": "NC_027634.1",
+      "taxid": "1655647",
+      "length_bp": 4451
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "Inoviridae",
+      "accession": "NC_043029.1",
+      "taxid": "1346893",
+      "length_bp": 7648
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "Betagokushoviridae",
+      "accession": "NC_007461.1",
+      "taxid": "313629",
+      "length_bp": 4530
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Varidnaviria",
+      "baltimore": "I (dsDNA)",
+      "viral_family": "Autolykiviridae",
+      "accession": "NC_055064.1",
+      "taxid": "1881242",
+      "length_bp": 10579
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Varidnaviria",
+      "baltimore": "I (dsDNA)",
+      "viral_family": "Tectiviridae",
+      "accession": "NC_022094.1",
+      "taxid": "663237",
+      "length_bp": 14319
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "Alphagokushoviridae",
+      "accession": "NC_030476.1",
+      "taxid": "1676182",
+      "length_bp": 5184
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "Plectroviridae",
+      "accession": "NC_001270.2",
+      "taxid": "93224",
+      "length_bp": 6825
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "unclassified",
+      "accession": "NC_040328.1",
+      "taxid": "2219135",
+      "length_bp": 5360
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "Eubullaviridae",
+      "accession": "NC_007818.1",
+      "taxid": "338101",
+      "length_bp": 6068
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "Pleolipoviridae",
+      "accession": "NC_048158.1",
+      "taxid": "2507577",
+      "length_bp": 9368
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "Pichoviridae",
+      "accession": "NC_027643.1",
+      "taxid": "1655657",
+      "length_bp": 4654
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "Inoviridae",
+      "accession": "NC_023586.1",
+      "taxid": "1460070",
+      "length_bp": 8460
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "Betagokushoviridae",
+      "accession": "NC_002194.1",
+      "taxid": "105154",
+      "length_bp": 4563
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Varidnaviria",
+      "baltimore": "I (dsDNA)",
+      "viral_family": "Autolykiviridae",
+      "accession": "NC_055063.1",
+      "taxid": "1881303",
+      "length_bp": 10272
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Varidnaviria",
+      "baltimore": "I (dsDNA)",
+      "viral_family": "Tectiviridae",
+      "accession": "NC_006945.1",
+      "taxid": "307240",
+      "length_bp": 14844
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "Plectroviridae",
+      "accession": "NC_009987.1",
+      "taxid": "455649",
+      "length_bp": 7870
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "unclassified",
+      "accession": "NC_040342.1",
+      "taxid": "2219134",
+      "length_bp": 5398
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "Eubullaviridae",
+      "accession": "NC_007824.1",
+      "taxid": "338107",
+      "length_bp": 6051
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "Pleolipoviridae",
+      "accession": "NC_013758.1",
+      "taxid": "710112",
+      "length_bp": 8082
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "Pichoviridae",
+      "accession": "NC_029012.1",
+      "taxid": "1655644",
+      "length_bp": 4623
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "Inoviridae",
+      "accession": "NC_073753.1",
+      "taxid": "3071317",
+      "length_bp": 6372
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "Betagokushoviridae",
+      "accession": "NC_048874.1",
+      "taxid": "2720215",
+      "length_bp": 4526
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Varidnaviria",
+      "baltimore": "I (dsDNA)",
+      "viral_family": "Autolykiviridae",
+      "accession": "NC_055066.1",
+      "taxid": "1881315",
+      "length_bp": 10046
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Varidnaviria",
+      "baltimore": "I (dsDNA)",
+      "viral_family": "Tectiviridae",
+      "accession": "NC_011523.1",
+      "taxid": "2880538",
+      "length_bp": 14398
+    },
+    {
+      "group": "small_dna_phage",
+      "realm": "Floreoviria",
+      "baltimore": "II (ssDNA)",
+      "viral_family": "Plectroviridae",
+      "accession": "NC_003793.1",
+      "taxid": "185959",
+      "length_bp": 7768
+    }
+  ],
+  "bootstrap_draws": 1000,
+  "cv_family_folds": {
+    "Betagokushoviridae": 0,
+    "Connertonviridae": 1,
+    "Atkinsviridae": 2,
+    "Pieniviridae": 3,
+    "Secoviridae": 4,
+    "Peribunyaviridae": 0,
+    "unclassified": 1,
+    "Picornaviridae": 2,
+    "Plectroviridae": 3,
+    "Coronaviridae": 4,
+    "Potyviridae": 0,
+    "Betaflexiviridae": 1,
+    "Partitiviridae": 2,
+    "Phenuiviridae": 3,
+    "Rhabdoviridae": 4,
+    "Paramyxoviridae": 0,
+    "Alphagokushoviridae": 1,
+    "Eubullaviridae": 2,
+    "Spinareoviridae": 3,
+    "Sedoreoviridae": 4,
+    "Steitzviridae": 0,
+    "Fiersviridae": 1,
+    "Tectiviridae": 2,
+    "Hantaviridae": 3,
+    "Paulinoviridae": 4,
+    "Autolykiviridae": 0,
+    "Pichoviridae": 1,
+    "Pleolipoviridae": 2,
+    "Tombusviridae": 3,
+    "Corticoviridae": 4,
+    "Flaviviridae": 0,
+    "Finnlakeviridae": 1,
+    "Demerecviridae": 2,
+    "Arenaviridae": 3,
+    "Inoviridae": 4,
+    "Botourmiaviridae": 0,
+    "Groupodiviridae": 1
+  }
+}

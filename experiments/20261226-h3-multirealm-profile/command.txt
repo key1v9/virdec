@@ -1,0 +1,1 @@
+uv run python scripts/run_h3_profile.py --n-workers 4
