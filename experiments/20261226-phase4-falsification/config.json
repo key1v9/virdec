@@ -1,0 +1,68 @@
+{
+  "base_commit": "d00c665fefb04f617d21ffc6a936398ed2f198e3",
+  "boltzmann": 20,
+  "controls": [
+    "A118",
+    "A418",
+    "A144",
+    "A152"
+  ],
+  "h2_seed": 42,
+  "inputs": {
+    "data/raw/fremin2023/fremin2023_all.cm": "e82d5258d878cc87db15b27506ce9b1ce3f558c452147f256f97c915f2344bab",
+    "data/raw/fremin2023/mmc2.zip": "414a3fb4e3b87368c658706d64a5341c7172bc69d147ab90ff9198b03b95469e",
+    "data/raw/fremin2023/mmc4.zip": "d6280d29f8e642d572476b7fd91d683c1249222170b697f2eced46b29e581025",
+    "data/raw/refseq_viral/tier1_cds.bed": "5080aed3869248c58f7a6dbe80736ecefa74e3460ea0c1ba7ccb0f656cb0bf10",
+    "data/raw/refseq_viral/tier1_cds.gff3": "855f31b11ae9985eaf88ca5ef2fcb997b1bbcd6076d1ed3a35f91b7430f79049",
+    "data/raw/refseq_viral/tier1_genomes.fna": "1d93f9986156a1c2c0a9d4525fd842adb7833038c35775fed2de1d8297281df6",
+    "data/raw/rfam/Rfam.cm.gz": "12ee654602c581f5a6da414e7525c89ce1d826d4adeea0c7358db89c756197b8",
+    "data/raw/rfam/Rfam.seed.gz": "64811e9f259bac9c0b66bda33d1fc9aea18581541ac447c9830ff267ab89ebb9",
+    "experiments/20261226-h2-catalog-v2/outputs/batched_cmsearch_hits.tsv": "ab4984903c7b87f9c916b78943538ffa7e2d5666a794402e540ca0b2cc2b20bf",
+    "experiments/20261226-h2-catalog-v2/outputs/candidate_catalog_v2.json": "c14b64c8fe148d3e135971ebaf40149273f6928451ba73967b7658fc16422c72",
+    "experiments/20261226-h2-catalog-v2/outputs/h2_evidence.zip": "f5c397189c2d0e89cbdf364192432c8e073909972e54cd957e162a070097184d",
+    "experiments/20261226-h2-catalog-v2/outputs/rscape_significant_pairs.tsv": "dd7738cc25cfde991dc77a8cfd21e8d770a8f6f5bbb8800cf8fc83c49502d429",
+    "experiments/20261226-h2-catalog-v2/outputs/stage1_recruit_overlaps.tsv": "00f5b008cab018c4cc6ca024cec52d4576d0f5d316420d5a2b12f35f2f0bfeb6",
+    "experiments/20261226-h2-discover-candidates/outputs/alignments/A107.sto": "23007a2cc1b631044e59cf71ac5bf02788ffea9633e949a587caf9e35dd8cd4d",
+    "experiments/20261226-h2-discover-candidates/outputs/alignments/A118.sto": "901156ba25481cce49d1195cce14b476e3e10ec15db843a36cfac5020a8ae3ca",
+    "experiments/20261226-h2-discover-candidates/outputs/alignments/A144.sto": "22d809cf49e7ec236f99d2cba5608022ee3baa540d671b21f8d9b41a21b17533",
+    "experiments/20261226-h2-discover-candidates/outputs/alignments/A152.sto": "2d9076cdc3f680b2750c68a62c47c3e892f86f576fba9a9dac359c972ebb6277",
+    "experiments/20261226-h2-discover-candidates/outputs/alignments/A238.sto": "ff28e41f96e937fac1b345fe052fd907a48ba4f45a94d67fe6dd78c2341c8698",
+    "experiments/20261226-h2-discover-candidates/outputs/alignments/A418.sto": "72ba15f6ca7d10af31eeb783d5e89f7bb873be4041fc3e67cac5e2f9ec6fe738",
+    "experiments/20261226-h2-discover-candidates/outputs/alignments/A424.sto": "9881d43c108306032bab7d5358cf33191b85f784a10dba7a420ffadbae1b6b65",
+    "experiments/20261226-h2-discover-candidates/outputs/alignments/A462.sto": "8c885f0be06a9bcf7b5dbe720ed6c78e38049ecf2e9016b8f1df934cc9eb08eb",
+    "experiments/20261226-h2-discover-candidates/outputs/alignments/A602.sto": "e76b9011dcf836ebf62fb7ea11d22f021b9c28cde423d5260eb0495d8612eb88",
+    "experiments/20261226-h2-discover-candidates/outputs/candidate_catalog.json": "cdf98251e30579fb88c3058c85814bd26546ac5d9ff43f56256f90aab1e28812"
+  },
+  "per_alignment": 100,
+  "per_locus": 500,
+  "primary": [
+    "A107",
+    "A238",
+    "A424",
+    "A462",
+    "A602"
+  ],
+  "rscape_E": 0.05,
+  "score_commit": "d00c665fefb04f617d21ffc6a936398ed2f198e3",
+  "seed": 20261226,
+  "significance": 0.01,
+  "source": {
+    "scripts/run_phase4_falsification.py": "668b05298e0be8f68010972892cf5e2760ef028e9bd6b92008c5a262e0dda4e6",
+    "src/virdec/falsify/covariation.py": "a567f39fcb7c9951b6064ae7c4fa801fba1cd1d255ab79d9e7bc7ef1c4e8a611",
+    "src/virdec/falsify/nulls.py": "13441c2e05e87e8e08b8240e4d058257655ed96bb88353014ee38ade761f30ea"
+  },
+  "tree_view": "topo",
+  "versions": {
+    "R-scape": "2.6.22",
+    "RNAalifold": "2.8.0",
+    "ViennaRNA": "2.8.0",
+    "biopython": "1.89",
+    "blastn": "2.17.0+",
+    "mafft": "7.526",
+    "numpy": "2.5.5",
+    "python": "3.13.12",
+    "scipy": "1.18.1",
+    "tblastx": "tblastx: 2.17.0+"
+  },
+  "workers": 2
+}

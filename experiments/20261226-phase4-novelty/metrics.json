@@ -1,0 +1,60 @@
+{
+  "deduplicated_literature_records": 175,
+  "elapsed_seconds": 125.294,
+  "literature_topic_counts": {
+    "author_groups": {
+      "crossref": 436234,
+      "europe_pmc": 0,
+      "pmc": 114,
+      "preprints": 46875,
+      "pubmed": 3
+    },
+    "internal_rdrp": {
+      "crossref": 568950,
+      "europe_pmc": 3,
+      "pmc": 197,
+      "preprints": 64175,
+      "pubmed": 3
+    },
+    "model_phage": {
+      "crossref": 1013,
+      "europe_pmc": 25,
+      "pmc": 1132,
+      "preprints": 204,
+      "pubmed": 21
+    },
+    "older_comparators": {
+      "crossref": 361720,
+      "europe_pmc": 97,
+      "pmc": 1962,
+      "preprints": 0,
+      "pubmed": 98
+    },
+    "prior_catalogs": {
+      "crossref": 190638,
+      "europe_pmc": 42,
+      "pmc": 457,
+      "preprints": 0,
+      "pubmed": 38
+    }
+  },
+  "output_manifest_sha256": "3a05cf4e2e766e8962e069a2de83f1c46d2a53a46dcd05060adb69505ee277c2",
+  "primary_verdicts": {
+    "A107": "CLEAN_ARTIFACTS_WITH_CANONICAL_LOCUS_PROJECTION_NOTE",
+    "A238": "PUBLISHED_NUCLEOTIDE_MATCH_REVIEW",
+    "A424": "CLEAN_ARTIFACTS_WITH_CANONICAL_LOCUS_PROJECTION_NOTE",
+    "A462": "CLEAN_ARTIFACTS_WITH_CANONICAL_LOCUS_PROJECTION_NOTE",
+    "A602": "CLEAN_ARTIFACTS_WITH_CANONICAL_LOCUS_PROJECTION_NOTE"
+  },
+  "sequence_flagged_loci": {
+    "A107": 24,
+    "A118": 1,
+    "A144": 38,
+    "A152": 11,
+    "A238": 42,
+    "A418": 0,
+    "A424": 0,
+    "A462": 2,
+    "A602": 0
+  }
+}

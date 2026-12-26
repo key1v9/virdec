@@ -1,0 +1,2 @@
+# HEAD d00c665fefb04f617d21ffc6a936398ed2f198e3
+uv run python scripts/run_phase4_novelty.py --run-dir /Users/key/virdec/experiments/20261226-phase4-novelty

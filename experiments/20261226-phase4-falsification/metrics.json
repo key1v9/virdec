@@ -1,0 +1,299 @@
+{
+  "alignment_draws": 2000,
+  "discoveries": 0,
+  "elapsed_seconds": 5251.771440982819,
+  "families": [
+    {
+      "adjusted_ga_pass": true,
+      "blocks": [
+        "STRICT_RFAM",
+        "PHYLO_MASK_MISMATCH"
+      ],
+      "boundary": 0,
+      "conjunction": {
+        "bh": 0.00249500998003992,
+        "by": 0.005696939454424484,
+        "id": "A107",
+        "p_conj": 0.001996007984031936,
+        "p_mfe_dinuc": 0.001996007984031936,
+        "p_mfe_syncodon": 0.001996007984031936,
+        "p_tree_dinuc": 0.001996007984031936,
+        "p_tree_syncodon": 0.001996007984031936,
+        "primary": true,
+        "status": "PASS",
+        "subset": "clean"
+      },
+      "fremin_batch": 39,
+      "fremin_standalone": 205,
+      "ga": 0,
+      "id": "A107",
+      "identity": "UNRESOLVED",
+      "rfam_batch": 7,
+      "rfam_standalone": 31,
+      "strict_raw_fremin_pass": false,
+      "strict_raw_rfam_pass": false,
+      "support": "PASS",
+      "verdict": "BLOCKED"
+    },
+    {
+      "adjusted_ga_pass": true,
+      "blocks": [
+        "STRICT_RFAM",
+        "SUPPORT_FAIL",
+        "PHYLO_MASK_MISMATCH"
+      ],
+      "boundary": 0,
+      "conjunction": {
+        "bh": 0.00249500998003992,
+        "by": 0.005696939454424484,
+        "id": "A238",
+        "p_conj": 0.001996007984031936,
+        "p_mfe_dinuc": 0.001996007984031936,
+        "p_mfe_syncodon": 0.001996007984031936,
+        "p_tree_dinuc": 0.001996007984031936,
+        "p_tree_syncodon": 0.001996007984031936,
+        "primary": true,
+        "status": "PASS",
+        "subset": "clean"
+      },
+      "fremin_batch": 39,
+      "fremin_standalone": null,
+      "ga": 0,
+      "id": "A238",
+      "identity": "UNRESOLVED",
+      "rfam_batch": 4,
+      "rfam_standalone": null,
+      "strict_raw_fremin_pass": false,
+      "strict_raw_rfam_pass": false,
+      "support": "FAIL",
+      "verdict": "BLOCKED"
+    },
+    {
+      "adjusted_ga_pass": true,
+      "blocks": [
+        "SUPPORT_UNDERPOWERED_INCONCLUSIVE",
+        "ALIGNMENT_VETO",
+        "PHYLO_MASK_MISMATCH"
+      ],
+      "boundary": 0,
+      "conjunction": {
+        "bh": 0.00249500998003992,
+        "by": 0.005696939454424484,
+        "id": "A424",
+        "p_conj": 0.001996007984031936,
+        "p_mfe_dinuc": 0.001996007984031936,
+        "p_mfe_syncodon": 0.001996007984031936,
+        "p_tree_dinuc": 0.001996007984031936,
+        "p_tree_syncodon": 0.001996007984031936,
+        "primary": true,
+        "status": "PASS",
+        "subset": "clean"
+      },
+      "fremin_batch": 2,
+      "fremin_standalone": null,
+      "ga": 0,
+      "id": "A424",
+      "identity": "UNRESOLVED",
+      "rfam_batch": 0,
+      "rfam_standalone": null,
+      "strict_raw_fremin_pass": false,
+      "strict_raw_rfam_pass": true,
+      "support": "UNDERPOWERED_INCONCLUSIVE",
+      "verdict": "BLOCKED"
+    },
+    {
+      "adjusted_ga_pass": true,
+      "blocks": [
+        "SUPPORT_FAIL",
+        "PHYLO_MASK_MISMATCH"
+      ],
+      "boundary": 0,
+      "conjunction": {
+        "bh": 0.00249500998003992,
+        "by": 0.005696939454424484,
+        "id": "A462",
+        "p_conj": 0.001996007984031936,
+        "p_mfe_dinuc": 0.001996007984031936,
+        "p_mfe_syncodon": 0.001996007984031936,
+        "p_tree_dinuc": 0.001996007984031936,
+        "p_tree_syncodon": 0.001996007984031936,
+        "primary": true,
+        "status": "PASS",
+        "subset": "clean"
+      },
+      "fremin_batch": 2,
+      "fremin_standalone": null,
+      "ga": 0,
+      "id": "A462",
+      "identity": "UNRESOLVED",
+      "rfam_batch": 0,
+      "rfam_standalone": null,
+      "strict_raw_fremin_pass": false,
+      "strict_raw_rfam_pass": true,
+      "support": "FAIL",
+      "verdict": "BLOCKED"
+    },
+    {
+      "adjusted_ga_pass": true,
+      "blocks": [
+        "SUPPORT_UNDERPOWERED_INCONCLUSIVE",
+        "PHYLO_MASK_MISMATCH"
+      ],
+      "boundary": 0,
+      "conjunction": {
+        "bh": 0.007984031936127744,
+        "by": 0.018230206254158346,
+        "id": "A602",
+        "p_conj": 0.007984031936127744,
+        "p_mfe_dinuc": 0.001996007984031936,
+        "p_mfe_syncodon": 0.001996007984031936,
+        "p_tree_dinuc": 0.001996007984031936,
+        "p_tree_syncodon": 0.007984031936127744,
+        "primary": true,
+        "status": "BH_ONLY_DEPENDENCE_SENSITIVE",
+        "subset": "clean"
+      },
+      "fremin_batch": 2,
+      "fremin_standalone": null,
+      "ga": 0,
+      "id": "A602",
+      "identity": "UNRESOLVED",
+      "rfam_batch": 0,
+      "rfam_standalone": null,
+      "strict_raw_fremin_pass": false,
+      "strict_raw_rfam_pass": true,
+      "support": "UNDERPOWERED_INCONCLUSIVE",
+      "verdict": "BLOCKED"
+    },
+    {
+      "adjusted_ga_pass": true,
+      "blocks": [
+        "STRICT_RFAM",
+        "SUPPORT_UNDERPOWERED_INCONCLUSIVE"
+      ],
+      "boundary": 0,
+      "conjunction": {
+        "bh": null,
+        "by": null,
+        "id": "A118",
+        "p_conj": 0.2894211576846307,
+        "p_mfe_dinuc": 0.001996007984031936,
+        "p_mfe_syncodon": 0.001996007984031936,
+        "p_tree_dinuc": 0.2894211576846307,
+        "p_tree_syncodon": 0.2435129740518962,
+        "primary": false,
+        "status": "CONTROL",
+        "subset": "clean"
+      },
+      "fremin_batch": 16,
+      "fremin_standalone": 151,
+      "ga": 0,
+      "id": "A118",
+      "identity": "UNRESOLVED",
+      "rfam_batch": 3,
+      "rfam_standalone": 15,
+      "strict_raw_fremin_pass": false,
+      "strict_raw_rfam_pass": false,
+      "support": "UNDERPOWERED_INCONCLUSIVE",
+      "verdict": "CONTROL"
+    },
+    {
+      "adjusted_ga_pass": true,
+      "blocks": [
+        "SUPPORT_UNDERPOWERED_INCONCLUSIVE"
+      ],
+      "boundary": 0,
+      "conjunction": {
+        "bh": null,
+        "by": null,
+        "id": "A418",
+        "p_conj": 1.0,
+        "p_mfe_dinuc": 1.0,
+        "p_mfe_syncodon": 1.0,
+        "p_tree_dinuc": 1.0,
+        "p_tree_syncodon": 1.0,
+        "primary": false,
+        "status": "CONTROL",
+        "subset": "clean"
+      },
+      "fremin_batch": 2,
+      "fremin_standalone": null,
+      "ga": 0,
+      "id": "A418",
+      "identity": "UNRESOLVED",
+      "rfam_batch": 0,
+      "rfam_standalone": null,
+      "strict_raw_fremin_pass": false,
+      "strict_raw_rfam_pass": true,
+      "support": "UNDERPOWERED_INCONCLUSIVE",
+      "verdict": "CONTROL"
+    },
+    {
+      "adjusted_ga_pass": false,
+      "blocks": [
+        "STRICT_RFAM",
+        "KNOWN_SCREEN",
+        "PHYLO_MASK_MISMATCH"
+      ],
+      "boundary": 0,
+      "conjunction": {
+        "bh": null,
+        "by": null,
+        "id": "A144",
+        "p_conj": 0.001996007984031936,
+        "p_mfe_dinuc": 0.001996007984031936,
+        "p_mfe_syncodon": 0.001996007984031936,
+        "p_tree_dinuc": 0.001996007984031936,
+        "p_tree_syncodon": 0.001996007984031936,
+        "primary": false,
+        "status": "CONTROL",
+        "subset": "clean"
+      },
+      "fremin_batch": 105,
+      "fremin_standalone": 291,
+      "ga": 0,
+      "id": "A144",
+      "identity": "KNOWN_FREMIN_SCREEN_POSITIVE",
+      "rfam_batch": 5,
+      "rfam_standalone": 21,
+      "strict_raw_fremin_pass": false,
+      "strict_raw_rfam_pass": false,
+      "support": "PASS",
+      "verdict": "CONTROL"
+    },
+    {
+      "adjusted_ga_pass": false,
+      "blocks": [
+        "STRICT_RFAM",
+        "KNOWN_SCREEN",
+        "PHYLO_MASK_MISMATCH"
+      ],
+      "boundary": 0,
+      "conjunction": {
+        "bh": null,
+        "by": null,
+        "id": "A152",
+        "p_conj": 0.001996007984031936,
+        "p_mfe_dinuc": 0.001996007984031936,
+        "p_mfe_syncodon": 0.001996007984031936,
+        "p_tree_dinuc": 0.001996007984031936,
+        "p_tree_syncodon": 0.001996007984031936,
+        "primary": false,
+        "status": "CONTROL",
+        "subset": "clean"
+      },
+      "fremin_batch": 127,
+      "fremin_standalone": null,
+      "ga": 0,
+      "id": "A152",
+      "identity": "KNOWN_FREMIN_SCREEN_POSITIVE",
+      "rfam_batch": 8,
+      "rfam_standalone": null,
+      "strict_raw_fremin_pass": false,
+      "strict_raw_rfam_pass": false,
+      "support": "PASS",
+      "verdict": "CONTROL"
+    }
+  ],
+  "score_loci": 822
+}

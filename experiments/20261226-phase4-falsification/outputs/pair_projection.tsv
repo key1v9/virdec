@@ -1,0 +1,475 @@
+id	subset	i	j	left	right	votes	total	status
+A107	full_fixed	44	99	44	99			MAPPED
+A107	full_fixed	45	98	45	98			MAPPED
+A107	full_fixed	46	97	46	97			MAPPED
+A107	full_fixed	50	93	50	93			MAPPED
+A107	full_fixed	51	92	51	92			MAPPED
+A107	full_fixed	52	91	52	91			MAPPED
+A107	full_fixed	54	88	54	88			MAPPED
+A107	full_fixed	55	87	55	87			MAPPED
+A107	overlap_removed_fixed	44	99	44	99			MAPPED
+A107	overlap_removed_fixed	45	98	45	98			MAPPED
+A107	overlap_removed_fixed	46	97	46	97			MAPPED
+A107	overlap_removed_fixed	50	93	50	93			MAPPED
+A107	overlap_removed_fixed	51	92	51	92			MAPPED
+A107	overlap_removed_fixed	52	91	52	91			MAPPED
+A107	overlap_removed_fixed	54	88	54	88			MAPPED
+A107	overlap_removed_fixed	55	87	55	87			MAPPED
+A107	clean_fixed	44	99	44	98			MAPPED
+A107	clean_fixed	45	98	45	97			MAPPED
+A107	clean_fixed	46	97	46	96			MAPPED
+A107	clean_fixed	50	93	50	92			MAPPED
+A107	clean_fixed	51	92	51	91			MAPPED
+A107	clean_fixed	52	91	52	90			MAPPED
+A107	clean_fixed	54	88	54	87			MAPPED
+A107	clean_fixed	55	87	55	86			MAPPED
+A107	clean_denovo	44	99	44	71	146	146	MAPPED
+A107	clean_denovo	45	98	45	70	145	145	MAPPED
+A107	clean_denovo	46	97	46	69	145	145	MAPPED
+A107	clean_denovo	50	93	50	65	142	144	MAPPED
+A107	clean_denovo	51	92	51	64	140	144	MAPPED
+A107	clean_denovo	52	91	52	63	140	145	MAPPED
+A107	clean_denovo	54	88	54	61	142	145	MAPPED
+A107	clean_denovo	55	87	55	60	142	145	MAPPED
+A107	clean_with_partial_fixed	44	99	44	99			MAPPED
+A107	clean_with_partial_fixed	45	98	45	98			MAPPED
+A107	clean_with_partial_fixed	46	97	46	97			MAPPED
+A107	clean_with_partial_fixed	50	93	50	93			MAPPED
+A107	clean_with_partial_fixed	51	92	51	92			MAPPED
+A107	clean_with_partial_fixed	52	91	52	91			MAPPED
+A107	clean_with_partial_fixed	54	88	54	88			MAPPED
+A107	clean_with_partial_fixed	55	87	55	87			MAPPED
+A107	clean_non_seed_denovo	44	99	42	69	120	120	MAPPED
+A107	clean_non_seed_denovo	45	98	43	68	119	119	MAPPED
+A107	clean_non_seed_denovo	46	97	44	67	119	119	MAPPED
+A107	clean_non_seed_denovo	50	93	48	63	116	118	MAPPED
+A107	clean_non_seed_denovo	51	92	49	62	114	118	MAPPED
+A107	clean_non_seed_denovo	52	91	50	61	114	119	MAPPED
+A107	clean_non_seed_denovo	54	88	52	59	116	119	MAPPED
+A107	clean_non_seed_denovo	55	87	53	58	116	119	MAPPED
+A238	full_fixed	165	223	165	223			MAPPED
+A238	full_fixed	166	222	166	222			MAPPED
+A238	full_fixed	167	220	167	220			MAPPED
+A238	full_fixed	169	216	169	216			MAPPED
+A238	full_fixed	170	215	170	215			MAPPED
+A238	full_fixed	171	214	171	214			MAPPED
+A238	full_fixed	172	210	172	210			MAPPED
+A238	full_fixed	173	209	173	209			MAPPED
+A238	overlap_removed_fixed	165	223	163	221			MAPPED
+A238	overlap_removed_fixed	166	222	164	220			MAPPED
+A238	overlap_removed_fixed	167	220	165	218			MAPPED
+A238	overlap_removed_fixed	169	216	167	214			MAPPED
+A238	overlap_removed_fixed	170	215	168	213			MAPPED
+A238	overlap_removed_fixed	171	214	169	212			MAPPED
+A238	overlap_removed_fixed	172	210	170	208			MAPPED
+A238	overlap_removed_fixed	173	209	171	207			MAPPED
+A238	clean_fixed	165	223	161	217			MAPPED
+A238	clean_fixed	166	222	162	216			MAPPED
+A238	clean_fixed	167	220	163	214			MAPPED
+A238	clean_fixed	169	216	165	210			MAPPED
+A238	clean_fixed	170	215	166	209			MAPPED
+A238	clean_fixed	171	214	167	208			MAPPED
+A238	clean_fixed	172	210	168	206			MAPPED
+A238	clean_fixed	173	209	169	205			MAPPED
+A238	clean_denovo	165	223	143	165	288	292	MAPPED
+A238	clean_denovo	166	222	144	164	288	292	MAPPED
+A238	clean_denovo	167	220	145	163	284	290	MAPPED
+A238	clean_denovo	169	216	147	161	279	287	MAPPED
+A238	clean_denovo	170	215	148	160	279	289	MAPPED
+A238	clean_denovo	171	214	149	159	279	287	MAPPED
+A238	clean_denovo	172	210	150	158	282	289	MAPPED
+A238	clean_denovo	173	209	151	157	282	287	MAPPED
+A238	clean_with_partial_fixed	165	223	163	219			MAPPED
+A238	clean_with_partial_fixed	166	222	164	218			MAPPED
+A238	clean_with_partial_fixed	167	220	165	216			MAPPED
+A238	clean_with_partial_fixed	169	216	167	212			MAPPED
+A238	clean_with_partial_fixed	170	215	168	211			MAPPED
+A238	clean_with_partial_fixed	171	214	169	210			MAPPED
+A238	clean_with_partial_fixed	172	210	170	208			MAPPED
+A238	clean_with_partial_fixed	173	209	171	207			MAPPED
+A238	clean_non_seed_denovo	165	223	143	165	277	281	MAPPED
+A238	clean_non_seed_denovo	166	222	144	164	277	281	MAPPED
+A238	clean_non_seed_denovo	167	220	145	163	273	279	MAPPED
+A238	clean_non_seed_denovo	169	216	147	161	268	276	MAPPED
+A238	clean_non_seed_denovo	170	215	148	160	268	278	MAPPED
+A238	clean_non_seed_denovo	171	214	149	159	268	276	MAPPED
+A238	clean_non_seed_denovo	172	210	150	158	271	278	MAPPED
+A238	clean_non_seed_denovo	173	209	151	157	271	276	MAPPED
+A424	full_fixed	30	96	30	96			MAPPED
+A424	full_fixed	31	95	31	95			MAPPED
+A424	full_fixed	32	94	32	94			MAPPED
+A424	full_fixed	33	93	33	93			MAPPED
+A424	full_fixed	34	92	34	92			MAPPED
+A424	full_fixed	35	91	35	91			MAPPED
+A424	overlap_removed_fixed	30	96	30	87			MAPPED
+A424	overlap_removed_fixed	31	95	31	86			MAPPED
+A424	overlap_removed_fixed	32	94	32	85			MAPPED
+A424	overlap_removed_fixed	33	93	33	84			MAPPED
+A424	overlap_removed_fixed	34	92	34	83			MAPPED
+A424	overlap_removed_fixed	35	91	35	82			MAPPED
+A424	clean_fixed	30	96	30	87			MAPPED
+A424	clean_fixed	31	95	31	86			MAPPED
+A424	clean_fixed	32	94	32	85			MAPPED
+A424	clean_fixed	33	93	33	84			MAPPED
+A424	clean_fixed	34	92	34	83			MAPPED
+A424	clean_fixed	35	91	35	82			MAPPED
+A424	clean_denovo	30	96	30	69	14	14	MAPPED
+A424	clean_denovo	31	95	31	68	14	14	MAPPED
+A424	clean_denovo	32	94	32	67	14	14	MAPPED
+A424	clean_denovo	33	93	33	66	14	14	MAPPED
+A424	clean_denovo	34	92	34	65	14	14	MAPPED
+A424	clean_denovo	35	91	35	64	14	14	MAPPED
+A424	clean_with_partial_fixed	30	96	30	87			MAPPED
+A424	clean_with_partial_fixed	31	95	31	86			MAPPED
+A424	clean_with_partial_fixed	32	94	32	85			MAPPED
+A424	clean_with_partial_fixed	33	93	33	84			MAPPED
+A424	clean_with_partial_fixed	34	92	34	83			MAPPED
+A424	clean_with_partial_fixed	35	91	35	82			MAPPED
+A424	clean_non_seed_denovo	30	96	30	69	9	9	MAPPED
+A424	clean_non_seed_denovo	31	95	31	68	9	9	MAPPED
+A424	clean_non_seed_denovo	32	94	32	67	9	9	MAPPED
+A424	clean_non_seed_denovo	33	93	33	66	9	9	MAPPED
+A424	clean_non_seed_denovo	34	92	34	65	9	9	MAPPED
+A424	clean_non_seed_denovo	35	91	35	64	9	9	MAPPED
+A462	full_fixed	22	48	22	48			MAPPED
+A462	full_fixed	23	47	23	47			MAPPED
+A462	full_fixed	24	46	24	46			MAPPED
+A462	full_fixed	28	42	28	42			MAPPED
+A462	full_fixed	29	41	29	41			MAPPED
+A462	full_fixed	30	40	30	40			MAPPED
+A462	full_fixed	31	39	31	39			MAPPED
+A462	full_fixed	32	38	32	38			MAPPED
+A462	full_fixed	52	80	52	80			MAPPED
+A462	full_fixed	53	79	53	79			MAPPED
+A462	full_fixed	54	78	54	78			MAPPED
+A462	full_fixed	55	77	55	77			MAPPED
+A462	full_fixed	57	75	57	75			MAPPED
+A462	full_fixed	58	74	58	74			MAPPED
+A462	full_fixed	59	73	59	73			MAPPED
+A462	full_fixed	60	72	60	72			MAPPED
+A462	full_fixed	61	71	61	71			MAPPED
+A462	full_fixed	62	70	62	70			MAPPED
+A462	full_fixed	81	108	81	108			MAPPED
+A462	full_fixed	82	107	82	107			MAPPED
+A462	full_fixed	83	106	83	106			MAPPED
+A462	full_fixed	84	105	84	105			MAPPED
+A462	full_fixed	87	101	87	101			MAPPED
+A462	full_fixed	89	99	89	99			MAPPED
+A462	full_fixed	90	98	90	98			MAPPED
+A462	full_fixed	91	97	91	97			MAPPED
+A462	overlap_removed_fixed	22	48	22	48			MAPPED
+A462	overlap_removed_fixed	23	47	23	47			MAPPED
+A462	overlap_removed_fixed	24	46	24	46			MAPPED
+A462	overlap_removed_fixed	28	42	28	42			MAPPED
+A462	overlap_removed_fixed	29	41	29	41			MAPPED
+A462	overlap_removed_fixed	30	40	30	40			MAPPED
+A462	overlap_removed_fixed	31	39	31	39			MAPPED
+A462	overlap_removed_fixed	32	38	32	38			MAPPED
+A462	overlap_removed_fixed	52	80	52	80			MAPPED
+A462	overlap_removed_fixed	53	79	53	79			MAPPED
+A462	overlap_removed_fixed	54	78	54	78			MAPPED
+A462	overlap_removed_fixed	55	77	55	77			MAPPED
+A462	overlap_removed_fixed	57	75	57	75			MAPPED
+A462	overlap_removed_fixed	58	74	58	74			MAPPED
+A462	overlap_removed_fixed	59	73	59	73			MAPPED
+A462	overlap_removed_fixed	60	72	60	72			MAPPED
+A462	overlap_removed_fixed	61	71	61	71			MAPPED
+A462	overlap_removed_fixed	62	70	62	70			MAPPED
+A462	overlap_removed_fixed	81	108	81	108			MAPPED
+A462	overlap_removed_fixed	82	107	82	107			MAPPED
+A462	overlap_removed_fixed	83	106	83	106			MAPPED
+A462	overlap_removed_fixed	84	105	84	105			MAPPED
+A462	overlap_removed_fixed	87	101	87	101			MAPPED
+A462	overlap_removed_fixed	89	99	89	99			MAPPED
+A462	overlap_removed_fixed	90	98	90	98			MAPPED
+A462	overlap_removed_fixed	91	97	91	97			MAPPED
+A462	clean_fixed	22	48	22	48			MAPPED
+A462	clean_fixed	23	47	23	47			MAPPED
+A462	clean_fixed	24	46	24	46			MAPPED
+A462	clean_fixed	28	42	28	42			MAPPED
+A462	clean_fixed	29	41	29	41			MAPPED
+A462	clean_fixed	30	40	30	40			MAPPED
+A462	clean_fixed	31	39	31	39			MAPPED
+A462	clean_fixed	32	38	32	38			MAPPED
+A462	clean_fixed	52	80	52	80			MAPPED
+A462	clean_fixed	53	79	53	79			MAPPED
+A462	clean_fixed	54	78	54	78			MAPPED
+A462	clean_fixed	55	77	55	77			MAPPED
+A462	clean_fixed	57	75	57	75			MAPPED
+A462	clean_fixed	58	74	58	74			MAPPED
+A462	clean_fixed	59	73	59	73			MAPPED
+A462	clean_fixed	60	72	60	72			MAPPED
+A462	clean_fixed	61	71	61	71			MAPPED
+A462	clean_fixed	62	70	62	70			MAPPED
+A462	clean_fixed	81	108	81	108			MAPPED
+A462	clean_fixed	82	107	82	107			MAPPED
+A462	clean_fixed	83	106	83	106			MAPPED
+A462	clean_fixed	84	105	84	105			MAPPED
+A462	clean_fixed	87	101	87	101			MAPPED
+A462	clean_fixed	89	99	89	99			MAPPED
+A462	clean_fixed	90	98	90	98			MAPPED
+A462	clean_fixed	91	97	91	97			MAPPED
+A462	clean_denovo	22	48	22	47	13	14	MAPPED
+A462	clean_denovo	23	47	23	46	13	14	MAPPED
+A462	clean_denovo	24	46	24	45	13	14	MAPPED
+A462	clean_denovo	28	42	28	41	13	14	MAPPED
+A462	clean_denovo	29	41	29	40	13	14	MAPPED
+A462	clean_denovo	30	40	30	39	13	14	MAPPED
+A462	clean_denovo	31	39	31	38	13	14	MAPPED
+A462	clean_denovo	32	38	32	37	13	14	MAPPED
+A462	clean_denovo	52	80	51	79	14	14	MAPPED
+A462	clean_denovo	53	79	52	78	14	14	MAPPED
+A462	clean_denovo	54	78	53	77	14	14	MAPPED
+A462	clean_denovo	55	77	54	76	14	14	MAPPED
+A462	clean_denovo	57	75	56	74	14	14	MAPPED
+A462	clean_denovo	58	74	57	73	14	14	MAPPED
+A462	clean_denovo	59	73	58	72	14	14	MAPPED
+A462	clean_denovo	60	72	59	71	14	14	MAPPED
+A462	clean_denovo	61	71	60	70	14	14	MAPPED
+A462	clean_denovo	62	70	61	69	14	14	MAPPED
+A462	clean_denovo	81	108	80	106	14	14	MAPPED
+A462	clean_denovo	82	107	81	105	14	14	MAPPED
+A462	clean_denovo	83	106	82	104	14	14	MAPPED
+A462	clean_denovo	84	105	83	103	14	14	MAPPED
+A462	clean_denovo	87	101	86	100	13	14	MAPPED
+A462	clean_denovo	89	99	88	98	13	14	MAPPED
+A462	clean_denovo	90	98	89	97	13	14	MAPPED
+A462	clean_denovo	91	97	90	96	13	14	MAPPED
+A462	clean_with_partial_fixed	22	48	22	48			MAPPED
+A462	clean_with_partial_fixed	23	47	23	47			MAPPED
+A462	clean_with_partial_fixed	24	46	24	46			MAPPED
+A462	clean_with_partial_fixed	28	42	28	42			MAPPED
+A462	clean_with_partial_fixed	29	41	29	41			MAPPED
+A462	clean_with_partial_fixed	30	40	30	40			MAPPED
+A462	clean_with_partial_fixed	31	39	31	39			MAPPED
+A462	clean_with_partial_fixed	32	38	32	38			MAPPED
+A462	clean_with_partial_fixed	52	80	52	80			MAPPED
+A462	clean_with_partial_fixed	53	79	53	79			MAPPED
+A462	clean_with_partial_fixed	54	78	54	78			MAPPED
+A462	clean_with_partial_fixed	55	77	55	77			MAPPED
+A462	clean_with_partial_fixed	57	75	57	75			MAPPED
+A462	clean_with_partial_fixed	58	74	58	74			MAPPED
+A462	clean_with_partial_fixed	59	73	59	73			MAPPED
+A462	clean_with_partial_fixed	60	72	60	72			MAPPED
+A462	clean_with_partial_fixed	61	71	61	71			MAPPED
+A462	clean_with_partial_fixed	62	70	62	70			MAPPED
+A462	clean_with_partial_fixed	81	108	81	108			MAPPED
+A462	clean_with_partial_fixed	82	107	82	107			MAPPED
+A462	clean_with_partial_fixed	83	106	83	106			MAPPED
+A462	clean_with_partial_fixed	84	105	84	105			MAPPED
+A462	clean_with_partial_fixed	87	101	87	101			MAPPED
+A462	clean_with_partial_fixed	89	99	89	99			MAPPED
+A462	clean_with_partial_fixed	90	98	90	98			MAPPED
+A462	clean_with_partial_fixed	91	97	91	97			MAPPED
+A462	clean_non_seed_denovo	22	48	22	47	5	6	MAPPED
+A462	clean_non_seed_denovo	23	47	23	46	5	6	MAPPED
+A462	clean_non_seed_denovo	24	46	24	45	5	6	MAPPED
+A462	clean_non_seed_denovo	28	42	28	41	5	6	MAPPED
+A462	clean_non_seed_denovo	29	41	29	40	5	6	MAPPED
+A462	clean_non_seed_denovo	30	40	30	39	5	6	MAPPED
+A462	clean_non_seed_denovo	31	39	31	38	5	6	MAPPED
+A462	clean_non_seed_denovo	32	38	32	37	5	6	MAPPED
+A462	clean_non_seed_denovo	52	80	51	79	6	6	MAPPED
+A462	clean_non_seed_denovo	53	79	52	78	6	6	MAPPED
+A462	clean_non_seed_denovo	54	78	53	77	6	6	MAPPED
+A462	clean_non_seed_denovo	55	77	54	76	6	6	MAPPED
+A462	clean_non_seed_denovo	57	75	56	74	6	6	MAPPED
+A462	clean_non_seed_denovo	58	74	57	73	6	6	MAPPED
+A462	clean_non_seed_denovo	59	73	58	72	6	6	MAPPED
+A462	clean_non_seed_denovo	60	72	59	71	6	6	MAPPED
+A462	clean_non_seed_denovo	61	71	60	70	6	6	MAPPED
+A462	clean_non_seed_denovo	62	70	61	69	6	6	MAPPED
+A462	clean_non_seed_denovo	81	108	80	106	6	6	MAPPED
+A462	clean_non_seed_denovo	82	107	81	105	6	6	MAPPED
+A462	clean_non_seed_denovo	83	106	82	104	6	6	MAPPED
+A462	clean_non_seed_denovo	84	105	83	103	6	6	MAPPED
+A462	clean_non_seed_denovo	87	101	86	100	5	6	MAPPED
+A462	clean_non_seed_denovo	89	99	88	98	5	6	MAPPED
+A462	clean_non_seed_denovo	90	98	89	97	5	6	MAPPED
+A462	clean_non_seed_denovo	91	97	90	96	5	6	MAPPED
+A602	full_fixed	93	106	93	106			MAPPED
+A602	full_fixed	94	105	94	105			MAPPED
+A602	full_fixed	95	104	95	104			MAPPED
+A602	full_fixed	96	103	96	103			MAPPED
+A602	full_fixed	97	102	97	102			MAPPED
+A602	overlap_removed_fixed	93	106	93	106			MAPPED
+A602	overlap_removed_fixed	94	105	94	105			MAPPED
+A602	overlap_removed_fixed	95	104	95	104			MAPPED
+A602	overlap_removed_fixed	96	103	96	103			MAPPED
+A602	overlap_removed_fixed	97	102	97	102			MAPPED
+A602	clean_fixed	93	106	93	106			MAPPED
+A602	clean_fixed	94	105	94	105			MAPPED
+A602	clean_fixed	95	104	95	104			MAPPED
+A602	clean_fixed	96	103	96	103			MAPPED
+A602	clean_fixed	97	102	97	102			MAPPED
+A602	clean_denovo	93	106	93	106	9	9	MAPPED
+A602	clean_denovo	94	105	94	105	9	9	MAPPED
+A602	clean_denovo	95	104	95	104	9	9	MAPPED
+A602	clean_denovo	96	103	96	103	9	9	MAPPED
+A602	clean_denovo	97	102	97	102	9	9	MAPPED
+A602	clean_with_partial_fixed	93	106	93	106			MAPPED
+A602	clean_with_partial_fixed	94	105	94	105			MAPPED
+A602	clean_with_partial_fixed	95	104	95	104			MAPPED
+A602	clean_with_partial_fixed	96	103	96	103			MAPPED
+A602	clean_with_partial_fixed	97	102	97	102			MAPPED
+A602	clean_non_seed_denovo	93	106			0	0	UNMAPPED
+A602	clean_non_seed_denovo	94	105			0	0	UNMAPPED
+A602	clean_non_seed_denovo	95	104			0	0	UNMAPPED
+A602	clean_non_seed_denovo	96	103			0	0	UNMAPPED
+A602	clean_non_seed_denovo	97	102			0	0	UNMAPPED
+A118	full_fixed	29	43	29	43			MAPPED
+A118	full_fixed	30	42	30	42			MAPPED
+A118	full_fixed	31	41	31	41			MAPPED
+A118	full_fixed	32	40	32	40			MAPPED
+A118	full_fixed	33	39	33	39			MAPPED
+A118	overlap_removed_fixed	29	43	29	43			MAPPED
+A118	overlap_removed_fixed	30	42	30	42			MAPPED
+A118	overlap_removed_fixed	31	41	31	41			MAPPED
+A118	overlap_removed_fixed	32	40	32	40			MAPPED
+A118	overlap_removed_fixed	33	39	33	39			MAPPED
+A118	clean_fixed	29	43	13	27			MAPPED
+A118	clean_fixed	30	42	14	26			MAPPED
+A118	clean_fixed	31	41	15	25			MAPPED
+A118	clean_fixed	32	40	16	24			MAPPED
+A118	clean_fixed	33	39	17	23			MAPPED
+A118	clean_denovo	29	43	13	27	1	1	MAPPED
+A118	clean_denovo	30	42	14	26	1	1	MAPPED
+A118	clean_denovo	31	41	15	25	1	1	MAPPED
+A118	clean_denovo	32	40	16	24	1	1	MAPPED
+A118	clean_denovo	33	39	17	23	1	1	MAPPED
+A118	clean_with_partial_fixed	29	43	13	27			MAPPED
+A118	clean_with_partial_fixed	30	42	14	26			MAPPED
+A118	clean_with_partial_fixed	31	41	15	25			MAPPED
+A118	clean_with_partial_fixed	32	40	16	24			MAPPED
+A118	clean_with_partial_fixed	33	39	17	23			MAPPED
+A118	clean_non_seed_denovo	29	43			0	0	UNMAPPED
+A118	clean_non_seed_denovo	30	42			0	0	UNMAPPED
+A118	clean_non_seed_denovo	31	41			0	0	UNMAPPED
+A118	clean_non_seed_denovo	32	40			0	0	UNMAPPED
+A118	clean_non_seed_denovo	33	39			0	0	UNMAPPED
+A418	full_fixed	92	109	92	109			MAPPED
+A418	full_fixed	93	108	93	108			MAPPED
+A418	full_fixed	94	107	94	107			MAPPED
+A418	full_fixed	95	106	95	106			MAPPED
+A418	full_fixed	96	104	96	104			MAPPED
+A418	full_fixed	97	103	97	103			MAPPED
+A418	overlap_removed_fixed	92	109	92	109			MAPPED
+A418	overlap_removed_fixed	93	108	93	108			MAPPED
+A418	overlap_removed_fixed	94	107	94	107			MAPPED
+A418	overlap_removed_fixed	95	106	95	106			MAPPED
+A418	overlap_removed_fixed	96	104	96	104			MAPPED
+A418	overlap_removed_fixed	97	103	97	103			MAPPED
+A418	clean_fixed	92	109					LOST
+A418	clean_fixed	93	108					LOST
+A418	clean_fixed	94	107					LOST
+A418	clean_fixed	95	106					LOST
+A418	clean_fixed	96	104					LOST
+A418	clean_fixed	97	103					LOST
+A418	clean_denovo	92	109			0	0	UNMAPPED
+A418	clean_denovo	93	108			0	0	UNMAPPED
+A418	clean_denovo	94	107			0	0	UNMAPPED
+A418	clean_denovo	95	106			0	0	UNMAPPED
+A418	clean_denovo	96	104			0	0	UNMAPPED
+A418	clean_denovo	97	103			0	0	UNMAPPED
+A418	clean_with_partial_fixed	92	109					LOST
+A418	clean_with_partial_fixed	93	108					LOST
+A418	clean_with_partial_fixed	94	107					LOST
+A418	clean_with_partial_fixed	95	106					LOST
+A418	clean_with_partial_fixed	96	104					LOST
+A418	clean_with_partial_fixed	97	103					LOST
+A418	clean_non_seed_denovo	92	109			0	0	UNMAPPED
+A418	clean_non_seed_denovo	93	108			0	0	UNMAPPED
+A418	clean_non_seed_denovo	94	107			0	0	UNMAPPED
+A418	clean_non_seed_denovo	95	106			0	0	UNMAPPED
+A418	clean_non_seed_denovo	96	104			0	0	UNMAPPED
+A418	clean_non_seed_denovo	97	103			0	0	UNMAPPED
+A144	full_fixed	243	323	243	323			MAPPED
+A144	full_fixed	244	322	244	322			MAPPED
+A144	full_fixed	245	319	245	319			MAPPED
+A144	full_fixed	246	317	246	317			MAPPED
+A144	full_fixed	247	316	247	316			MAPPED
+A144	overlap_removed_fixed	243	323	225	257			MAPPED
+A144	overlap_removed_fixed	244	322	226	256			MAPPED
+A144	overlap_removed_fixed	245	319	227	253			MAPPED
+A144	overlap_removed_fixed	246	317	228	252			MAPPED
+A144	overlap_removed_fixed	247	316	229	251			MAPPED
+A144	clean_fixed	243	323	216	248			MAPPED
+A144	clean_fixed	244	322	217	247			MAPPED
+A144	clean_fixed	245	319	218	244			MAPPED
+A144	clean_fixed	246	317	219	243			MAPPED
+A144	clean_fixed	247	316	220	242			MAPPED
+A144	clean_denovo	243	323	109	125	122	124	MAPPED
+A144	clean_denovo	244	322	110	124	122	124	MAPPED
+A144	clean_denovo	245	319	111	122	120	122	MAPPED
+A144	clean_denovo	246	317	112	121	120	122	MAPPED
+A144	clean_denovo	247	316	113	120	120	122	MAPPED
+A144	clean_with_partial_fixed	243	323	222	254			MAPPED
+A144	clean_with_partial_fixed	244	322	223	253			MAPPED
+A144	clean_with_partial_fixed	245	319	224	250			MAPPED
+A144	clean_with_partial_fixed	246	317	225	249			MAPPED
+A144	clean_with_partial_fixed	247	316	226	248			MAPPED
+A144	clean_non_seed_denovo	243	323	106	122	108	110	MAPPED
+A144	clean_non_seed_denovo	244	322	107	121	108	110	MAPPED
+A144	clean_non_seed_denovo	245	319	108	119	106	108	MAPPED
+A144	clean_non_seed_denovo	246	317	109	118	106	108	MAPPED
+A144	clean_non_seed_denovo	247	316	110	117	106	108	MAPPED
+A152	full_fixed	62	93	62	93			MAPPED
+A152	full_fixed	63	92	63	92			MAPPED
+A152	full_fixed	64	91	64	91			MAPPED
+A152	full_fixed	65	89	65	89			MAPPED
+A152	full_fixed	66	87	66	87			MAPPED
+A152	full_fixed	69	84	69	84			MAPPED
+A152	full_fixed	70	83	70	83			MAPPED
+A152	full_fixed	71	82	71	82			MAPPED
+A152	full_fixed	72	81	72	81			MAPPED
+A152	full_fixed	73	80	73	80			MAPPED
+A152	overlap_removed_fixed	62	93	59	90			MAPPED
+A152	overlap_removed_fixed	63	92	60	89			MAPPED
+A152	overlap_removed_fixed	64	91	61	88			MAPPED
+A152	overlap_removed_fixed	65	89	62	86			MAPPED
+A152	overlap_removed_fixed	66	87	63	84			MAPPED
+A152	overlap_removed_fixed	69	84	66	81			MAPPED
+A152	overlap_removed_fixed	70	83	67	80			MAPPED
+A152	overlap_removed_fixed	71	82	68	79			MAPPED
+A152	overlap_removed_fixed	72	81	69	78			MAPPED
+A152	overlap_removed_fixed	73	80	70	77			MAPPED
+A152	clean_fixed	62	93	59	90			MAPPED
+A152	clean_fixed	63	92	60	89			MAPPED
+A152	clean_fixed	64	91	61	88			MAPPED
+A152	clean_fixed	65	89	62	86			MAPPED
+A152	clean_fixed	66	87	63	84			MAPPED
+A152	clean_fixed	69	84	66	81			MAPPED
+A152	clean_fixed	70	83	67	80			MAPPED
+A152	clean_fixed	71	82	68	79			MAPPED
+A152	clean_fixed	72	81	69	78			MAPPED
+A152	clean_fixed	73	80	70	77			MAPPED
+A152	clean_denovo	62	93	58	86	146	148	MAPPED
+A152	clean_denovo	63	92	59	85	146	150	MAPPED
+A152	clean_denovo	64	91	60	84	145	149	MAPPED
+A152	clean_denovo	65	89	61	83	147	150	MAPPED
+A152	clean_denovo	66	87	62	82	148	150	MAPPED
+A152	clean_denovo	69	84	65	79	148	150	MAPPED
+A152	clean_denovo	70	83	66	78	148	150	MAPPED
+A152	clean_denovo	71	82	67	77	148	150	MAPPED
+A152	clean_denovo	72	81	68	76	148	150	MAPPED
+A152	clean_denovo	73	80	69	75	148	150	MAPPED
+A152	clean_with_partial_fixed	62	93	59	90			MAPPED
+A152	clean_with_partial_fixed	63	92	60	89			MAPPED
+A152	clean_with_partial_fixed	64	91	61	88			MAPPED
+A152	clean_with_partial_fixed	65	89	62	86			MAPPED
+A152	clean_with_partial_fixed	66	87	63	84			MAPPED
+A152	clean_with_partial_fixed	69	84	66	81			MAPPED
+A152	clean_with_partial_fixed	70	83	67	80			MAPPED
+A152	clean_with_partial_fixed	71	82	68	79			MAPPED
+A152	clean_with_partial_fixed	72	81	69	78			MAPPED
+A152	clean_with_partial_fixed	73	80	70	77			MAPPED
+A152	clean_non_seed_denovo	62	93	52	80	140	141	MAPPED
+A152	clean_non_seed_denovo	63	92	53	79	140	143	MAPPED
+A152	clean_non_seed_denovo	64	91	54	78	139	142	MAPPED
+A152	clean_non_seed_denovo	65	89	55	77	141	143	MAPPED
+A152	clean_non_seed_denovo	66	87	56	76	142	143	MAPPED
+A152	clean_non_seed_denovo	69	84	59	73	142	143	MAPPED
+A152	clean_non_seed_denovo	70	83	60	72	142	143	MAPPED
+A152	clean_non_seed_denovo	71	82	61	71	142	143	MAPPED
+A152	clean_non_seed_denovo	72	81	62	70	142	143	MAPPED
+A152	clean_non_seed_denovo	73	80	63	69	142	143	MAPPED

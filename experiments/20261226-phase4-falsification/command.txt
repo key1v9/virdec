@@ -1,0 +1,13 @@
+# From the repository root at d00c665fefb04f617d21ffc6a936398ed2f198e3 with the Phase 4 source overlay.
+# Scoring started with the three files archived in outputs/score_source.zip (completed 103/822 loci before child quota termination),
+# then resumed atomically with --resume (zero changes to nulls.py/covariation.py scoring logic) to complete all 822/822 loci.
+uv run python scripts/run_phase4_falsification.py score --workers 6
+uv run python scripts/run_phase4_falsification.py score --workers 8 --resume
+# Disjoint evidence stage (Kill-Checks 1, 3b, 4), aggregation, and full SHA-256 verification:
+uv run python scripts/run_phase4_falsification.py evidence --workers 2
+uv run python scripts/run_phase4_falsification.py finish
+uv run python scripts/run_phase4_falsification.py verify
+uv run pytest tests/test_falsify_nulls.py
+uv run ruff check src/virdec/falsify/nulls.py src/virdec/falsify/covariation.py scripts/run_phase4_falsification.py tests/test_falsify_nulls.py
+# To replay all stages with the final runner, use a NEW path. Timings and source hashes will differ.
+# uv run python scripts/run_phase4_falsification.py all --workers 6 --run experiments/YYYYMMDD-phase4-replay

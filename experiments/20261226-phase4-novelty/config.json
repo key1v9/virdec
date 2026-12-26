@@ -1,0 +1,48 @@
+{
+  "adapter_panel_size": 21,
+  "blast_args": [
+    "-task",
+    "blastn-short",
+    "-evalue",
+    "10",
+    "-word_size",
+    "7",
+    "-outfmt",
+    "6 qseqid sseqid pident length qstart qend sstart send evalue bitscore qseq sseq"
+  ],
+  "calibration_controls": {
+    "A118": 44,
+    "A144": 204,
+    "A152": 197,
+    "A418": 13
+  },
+  "dust_args": [
+    "-level",
+    "20",
+    "-outfmt",
+    "interval"
+  ],
+  "generated_utc": "2026-12-26T20:32:14.145342+00:00",
+  "git_head": "d00c665fefb04f617d21ffc6a936398ed2f198e3",
+  "input_sha256": {
+    "catalog_v2_tsv": "4eb4b64d23e9ffc08f9c2e8511c20f69ca9473ce3e470ec970031f162be808a0",
+    "grammar_rules_catalog": "3b6b108c41a678f32c05dcfc8dbcbf8a6b2e67056baa18a1b96738194e183434",
+    "refseq_tier1_index": "c2164bf43581c7d0dc1cf29e95cc43818cfef184a46c1b5b6ac9760cc8a090d6",
+    "rscape_significant_pairs": "dd7738cc25cfde991dc77a8cfd21e8d770a8f6f5bbb8800cf8fc83c49502d429",
+    "stage1_recruit_overlaps": "00f5b008cab018c4cc6ca024cec52d4576d0f5d316420d5a2b12f35f2f0bfeb6",
+    "tier1_cds_gff3": "855f31b11ae9985eaf88ca5ef2fcb997b1bbcd6076d1ed3a35f91b7430f79049"
+  },
+  "primary_families": {
+    "A107": 160,
+    "A238": 339,
+    "A424": 19,
+    "A462": 14,
+    "A602": 11
+  },
+  "run_dir": "experiments/20261226-phase4-novelty",
+  "versions": {
+    "blastn": "blastn: 2.17.0+",
+    "dustmasker": "dustmasker: 1.0.0\n Package: blast 2.17.0, build Jul  1 2025 12:49:33",
+    "python": "3.13.12"
+  }
+}

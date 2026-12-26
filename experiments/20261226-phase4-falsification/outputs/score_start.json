@@ -1,0 +1,12 @@
+{
+  "git": "d00c665fefb04f617d21ffc6a936398ed2f198e3",
+  "locus_hash": "55816d44744b0534630721416d64a217967d1cf8648aee1bf5af4a4baaca9e8a",
+  "seed": 20261226,
+  "sources": {
+    "covariation.py": "2fde6cf8140888aa8ce3d62038a2c39c21047de197564cf1c473bdf441f302e4",
+    "nulls.py": "54ea533676b84437c7883ee51171eefd8f03b8181710cbd777685d3a70c7eddf",
+    "run_phase4_falsification.py": "fe9a372c38c38f52b3bd5efe70934002200153ca73aed758671b73d2c28eab60"
+  },
+  "start": 1798316252.835393,
+  "workers": 6
+}

@@ -1,0 +1,1002 @@
+id	key	locus	target	start	end	strand	cds	cds_start	cds_end	cds_strand	phase	codon_start	table	multi	partial	product	offset	cds_cov_frac	stage1	seeds	excluded	clean	clean_with_partial	clean_non_seed
+A107	h0	NC_074425.1:2274-2407:+	NC_074425.1	2274	2407	+	NC_074425.1_cds4	1999	3817	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A107		True	True	False
+A107	h1	NC_074597.1:2342-2475:+	NC_074597.1	2342	2475	+	NC_074597.1_cds3	2067	3867	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A107		True	True	False
+A107	h2	NC_074609.1:2477-2610:+	NC_074609.1	2477	2610	+	NC_074609.1_cds4	2205	4089	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A107		True	True	False
+A107	h3	NC_074586.1:2344-2477:+	NC_074586.1	2344	2477	+	NC_074586.1_cds3	2069	3926	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A107		True	True	False
+A107	h4	NC_074330.1:2265-2398:+	NC_074330.1	2265	2398	+	NC_074330.1_cds3	1990	3832	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A107		True	True	False
+A107	h5	NC_074329.1:2304-2437:+	NC_074329.1	2304	2437	+	NC_074329.1_cds3	2029	3904	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h6	NC_074316.1:2389-2522:+	NC_074316.1	2389	2522	+	NC_074316.1_cds3	2114	3968	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A107		True	True	False
+A107	h7	NC_074601.1:2363-2496:+	NC_074601.1	2363	2496	+	NC_074601.1_cds4	2088	3921	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A107		True	True	False
+A107	h8	NC_074341.1:2073-2206:+	NC_074341.1	2073	2206	+	NC_074341.1_cds3	1798	3601	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A107		True	True	False
+A107	h9	NC_074629.1:2710-2843:+	NC_074629.1	2710	2843	+	NC_074629.1_cds4	2459	4352	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A107		True	True	False
+A107	h11	NC_074591.1:2309-2442:+	NC_074591.1	2309	2442	+	NC_074591.1_cds3	2034	3858	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h12	NC_074607.1:2373-2506:+	NC_074607.1	2373	2506	+	NC_074607.1_cds3	2113	3901	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h13	NC_074262.1:2267-2400:+	NC_074262.1	2267	2400	+	NC_074262.1_cds3	1986	3834	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A107		True	True	False
+A107	h14	NC_074600.1:2498-2631:+	NC_074600.1	2498	2631	+	NC_074600.1_cds3	2226	4131	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h15	NC_074303.1:2567-2700:+	NC_074303.1	2567	2700	+	NC_074303.1_cds4	2295	4188	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h16	NC_074254.1:2341-2474:+	NC_074254.1	2341	2474	+	NC_074254.1_cds4	2081	3866	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h17	NC_074319.1:2293-2426:+	NC_074319.1	2293	2426	+	NC_074319.1_cds4	2018	3893	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h18	NC_074598.1:2794-2927:+	NC_074598.1	2794	2927	+	NC_074598.1_cds5	2522	4421	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h19	NC_074631.1:2704-2837:+	NC_074631.1	2704	2837	+	NC_074631.1_cds5	2429	4328	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A131		True	True	False
+A107	h20	NC_074339.1:2604-2737:+	NC_074339.1	2604	2737	+	NC_074339.1_cds4	2332	4207	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h21	NC_074347.1:2651-2784:+	NC_074347.1	2651	2784	+	NC_074347.1_cds4	2373	4281	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h22	NC_074323.1:2167-2300:+	NC_074323.1	2167	2300	+	NC_074323.1_cds3	1892	3695	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A131		True	True	False
+A107	h23	NC_074599.1:2533-2666:+	NC_074599.1	2533	2666	+	NC_074599.1_cds4	2258	4136	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h24	NC_074315.1:2507-2640:+	NC_074315.1	2507	2640	+	NC_074315.1_cds4	2214	4038	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h25	NC_074249.1:2228-2361:+	NC_074249.1	2228	2361	+	NC_074249.1_cds3	1965	3750	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A107		True	True	False
+A107	h26	NC_074606.1:2323-2456:+	NC_074606.1	2323	2456	+	NC_074606.1_cds4	2048	3920	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h27	NC_074244.1:2400-2533:+	NC_074244.1	2400	2533	+	NC_074244.1_cds3	2119	3931	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A107		True	True	False
+A107	h28	NC_074622.1:2900-3033:+	NC_074622.1	2900	3033	+	NC_074622.1_cds5	2625	4575	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h29	NC_074307.1:2472-2605:+	NC_074307.1	2472	2605	+	NC_074307.1_cds4	2152	4051	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h30	NC_074253.1:2338-2471:+	NC_074253.1	2338	2471	+	NC_074253.1_cds4	2060	3866	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h31	NC_074210.1:2253-2383:+	NC_074210.1	2253	2383	+	NC_074210.1_cds3	1975	3838	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h32	NC_074610.1:2853-2986:+	NC_074610.1	2853	2986	+	NC_074610.1_cds5	2608	4489	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h33	NC_074336.1:2233-2366:+	NC_074336.1	2233	2366	+	NC_074336.1_cds3	1958	3836	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h34	NC_074260.1:2296-2429:+	NC_074260.1	2296	2429	+	NC_074260.1_cds3	2021	3839	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h35	NC_074344.1:2298-2431:+	NC_074344.1	2298	2431	+	NC_074344.1_cds3	2023	3895	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h36	NC_074212.1:2324-2457:+	NC_074212.1	2324	2457	+	NC_074212.1_cds3	2049	3800	+	0	1	1	False	True	RNA-directed RNA polymerase	1	1.0			partial	False	True	False
+A107	h37	NC_074415.1:2580-2713:+	NC_074415.1	2580	2713	+	NC_074415.1_cds4	2305	4201	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A131		True	True	False
+A107	h38	NC_074211.1:2410-2536:+	NC_074211.1	2410	2536	+	NC_074211.1_cds3	2135	3935	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h39	NC_074343.1:2222-2355:+	NC_074343.1	2222	2355	+	NC_074343.1_cds4	1947	3750	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h40	NC_074619.1:2222-2352:+	NC_074619.1	2222	2352	+	NC_074619.1_cds4	1944	3747	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h41	NC_074322.1:2567-2700:+	NC_074322.1	2567	2700	+	NC_074322.1_cds4	2292	4191	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h42	NC_074267.1:2382-2515:+	NC_074267.1	2382	2515	+	NC_074267.1_cds3	2101	3949	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h43	NC_074484.1:2270-2403:+	NC_074484.1	2270	2403	+	NC_074484.1_cds3	2013	3801	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h44	NC_074398.1:2128-2261:+	NC_074398.1	2128	2261	+	NC_074398.1_cds3	1853	3680	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h45	NC_074251.1:2442-2575:+	NC_074251.1	2442	2575	+	NC_074251.1_cds3	2182	3994	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h46	NC_074595.1:2288-2421:+	NC_074595.1	2288	2421	+	NC_074595.1_cds4	2028	3870	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h47	NC_074605.1:2731-2864:+	NC_074605.1	2731	2864	+	NC_074605.1_cds5	2456	4355	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h48	NC_074588.1:3201-3334:+	NC_074588.1	3201	3334	+	NC_074588.1_cds5	2926	4879	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h49	NC_074602.1:2103-2236:+	NC_074602.1	2103	2236	+	NC_074602.1_cds3	1828	3706	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h50	NC_074624.1:2428-2561:+	NC_074624.1	2428	2561	+	NC_074624.1_cds3	2057	3998	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h51	NC_074401.1:2369-2502:+	NC_074401.1	2369	2502	+	NC_074401.1_cds4	2091	3897	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h52	NC_074483.1:2277-2410:+	NC_074483.1	2277	2410	+	NC_074483.1_cds3	2185	3802	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A131		True	True	False
+A107	h53	NC_074290.1:2833-2966:+	NC_074290.1	2833	2966	+	NC_074290.1_cds5	2540	4472	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h54	NC_074320.1:2057-2190:+	NC_074320.1	2057	2190	+	NC_074320.1_cds3	1782	3579	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h55	NC_074230.1:2269-2402:+	NC_074230.1	2269	2402	+	NC_074230.1_cds3	1994	3794	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h56	NC_074273.1:2306-2439:+	NC_074273.1	2306	2439	+	NC_074273.1_cds4	2028	3834	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h57	NC_074338.1:2229-2362:+	NC_074338.1	2229	2362	+	NC_074338.1_cds3	1954	3754	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h58	NC_074628.1:2803-2936:+	NC_074628.1	2803	2936	+	NC_074628.1_cds5	2525	4427	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h59	NC_074266.1:2319-2452:+	NC_074266.1	2319	2452	+	NC_074266.1_cds3	2041	3847	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h60	NC_074396.1:2450-2583:+	NC_074396.1	2450	2583	+	NC_074396.1_cds4	2175	4065	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h61	NC_074626.1:2342-2475:+	NC_074626.1	2342	2475	+	NC_074626.1_cds3	2064	3870	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h62	NC_074317.1:2582-2715:+	NC_074317.1	2582	2715	+	NC_074317.1_cds5	2307	4218	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A131		True	True	False
+A107	h63	NC_074245.1:2116-2248:+	NC_074245.1	2116	2248	+	NC_074245.1_cds3	1841	3671	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h64	NC_074313.1:2452-2579:+	NC_074313.1	2452	2579	+	NC_074313.1_cds3	2189	3989	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h65	NC_074318.1:2295-2428:+	NC_074318.1	2295	2428	+	NC_074318.1_cds3	2020	3823	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h66	NC_074616.1:2214-2347:+	NC_074616.1	2214	2347	+	NC_074616.1_cds3	1939	3745	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h67	NC_074243.1:2232-2365:+	NC_074243.1	2232	2365	+	NC_074243.1_cds3	1957	3760	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h68	NC_074432.1:2242-2375:+	NC_074432.1	2242	2375	+	NC_074432.1_cds3	1967	3791	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h69	NC_074280.1:2216-2348:+	NC_074280.1	2216	2348	+	NC_074280.1_cds3	1941	3788	+	0	1	1	False	True	RNA-directed RNA polymerase	1	1.0			partial	False	True	False
+A107	h70	NC_074289.1:2821-2954:+	NC_074289.1	2821	2954	+	NC_074289.1_cds5	2546	4424	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h71	NC_074331.1:2398-2531:+	NC_074331.1	2398	2531	+	NC_074331.1_cds3	2123	4031	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h72	NC_074312.1:2844-2977:+	NC_074312.1	2844	2977	+	NC_074312.1_cds5	2569	4519	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h73	NC_074590.1:2448-2581:+	NC_074590.1	2448	2581	+	NC_074590.1_cds4	2176	4063	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h74	NC_074250.1:2261-2393:+	NC_074250.1	2261	2393	+	NC_074250.1_cds3	1986	3786	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h75	NC_074630.1:2210-2343:+	NC_074630.1	2210	2343	+	NC_074630.1_cds4	1932	3750	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h76	NC_074301.1:2831-2964:+	NC_074301.1	2831	2964	+	NC_074301.1_cds4	2556	4452	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A131		True	True	False
+A107	h78	NC_074613.1:2373-2506:+	NC_074613.1	2373	2506	+	NC_074613.1_cds3	2098	3904	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h79	NC_074342.1:2692-2800:+	NC_074342.1	2692	2800	+	NC_074342.1_cds4	2411	4313	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h80	NC_074302.1:2376-2509:+	NC_074302.1	2376	2509	+	NC_074302.1_cds3	2101	3889	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h81	NC_074397.1:2577-2663:+	NC_074397.1	2577	2663	+	NC_074397.1_cds4	2290	4110	+	0	1	1	False	True	RNA-directed RNA polymerase	1	1.0			partial	False	True	False
+A107	h82	NC_074388.1:2401-2534:+	NC_074388.1	2401	2534	+	NC_074388.1_cds3	2126	3899	+	0	1	1	False	True	RNA-directed RNA polymerase	1	1.0			partial	False	True	False
+A107	h83	NC_074269.1:2352-2485:+	NC_074269.1	2352	2485	+	NC_074269.1_cds3	2074	3877	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h84	NC_074246.1:2169-2304:+	NC_074246.1	2169	2304	+	NC_074246.1_cds3	1896	3939	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0		A131		True	True	False
+A107	h85	NC_074589.1:2521-2638:+	NC_074589.1	2521	2638	+	NC_074589.1_cds4	2240	4139	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h86	NC_074321.1:2850-2983:+	NC_074321.1	2850	2983	+	NC_074321.1_cds5	2575	4513	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h87	NC_074412.1:2289-2422:+	NC_074412.1	2289	2422	+	NC_074412.1_cds3	1969	3823	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h88	NC_074573.1:2492-2625:+	NC_074573.1	2492	2625	+	NC_074573.1_cds4	2214	4020	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h89	NC_074617.1:2939-3072:+	NC_074617.1	2939	3072	+	NC_074617.1_cds6	2649	4566	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h90	NC_074621.1:2221-2351:+	NC_074621.1	2221	2351	+	NC_074621.1_cds4	1943	3746	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h91	NC_074270.1:2122-2255:+	NC_074270.1	2122	2255	+	NC_074270.1_cds3	1847	3644	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h92	NC_074335.1:2341-2474:+	NC_074335.1	2341	2474	+	NC_074335.1_cds3	2078	3944	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h93	NC_074268.1:2291-2424:+	NC_074268.1	2291	2424	+	NC_074268.1_cds3	2016	3834	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h94	NC_074402.1:2233-2366:+	NC_074402.1	2233	2366	+	NC_074402.1_cds3	1958	3758	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h95	NC_074410.1:2360-2486:+	NC_074410.1	2360	2486	+	NC_074410.1_cds3	2082	3885	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h96	NC_074611.1:2630-2762:+	NC_074611.1	2630	2762	+	NC_074611.1_cds5	2349	4239	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A131		True	True	False
+A107	h97	NC_074328.1:2414-2547:+	NC_074328.1	2414	2547	+	NC_074328.1_cds3	2136	3939	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h98	NC_074627.1:2540-2673:+	NC_074627.1	2540	2673	+	NC_074627.1_cds4	2265	4164	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h99	NC_074247.1:2200-2333:+	NC_074247.1	2200	2333	+	NC_074247.1_cds4	1925	3722	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h100	NC_074618.1:1971-2085:+	NC_074618.1	1971	2085	+	NC_074618.1_cds3	1692	3402	+	0	1	1	False	True	RNA-directed RNA polymerase	0	1.0			partial	False	True	False
+A107	h101	NC_074263.1:2189-2322:+	NC_074263.1	2189	2322	+	NC_074263.1_cds3	1914	3693	+	0	1	1	False	True	RNA-directed RNA polymerase	1	1.0			partial	False	True	False
+A107	h102	NC_074264.1:2287-2420:+	NC_074264.1	2287	2420	+	NC_074264.1_cds3	2012	3818	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h103	NC_074327.1:2455-2588:+	NC_074327.1	2455	2588	+	NC_074327.1_cds3	2177	3989	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h104	NC_074489.1:2542-2675:+	NC_074489.1	2542	2675	+	NC_074489.1_cds4	2264	4076	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h105	NC_074623.1:2249-2382:+	NC_074623.1	2249	2382	+	NC_074623.1_cds3	1854	3801	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h106	NC_074426.1:2037-2163:+	NC_074426.1	2037	2163	+	NC_074426.1_cds3	1762	3556	+	0	1	1	False	True	RNA-directed RNA polymerase	1	1.0			partial	False	True	False
+A107	h107	NC_074304.1:2372-2502:+	NC_074304.1	2372	2502	+	NC_074304.1_cds4	2097	3960	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h108	NC_074596.1:2631-2719:+	NC_074596.1	2631	2719	+	NC_074596.1_cds4	2350	4240	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h109	NC_074346.1:2186-2316:+	NC_074346.1	2186	2316	+	NC_074346.1_cds3	1920	3714	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h110	NC_074604.1:2275-2408:+	NC_074604.1	2275	2408	+	NC_074604.1_cds3	2000	3803	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h111	NC_074608.1:2657-2753:+	NC_074608.1	2657	2753	+	NC_074608.1_cds4	2376	4296	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h112	NC_074345.1:2643-2731:+	NC_074345.1	2643	2731	+	NC_074345.1_cds4	2362	4255	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h113	NC_074340.1:2214-2347:+	NC_074340.1	2214	2347	+	NC_074340.1_cds3	1939	3736	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h114	NC_074333.1:2637-2725:+	NC_074333.1	2637	2725	+	NC_074333.1_cds4	2398	3964	+	0	1	1	False	True	RNA-directed RNA polymerase	1	1.0			partial	False	True	False
+A107	h115	NC_074584.1:2237-2370:+	NC_074584.1	2237	2370	+	NC_074584.1_cds3	1962	3780	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h116	NC_074242.1:2553-2686:+	NC_074242.1	2553	2686	+	NC_074242.1_cds4	2278	4072	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h117	NC_074300.1:2663-2751:+	NC_074300.1	2663	2751	+	NC_074300.1_cds4	2382	4269	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h118	NC_074326.1:2606-2723:+	NC_074326.1	2606	2723	+	NC_074326.1_cds4	2316	4224	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A131		True	True	False
+A107	h119	NC_074585.1:2411-2516:+	NC_074585.1	2411	2516	+	NC_074585.1_cds3	2130	4026	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h120	NC_074612.1:2659-2747:+	NC_074612.1	2659	2747	+	NC_074612.1_cds5	2351	4334	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A131		True	True	False
+A107	h121	NC_074603.1:2613-2697:+	NC_074603.1	2613	2697	+	NC_074603.1_cds3	2326	4282	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h122	NC_074411.1:2240-2373:+	NC_074411.1	2240	2373	+	NC_074411.1_cds3	1965	3819	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h123	NC_074311.1:2624-2712:+	NC_074311.1	2624	2712	+	NC_074311.1_cds5	2343	4233	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h124	NC_074334.1:2281-2414:+	NC_074334.1	2281	2414	+	NC_074334.1_cds3	2006	3887	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h125	NC_074258.1:2479-2612:+	NC_074258.1	2479	2612	+	NC_074258.1_cds3	2174	4010	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h126	NC_074272.1:2377-2503:+	NC_074272.1	2377	2503	+	NC_074272.1_cds3	2102	3896	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h127	NC_074288.1:2427-2560:+	NC_074288.1	2427	2560	+	NC_074288.1_cds3	2146	4039	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h128	NC_074337.1:2664-2748:+	NC_074337.1	2664	2748	+	NC_074337.1_cds5	2380	4297	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h129	NC_074593.1:2640-2724:+	NC_074593.1	2640	2724	+	NC_074593.1_cds4	2353	4261	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h130	NC_074248.1:2203-2336:+	NC_074248.1	2203	2336	+	NC_074248.1_cds3	1895	3770	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h131	NC_074261.1:2524-2657:+	NC_074261.1	2524	2657	+	NC_074261.1_cds4	2240	4049	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h132	NC_074615.1:2275-2408:+	NC_074615.1	2275	2408	+	NC_074615.1_cds3	2000	3779	+	0	1	1	False	True	RNA-directed RNA polymerase	1	1.0			partial	False	True	False
+A107	h133	NC_074395.1:2073-2206:+	NC_074395.1	2073	2206	+	NC_074395.1_cds3	1798	3616	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h134	NC_074314.1:2339-2472:+	NC_074314.1	2339	2472	+	NC_074314.1_cds4	2064	3768	+	0	1	1	False	True	RNA-directed RNA polymerase	1	1.0			partial	False	True	False
+A107	h135	NC_074587.1:2631-2734:+	NC_074587.1	2631	2734	+	NC_074587.1_cds4	2350	4237	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h136	NC_074625.1:2593-2703:+	NC_074625.1	2593	2703	+	NC_074625.1_cds4	2298	4266	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A107	h137	NC_074325.1:2289-2422:+	NC_074325.1	2289	2422	+	NC_074325.1_cds3	2014	3865	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h138	NC_074614.1:2529-2636:+	NC_074614.1	2529	2636	+	NC_074614.1_cds4	2248	4067	+	0	1	1	False	True	RNA-directed RNA polymerase	1	1.0			partial	False	True	False
+A107	h139	NC_074257.1:2223-2356:+	NC_074257.1	2223	2356	+	NC_074257.1_cds3	1948	3748	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h140	NC_074310.1:2064-2197:+	NC_074310.1	2064	2197	+	NC_074310.1_cds3	1789	3589	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h141	NC_074287.1:2108-2235:+	NC_074287.1	2108	2235	+	NC_074287.1_cds3	1833	3633	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h142	NC_074620.1:2494-2582:+	NC_074620.1	2494	2582	+	NC_074620.1_cds4	2207	4127	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h143	NC_074428.1:2203-2336:+	NC_074428.1	2203	2336	+	NC_074428.1_cds3	1928	3725	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h144	NC_074209.1:2202-2321:+	NC_074209.1	2202	2321	+	NC_074209.1_cds3	1919	3794	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A107	h145	NC_074259.1:2276-2401:+	NC_074259.1	2276	2401	+	NC_074259.1_cds3	1993	3898	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A107	h146	NC_074332.1:2561-2645:+	NC_074332.1	2561	2645	+	NC_074332.1_cds3	2274	4227	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h147	NC_074513.1:2062-2195:+	NC_074513.1	2062	2195	+	NC_074513.1_cds3	1829	3671	+	0	1	1	False	True	RNA-directed RNA polymerase	1	1.0			partial	False	True	False
+A107	h148	NC_074308.1:2898-2998:+	NC_074308.1	2898	2998	+	NC_074308.1_cds6	2608	4513	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h149	NC_074283.1:2381-2514:+	NC_074283.1	2381	2514	+	NC_074283.1_cds3	2196	3993	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A131		True	True	False
+A107	h150	NC_074309.1:2317-2450:+	NC_074309.1	2317	2450	+	NC_074309.1_cds3	2045	3851	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h151	NC_074424.1:2225-2310:+	NC_074424.1	2225	2310	+	NC_074424.1_cds3	1941	3783	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A131		True	True	False
+A107	h152	NC_074460.1:2063-2183:+	NC_074460.1	2063	2183	+	NC_074460.1_cds3	1755	3888	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h153	NC_074482.1:2088-2218:+	NC_074482.1	2088	2218	+	NC_074482.1_cds3	1804	3613	+	0	1	1	False	True	RNA-directed RNA polymerase	1	1.0			partial	False	True	False
+A107	h154	NC_074187.1:2307-2400:+	NC_074187.1	2307	2400	+	NC_074187.1_cds3	2036	4007	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0		A107		True	True	False
+A107	h155	NC_074255.1:2200-2323:+	NC_074255.1	2200	2323	+	NC_074255.1_cds3	1877	3752	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h156	NC_074414.1:2593-2718:+	NC_074414.1	2593	2718	+	NC_074414.1_cds3	2310	4164	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A107	h157	NC_074229.1:2407-2539:+	NC_074229.1	2407	2539	+	NC_074229.1_cds3	2096	3974	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h158	NC_074423.1:2013-2143:+	NC_074423.1	2013	2143	+	NC_074423.1_cds3	1738	3529	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h159	NC_074431.1:2090-2197:+	NC_074431.1	2090	2197	+	NC_074431.1_cds3	2052	3960	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A107		True	True	False
+A107	h160	NC_074256.1:2303-2433:+	NC_074256.1	2303	2433	+	NC_074256.1_cds3	2028	3975	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A107	h161	NC_074390.1:2419-2549:+	NC_074390.1	2419	2549	+	NC_074390.1_cds4	2144	4097	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h0	NC_074326.1:3208-3352:+	NC_074326.1	3208	3352	+	NC_074326.1_cds4	2316	4224	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0		A238		True	True	False
+A238	h1	NC_074332.1:3218-3361:+	NC_074332.1	3218	3361	+	NC_074332.1_cds3	2274	4227	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A238		True	True	False
+A238	h2	NC_074333.1:3291-3434:+	NC_074333.1	3291	3434	+	NC_074333.1_cds4	2398	3964	+	0	1	1	False	True	RNA-directed RNA polymerase	1	1.0			partial	False	True	False
+A238	h3	NC_074625.1:3256-3400:+	NC_074625.1	3256	3400	+	NC_074625.1_cds4	2298	4266	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0		A238		True	True	False
+A238	h4	NC_074611.1:3232-3376:+	NC_074611.1	3232	3376	+	NC_074611.1_cds5	2349	4239	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h5	NC_074603.1:3269-3413:+	NC_074603.1	3269	3413	+	NC_074603.1_cds3	2326	4282	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h6	NC_074620.1:3108-3252:+	NC_074620.1	3108	3252	+	NC_074620.1_cds4	2207	4127	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h7	NC_074593.1:3242-3386:+	NC_074593.1	3242	3386	+	NC_074593.1_cds4	2353	4261	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0		A238		True	True	False
+A238	h8	NC_074587.1:3233-3372:+	NC_074587.1	3233	3372	+	NC_074587.1_cds4	2350	4237	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h9	NC_074345.1:3245-3389:+	NC_074345.1	3245	3389	+	NC_074345.1_cds4	2362	4255	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h10	NC_074337.1:3281-3425:+	NC_074337.1	3281	3425	+	NC_074337.1_cds5	2380	4297	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h11	NC_074596.1:3233-3377:+	NC_074596.1	3233	3377	+	NC_074596.1_cds4	2350	4240	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h12	NC_074261.1:3093-3237:+	NC_074261.1	3093	3237	+	NC_074261.1_cds4	2240	4049	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0		A238		True	True	False
+A238	h13	NC_074612.1:3261-3405:+	NC_074612.1	3261	3405	+	NC_074612.1_cds5	2351	4334	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h14	NC_074283.1:2998-3142:+	NC_074283.1	2998	3142	+	NC_074283.1_cds3	2196	3993	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h15	NC_074597.1:2908-3052:+	NC_074597.1	2908	3052	+	NC_074597.1_cds3	2067	3867	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h16	NC_074601.1:2948-3091:+	NC_074601.1	2948	3091	+	NC_074601.1_cds4	2088	3921	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h17	NC_074311.1:3226-3370:+	NC_074311.1	3226	3370	+	NC_074311.1_cds5	2343	4233	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h18	NC_074305.1:2951-3094:+	NC_074305.1	2951	3094	+	NC_074305.1_cds4	2109	3912	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h19	NC_074589.1:3123-3267:+	NC_074589.1	3123	3267	+	NC_074589.1_cds4	2240	4139	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h20	NC_074308.1:3500-3644:+	NC_074308.1	3500	3644	+	NC_074308.1_cds6	2608	4513	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h21	NC_074598.1:3360-3504:+	NC_074598.1	3360	3504	+	NC_074598.1_cds5	2522	4421	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h22	NC_074330.1:2868-3011:+	NC_074330.1	2868	3011	+	NC_074330.1_cds3	1990	3832	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h23	NC_074608.1:3274-3418:+	NC_074608.1	3274	3418	+	NC_074608.1_cds4	2376	4296	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h24	NC_074624.1:2994-3138:+	NC_074624.1	2994	3138	+	NC_074624.1_cds3	2057	3998	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h25	NC_074319.1:2861-3003:+	NC_074319.1	2861	3003	+	NC_074319.1_cds4	2018	3893	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h26	NC_074300.1:3262-3406:+	NC_074300.1	3262	3406	+	NC_074300.1_cds4	2382	4269	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h27	NC_074631.1:3270-3414:+	NC_074631.1	3270	3414	+	NC_074631.1_cds5	2429	4328	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h28	NC_074328.1:2983-3122:+	NC_074328.1	2983	3122	+	NC_074328.1_cds3	2136	3939	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0		A238		True	True	False
+A238	h29	NC_074424.1:2827-2966:+	NC_074424.1	2827	2966	+	NC_074424.1_cds3	1941	3783	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h30	NC_074302.1:2936-3080:+	NC_074302.1	2936	3080	+	NC_074302.1_cds3	2101	3889	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0		A238		True	True	False
+A238	h31	NC_074585.1:3016-3160:+	NC_074585.1	3016	3160	+	NC_074585.1_cds3	2130	4026	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h32	NC_074254.1:2907-3051:+	NC_074254.1	2907	3051	+	NC_074254.1_cds4	2081	3866	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h33	NC_074397.1:3233-3377:+	NC_074397.1	3233	3377	+	NC_074397.1_cds4	2290	4110	+	0	1	1	False	True	RNA-directed RNA polymerase	2	1.0			partial	False	True	False
+A238	h34	NC_074591.1:2911-3043:+	NC_074591.1	2911	3043	+	NC_074591.1_cds3	2034	3858	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h35	NC_074307.1:3038-3177:+	NC_074307.1	3038	3177	+	NC_074307.1_cds4	2152	4051	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h36	NC_074342.1:3306-3450:+	NC_074342.1	3306	3450	+	NC_074342.1_cds4	2411	4313	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h37	NC_074617.1:3505-3644:+	NC_074617.1	3505	3644	+	NC_074617.1_cds6	2649	4566	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h38	NC_074573.1:3062-3200:+	NC_074573.1	3062	3200	+	NC_074573.1_cds4	2214	4020	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h39	NC_074272.1:2944-3087:+	NC_074272.1	2944	3087	+	NC_074272.1_cds3	2102	3896	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h40	NC_074324.1:3454-3598:+	NC_074324.1	3454	3598	+	NC_074324.1_cds6	2610	4527	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h41	NC_074313.1:3036-3180:+	NC_074313.1	3036	3180	+	NC_074313.1_cds3	2189	3989	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h42	NC_074317.1:3148-3292:+	NC_074317.1	3148	3292	+	NC_074317.1_cds5	2307	4218	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h43	NC_074346.1:2755-2899:+	NC_074346.1	2755	2899	+	NC_074346.1_cds3	1920	3714	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h44	NC_074619.1:2785-2924:+	NC_074619.1	2785	2924	+	NC_074619.1_cds4	1944	3747	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h45	NC_074288.1:2993-3132:+	NC_074288.1	2993	3132	+	NC_074288.1_cds3	2146	4039	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h46	NC_074301.1:3400-3544:+	NC_074301.1	3400	3544	+	NC_074301.1_cds4	2556	4452	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0		A238		True	True	False
+A238	h47	NC_074588.1:3770-3914:+	NC_074588.1	3770	3914	+	NC_074588.1_cds5	2926	4879	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h48	NC_074402.1:2789-2931:+	NC_074402.1	2789	2931	+	NC_074402.1_cds3	1958	3758	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0		A238		True	True	False
+A238	h49	NC_074290.1:3399-3543:+	NC_074290.1	3399	3543	+	NC_074290.1_cds5	2540	4472	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h50	NC_074396.1:3016-3160:+	NC_074396.1	3016	3160	+	NC_074396.1_cds4	2175	4065	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h51	NC_074602.1:2711-2850:+	NC_074602.1	2711	2850	+	NC_074602.1_cds3	1828	3706	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h52	NC_074340.1:2769-2912:+	NC_074340.1	2769	2912	+	NC_074340.1_cds3	1939	3736	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h53	NC_074610.1:3422-3566:+	NC_074610.1	3422	3566	+	NC_074610.1_cds5	2608	4489	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h54	NC_074483.1:2832-2968:+	NC_074483.1	2832	2968	+	NC_074483.1_cds3	2185	3802	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h55	NC_074336.1:2799-2938:+	NC_074336.1	2799	2938	+	NC_074336.1_cds3	1958	3836	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h56	NC_074627.1:3109-3253:+	NC_074627.1	3109	3253	+	NC_074627.1_cds4	2265	4164	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h57	NC_074258.1:3051-3190:+	NC_074258.1	3051	3190	+	NC_074258.1_cds3	2174	4010	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h58	NC_074329.1:2871-3009:+	NC_074329.1	2871	3009	+	NC_074329.1_cds3	2029	3904	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h59	NC_074303.1:3133-3277:+	NC_074303.1	3133	3277	+	NC_074303.1_cds4	2295	4188	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h60	NC_074628.1:3369-3502:+	NC_074628.1	3369	3502	+	NC_074628.1_cds5	2525	4427	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h61	NC_074614.1:3134-3273:+	NC_074614.1	3134	3273	+	NC_074614.1_cds4	2248	4067	+	0	1	1	False	True	RNA-directed RNA polymerase	2	1.0			partial	False	True	False
+A238	h62	NC_074615.1:2841-2980:+	NC_074615.1	2841	2980	+	NC_074615.1_cds3	2000	3779	+	0	1	1	False	True	RNA-directed RNA polymerase	2	1.0			partial	False	True	False
+A238	h63	NC_074550.1:2962-3105:+	NC_074550.1	2962	3105	+	NC_074550.1_cds3	2066	3941	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A238		True	True	False
+A238	h64	NC_074321.1:3419-3563:+	NC_074321.1	3419	3563	+	NC_074321.1_cds5	2575	4513	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h65	NC_074347.1:3217-3361:+	NC_074347.1	3217	3361	+	NC_074347.1_cds4	2373	4281	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h66	NC_074607.1:2935-3080:+	NC_074607.1	2935	3080	+	NC_074607.1_cds3	2113	3901	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h67	NC_074322.1:3136-3275:+	NC_074322.1	3136	3275	+	NC_074322.1_cds4	2292	4191	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h68	NC_074622.1:3469-3613:+	NC_074622.1	3469	3613	+	NC_074622.1_cds5	2625	4575	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h69	NC_074339.1:3170-3314:+	NC_074339.1	3170	3314	+	NC_074339.1_cds4	2332	4207	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h70	NC_074273.1:2873-3016:+	NC_074273.1	2873	3016	+	NC_074273.1_cds4	2028	3834	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h71	NC_074320.1:2621-2764:+	NC_074320.1	2621	2764	+	NC_074320.1_cds3	1782	3579	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h72	NC_074264.1:2862-3001:+	NC_074264.1	2862	3001	+	NC_074264.1_cds3	2012	3818	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h73	NC_074335.1:2922-3066:+	NC_074335.1	2922	3066	+	NC_074335.1_cds3	2078	3944	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h74	NC_074425.1:2858-2997:+	NC_074425.1	2858	2997	+	NC_074425.1_cds4	1999	3817	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h75	NC_074266.1:2888-3029:+	NC_074266.1	2888	3029	+	NC_074266.1_cds3	2041	3847	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h76	NC_074414.1:3187-3331:+	NC_074414.1	3187	3331	+	NC_074414.1_cds3	2310	4164	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h77	NC_074212.1:2891-3034:+	NC_074212.1	2891	3034	+	NC_074212.1_cds3	2049	3800	+	0	1	1	False	True	RNA-directed RNA polymerase	1	1.0			partial	False	True	False
+A238	h78	NC_074415.1:3146-3290:+	NC_074415.1	3146	3290	+	NC_074415.1_cds4	2305	4201	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h79	NC_074315.1:3073-3215:+	NC_074315.1	3073	3215	+	NC_074315.1_cds4	2214	4038	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h80	NC_074604.1:2833-2976:+	NC_074604.1	2833	2976	+	NC_074604.1_cds3	2000	3803	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h81	NC_074243.1:2787-2923:+	NC_074243.1	2787	2923	+	NC_074243.1_cds3	1957	3760	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h82	NC_074304.1:2980-3124:+	NC_074304.1	2980	3124	+	NC_074304.1_cds4	2097	3960	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0	RNAVirus_917		stage1	False	False	False
+A238	h83	NC_074432.1:2799-2943:+	NC_074432.1	2799	2943	+	NC_074432.1_cds3	1967	3791	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h84	NC_074618.1:2524-2668:+	NC_074618.1	2524	2668	+	NC_074618.1_cds3	1692	3402	+	0	1	1	False	True	RNA-directed RNA polymerase	2	1.0			partial	False	True	False
+A238	h85	NC_074314.1:2906-3044:+	NC_074314.1	2906	3044	+	NC_074314.1_cds4	2064	3768	+	0	1	1	False	True	RNA-directed RNA polymerase	1	1.0			partial	False	True	False
+A238	h86	NC_074268.1:2846-2978:+	NC_074268.1	2846	2978	+	NC_074268.1_cds3	2016	3834	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h87	NC_074595.1:2855-2987:+	NC_074595.1	2855	2987	+	NC_074595.1_cds4	2028	3870	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h88	NC_074609.1:3043-3182:+	NC_074609.1	3043	3182	+	NC_074609.1_cds4	2205	4089	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h89	NC_074226.1:2731-2850:+	NC_074226.1	2731	2850	+	NC_074226.1_cds3	1913	3722	+	0	1	1	False	True	RNA-directed RNA polymerase	1	1.0		A238	partial	False	True	False
+A238	h90	NC_074599.1:3099-3243:+	NC_074599.1	3099	3243	+	NC_074599.1_cds4	2258	4136	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h91	NC_074318.1:2852-2989:+	NC_074318.1	2852	2989	+	NC_074318.1_cds3	2020	3823	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h92	NC_074411.1:2810-2953:+	NC_074411.1	2810	2953	+	NC_074411.1_cds3	1965	3819	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h93	NC_074626.1:2909-3052:+	NC_074626.1	2909	3052	+	NC_074626.1_cds3	2064	3870	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h94	NC_074312.1:3413-3557:+	NC_074312.1	3413	3557	+	NC_074312.1_cds5	2569	4519	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h95	NC_074251.1:3002-3146:+	NC_074251.1	3002	3146	+	NC_074251.1_cds3	2182	3994	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h96	NC_074605.1:3298-3441:+	NC_074605.1	3298	3441	+	NC_074605.1_cds5	2456	4355	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h97	NC_074388.1:2968-3111:+	NC_074388.1	2968	3111	+	NC_074388.1_cds3	2126	3899	+	0	1	1	False	True	RNA-directed RNA polymerase	1	1.0			partial	False	True	False
+A238	h98	NC_074606.1:2889-3028:+	NC_074606.1	2889	3028	+	NC_074606.1_cds4	2048	3920	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h99	NC_074331.1:2964-3103:+	NC_074331.1	2964	3103	+	NC_074331.1_cds3	2123	4031	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h100	NC_074600.1:3064-3208:+	NC_074600.1	3064	3208	+	NC_074600.1_cds3	2226	4131	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h101	NC_074260.1:2898-3022:+	NC_074260.1	2898	3022	+	NC_074260.1_cds3	2021	3839	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h102	NC_074316.1:2973-3117:+	NC_074316.1	2973	3117	+	NC_074316.1_cds3	2114	3968	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h103	NC_074233.1:3011-3145:+	NC_074233.1	3011	3145	+	NC_074233.1_cds3	2097	3987	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h104	NC_074289.1:3387-3531:+	NC_074289.1	3387	3531	+	NC_074289.1_cds5	2546	4424	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h105	NC_074269.1:2919-3057:+	NC_074269.1	2919	3057	+	NC_074269.1_cds3	2074	3877	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h106	NC_074630.1:2802-2933:+	NC_074630.1	2802	2933	+	NC_074630.1_cds4	1932	3750	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h107	NC_074584.1:2792-2935:+	NC_074584.1	2792	2935	+	NC_074584.1_cds3	1962	3780	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h108	NC_074590.1:3014-3153:+	NC_074590.1	3014	3153	+	NC_074590.1_cds4	2176	4063	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h109	NC_074489.1:3115-3258:+	NC_074489.1	3115	3258	+	NC_074489.1_cds4	2264	4076	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h110	NC_074250.1:2816-2959:+	NC_074250.1	2816	2959	+	NC_074250.1_cds3	1986	3786	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h111	NC_074343.1:2789-2932:+	NC_074343.1	2789	2932	+	NC_074343.1_cds4	1947	3750	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h112	NC_074629.1:3276-3420:+	NC_074629.1	3276	3420	+	NC_074629.1_cds4	2459	4352	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h113	NC_074255.1:2787-2924:+	NC_074255.1	2787	2924	+	NC_074255.1_cds3	1877	3752	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h114	NC_074237.1:2934-3077:+	NC_074237.1	2934	3077	+	NC_074237.1_cds3	2209	3922	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h115	NC_074248.1:2805-2949:+	NC_074248.1	2805	2949	+	NC_074248.1_cds3	1895	3770	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h116	NC_074287.1:2685-2821:+	NC_074287.1	2685	2821	+	NC_074287.1_cds3	1833	3633	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h117	NC_074408.1:2797-2941:+	NC_074408.1	2797	2941	+	NC_074408.1_cds3	1953	3759	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h118	NC_074231.1:2939-3082:+	NC_074231.1	2939	3082	+	NC_074231.1_cds3	2088	3927	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h119	NC_074586.1:2928-3072:+	NC_074586.1	2928	3072	+	NC_074586.1_cds3	2069	3926	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h120	NC_074399.1:2778-2914:+	NC_074399.1	2778	2914	+	NC_074399.1_cds3	1913	3737	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h121	NC_074549.1:3020-3159:+	NC_074549.1	3020	3159	+	NC_074549.1_cds3	2104	4000	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h122	NC_074325.1:2844-2980:+	NC_074325.1	2844	2980	+	NC_074325.1_cds3	2014	3865	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h123	NC_074309.1:2896-3039:+	NC_074309.1	2896	3039	+	NC_074309.1_cds3	2045	3851	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h124	NC_074210.1:2816-2960:+	NC_074210.1	2816	2960	+	NC_074210.1_cds3	1975	3838	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h125	NC_074267.1:2987-3131:+	NC_074267.1	2987	3131	+	NC_074267.1_cds3	2101	3949	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h126	NC_074403.1:2584-2715:+	NC_074403.1	2584	2715	+	NC_074403.1_cds3	1712	3545	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h127	NC_074253.1:2904-3043:+	NC_074253.1	2904	3043	+	NC_074253.1_cds4	2060	3866	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h128	NC_074245.1:2705-2847:+	NC_074245.1	2705	2847	+	NC_074245.1_cds3	1841	3671	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h129	NC_074236.1:2973-3115:+	NC_074236.1	2973	3115	+	NC_074236.1_cds3	2085	3942	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h130	NC_074487.1:2786-2932:+	NC_074487.1	2786	2932	+	NC_074487.1_cds3	1950	3744	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h131	NC_074259.1:2861-2985:+	NC_074259.1	2861	2985	+	NC_074259.1_cds3	1993	3898	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h132	NC_074244.1:2967-3113:+	NC_074244.1	2967	3113	+	NC_074244.1_cds3	2119	3931	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h133	NC_074551.1:2959-3104:+	NC_074551.1	2959	3104	+	NC_074551.1_cds3	2080	3943	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h134	NC_074623.1:2842-2981:+	NC_074623.1	2842	2981	+	NC_074623.1_cds3	1854	3801	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h135	NC_074211.1:2974-3112:+	NC_074211.1	2974	3112	+	NC_074211.1_cds3	2135	3935	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h136	NC_074327.1:3028-3166:+	NC_074327.1	3028	3166	+	NC_074327.1_cds3	2177	3989	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h137	NC_074616.1:2797-2928:+	NC_074616.1	2797	2928	+	NC_074616.1_cds3	1939	3745	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h138	NC_074229.1:2983-3121:+	NC_074229.1	2983	3121	+	NC_074229.1_cds3	2096	3974	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h139	NC_074257.1:2792-2936:+	NC_074257.1	2792	2936	+	NC_074257.1_cds3	1948	3748	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h140	NC_074410.1:2928-3067:+	NC_074410.1	2928	3067	+	NC_074410.1_cds3	2082	3885	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h141	NC_074242.1:3119-3263:+	NC_074242.1	3119	3263	+	NC_074242.1_cds4	2278	4072	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h142	NC_074232.1:3050-3183:+	NC_074232.1	3050	3183	+	NC_074232.1_cds3	2174	4019	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h143	NC_074341.1:2639-2783:+	NC_074341.1	2639	2783	+	NC_074341.1_cds3	1798	3601	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h144	NC_074413.1:3119-3238:+	NC_074413.1	3119	3238	+	NC_074413.1_cds3	2213	4169	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h145	NC_074262.1:2889-3013:+	NC_074262.1	2889	3013	+	NC_074262.1_cds3	1986	3834	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h146	NC_074401.1:2939-3079:+	NC_074401.1	2939	3079	+	NC_074401.1_cds4	2091	3897	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h147	NC_074230.1:2856-2980:+	NC_074230.1	2856	2980	+	NC_074230.1_cds3	1994	3794	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h148	NC_074412.1:2864-3003:+	NC_074412.1	2864	3003	+	NC_074412.1_cds3	1969	3823	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h149	NC_074227.1:2817-2931:+	NC_074227.1	2817	2931	+	NC_074227.1_cds3	1982	3779	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h150	NC_074621.1:2785-2928:+	NC_074621.1	2785	2928	+	NC_074621.1_cds4	1943	3746	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h151	NC_074613.1:2948-3092:+	NC_074613.1	2948	3092	+	NC_074613.1_cds3	2098	3904	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h152	NC_074484.1:2854-2986:+	NC_074484.1	2854	2986	+	NC_074484.1_cds3	2013	3801	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h153	NC_074344.1:2898-3015:+	NC_074344.1	2898	3015	+	NC_074344.1_cds3	2023	3895	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h154	NC_074338.1:2784-2927:+	NC_074338.1	2784	2927	+	NC_074338.1_cds3	1954	3754	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h155	NC_074513.1:2643-2787:+	NC_074513.1	2643	2787	+	NC_074513.1_cds3	1829	3671	+	0	1	1	False	True	RNA-directed RNA polymerase	2	1.0			partial	False	True	False
+A238	h156	NC_074426.1:2624-2768:+	NC_074426.1	2624	2768	+	NC_074426.1_cds3	1762	3556	+	0	1	1	False	True	RNA-directed RNA polymerase	2	1.0			partial	False	True	False
+A238	h157	NC_074256.1:3036-3160:+	NC_074256.1	3036	3160	+	NC_074256.1_cds3	2028	3975	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h158	NC_074592.1:2909-3053:+	NC_074592.1	2909	3053	+	NC_074592.1_cds3	2071	3865	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h159	NC_074246.1:2758-2882:+	NC_074246.1	2758	2882	+	NC_074246.1_cds3	1896	3939	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h160	NC_074334.1:2847-2986:+	NC_074334.1	2847	2986	+	NC_074334.1_cds3	2006	3887	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h161	NC_074385.1:2990-3131:+	NC_074385.1	2990	3131	+	NC_074385.1_cds4	2047	3970	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h162	NC_074310.1:2630-2774:+	NC_074310.1	2630	2774	+	NC_074310.1_cds3	1789	3589	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h163	NC_074581.1:2627-2749:+	NC_074581.1	2627	2749	+	NC_074581.1_cds3	1754	3587	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h164	NC_074225.1:2850-2973:+	NC_074225.1	2850	2973	+	NC_074225.1_cds4	2011	3811	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h165	NC_074594.1:2787-2930:+	NC_074594.1	2787	2930	+	NC_074594.1_cds3	1933	3745	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h166	NC_074247.1:2767-2905:+	NC_074247.1	2767	2905	+	NC_074247.1_cds4	1925	3722	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h167	NC_074270.1:2708-2827:+	NC_074270.1	2708	2827	+	NC_074270.1_cds3	1847	3644	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h168	NC_073907.1:3226-3351:+	NC_073907.1	3226	3351	+	NC_073907.1_cds4	2494	4306	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h169	NC_074395.1:2670-2804:+	NC_074395.1	2670	2804	+	NC_074395.1_cds3	1798	3616	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h170	NC_073906.1:3234-3365:+	NC_073906.1	3234	3365	+	NC_073906.1_cds4	2436	4317	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h171	NC_074423.1:2576-2715:+	NC_074423.1	2576	2715	+	NC_074423.1_cds3	1738	3529	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h172	NC_074263.1:2767-2906:+	NC_074263.1	2767	2906	+	NC_074263.1_cds3	1914	3693	+	0	1	1	False	True	RNA-directed RNA polymerase	2	1.0			partial	False	True	False
+A238	h173	NC_074047.1:2883-3023:+	NC_074047.1	2883	3023	+	NC_074047.1_cds4	2080	3937	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h174	NC_074400.1:2611-2750:+	NC_074400.1	2611	2750	+	NC_074400.1_cds3	1762	3658	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h175	NC_074486.1:2792-2919:+	NC_074486.1	2792	2919	+	NC_074486.1_cds3	1940	3767	+	0	1	1	False	True	RNA-directed RNA polymerase	0	1.0			partial	False	True	False
+A238	h176	NC_074235.1:3048-3190:+	NC_074235.1	3048	3190	+	NC_074235.1_cds3	2036	4031	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h177	NC_074582.1:2863-3006:+	NC_074582.1	2863	3006	+	NC_074582.1_cds4	2040	3861	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h178	NC_074323.1:2733-2872:+	NC_074323.1	2733	2872	+	NC_074323.1_cds3	1892	3695	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h179	NC_074542.1:3041-3170:+	NC_074542.1	3041	3170	+	NC_074542.1_cds3	2149	3691	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h180	NC_074209.1:2864-2985:+	NC_074209.1	2864	2985	+	NC_074209.1_cds3	1919	3794	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h181	NC_074416.1:2735-2878:+	NC_074416.1	2735	2878	+	NC_074416.1_cds3	1899	3690	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h182	NC_074360.1:2820-2959:+	NC_074360.1	2820	2959	+	NC_074360.1_cds3	1961	3812	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h183	NC_074046.1:2750-2874:+	NC_074046.1	2750	2874	+	NC_074046.1_cds3	1931	3689	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h184	NC_074297.1:3824-3944:+	NC_074297.1	3824	3944	+	NC_074297.1_cds5	3004	4819	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h185	NC_074494.1:2563-2682:+	NC_074494.1	2563	2682	+	NC_074494.1_cds3	1711	3493	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h186	NC_073933.1:2889-3013:+	NC_073933.1	2889	3013	+	NC_073933.1_cds3	2082	3873	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h187	NC_074500.1:2608-2734:+	NC_074500.1	2608	2734	+	NC_074500.1_cds3	1752	3558	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h188	NC_074042.1:2756-2902:+	NC_074042.1	2756	2902	+	NC_074042.1_cds3	1959	3741	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0	RNAVirus_885		stage1	False	False	False
+A238	h189	NC_073874.1:3149-3271:+	NC_073874.1	3149	3271	+	NC_073874.1_cds4	2391	4155	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A238		True	True	False
+A238	h190	NC_074443.1:2841-2971:+	NC_074443.1	2841	2971	+	NC_074443.1_cds3	1995	3783	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h191	NC_074013.1:2937-3080:+	NC_074013.1	2937	3080	+	NC_074013.1_cds3	2131	3982	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h192	NC_073965.1:2655-2793:+	NC_073965.1	2655	2793	+	NC_073965.1_cds3	1876	3610	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h193	NC_074578.1:2787-2927:+	NC_074578.1	2787	2927	+	NC_074578.1_cds3	1764	3777	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h194	NC_074524.1:2959-3061:+	NC_074524.1	2959	3061	+	NC_074524.1_cds3	2055	4032	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h195	NC_074406.1:2721-2852:+	NC_074406.1	2721	2852	+	NC_074406.1_cds3	1725	3710	+	0	1	1	False	True	RNA-directed RNA polymerase	0	1.0			partial	False	True	False
+A238	h196	NC_139127.1:2414-2557:+	NC_139127.1	2414	2557	+	NC_139127.1_cds3	1767	3342	+	0	1	11	False	False	RNA-dependent RNA polymerase	1	1.0				True	True	True
+A238	h197	NC_074306.1:2898-3042:+	NC_074306.1	2898	3042	+	NC_074306.1_cds3	2048	3642	+	0	1	1	False	True	RNA-directed RNA polymerase	2	1.0			partial	False	True	False
+A238	h198	NC_074234.1:3021-3129:+	NC_074234.1	3021	3129	+	NC_074234.1_cds3	2128	3961	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h199	NC_073989.1:2640-2780:+	NC_073989.1	2640	2780	+	NC_073989.1_cds3	1909	3646	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h200	NC_074445.1:2776-2904:+	NC_074445.1	2776	2904	+	NC_074445.1_cds3	1925	3713	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h201	NC_073869.1:2412-2536:+	NC_073869.1	2412	2536	+	NC_073869.1_cds3	1674	3450	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h202	NC_074430.1:2815-2954:+	NC_074430.1	2815	2954	+	NC_074430.1_cds4	1974	3719	+	0	1	1	False	True	RNA-directed RNA polymerase	2	1.0			partial	False	True	False
+A238	h203	NC_074280.1:2806-2902:+	NC_074280.1	2806	2902	+	NC_074280.1_cds3	1941	3788	+	0	1	1	False	True	RNA-directed RNA polymerase	2	1.0			partial	False	True	False
+A238	h204	NC_074271.1:3058-3202:+	NC_074271.1	3058	3202	+	NC_074271.1_cds4	2028	4017	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h205	NC_073896.1:2838-2957:+	NC_073896.1	2838	2957	+	NC_073896.1_cds4	1968	3861	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h206	NC_074113.1:3073-3192:+	NC_074113.1	3073	3192	+	NC_074113.1_cds4	2254	3955	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h207	NC_138364.1:2460-2584:+	NC_138364.1	2460	2584	+	NC_138364.1_cds4	1761	3384	+	0	1	11	False	False	replicase	0	1.0				True	True	True
+A238	h208	NC_074281.1:2664-2807:+	NC_074281.1	2664	2807	+	NC_074281.1_cds3	1819	3658	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h209	NC_074032.1:2601-2725:+	NC_074032.1	2601	2725	+	NC_074032.1_cds3	1791	3600	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h210	NC_074238.1:3043-3098:+	NC_074238.1	3043	3098	+	NC_074238.1_cds3	2086	3934	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h211	NC_074428.1:2772-2908:+	NC_074428.1	2772	2908	+	NC_074428.1_cds3	1928	3725	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h212	NC_074492.1:2579-2722:+	NC_074492.1	2579	2722	+	NC_074492.1_cds3	1728	3525	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h213	NC_074265.1:3135-3255:+	NC_074265.1	3135	3255	+	NC_074265.1_cds3	2111	4056	+	0	1	1	False	True	RNA-directed RNA polymerase	2	1.0			partial	False	True	False
+A238	h214	NC_074063.1:3193-3317:+	NC_074063.1	3193	3317	+	NC_074063.1_cds4	2401	4180	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h215	NC_073864.1:3380-3505:+	NC_073864.1	3380	3505	+	NC_073864.1_cds5	2602	4315	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h216	NC_074115.1:2817-2960:+	NC_074115.1	2817	2960	+	NC_074115.1_cds3	2149	3784	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0	RNAVirus_885		stage1	False	False	False
+A238	h217	NC_073934.1:3132-3275:+	NC_073934.1	3132	3275	+	NC_073934.1_cds4	2371	4123	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h218	NC_074252.1:2705-2829:+	NC_074252.1	2705	2829	+	NC_074252.1_cds3	1829	3656	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h219	NC_073932.1:3134-3278:+	NC_073932.1	3134	3278	+	NC_073932.1_cds3	2377	4159	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h220	NC_074295.1:2768-2900:+	NC_074295.1	2768	2900	+	NC_074295.1_cds3	1710	3792	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h221	NC_073941.1:2505-2624:+	NC_073941.1	2505	2624	+	NC_073941.1_cds3	1800	3384	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_630		stage1	False	False	False
+A238	h222	NC_001426.1:2431-2574:+	NC_001426.1	2431	2574	+	NC_001426.1_cds4	1748	3347	+	0	1	11	False	False	hypothetical protein	1	1.0			product	False	False	False
+A238	h223	NC_074490.1:3405-3543:+	NC_074490.1	3405	3543	+	NC_074490.1_cds4	2572	4351	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0	RNAVirus_63		stage1	False	False	False
+A238	h224	NC_074398.1:2717-2854:+	NC_074398.1	2717	2854	+	NC_074398.1_cds3	1853	3680	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h225	NC_073902.1:3322-3462:+	NC_073902.1	3322	3462	+	NC_073902.1_cds4	2543	4322	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h226	NC_074577.1:3359-3483:+	NC_074577.1	3359	3483	+	NC_074577.1_cds4	2497	4294	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0	RNAVirus_15		stage1	False	False	False
+A238	h227	NC_074249.1:2814-2933:+	NC_074249.1	2814	2933	+	NC_074249.1_cds3	1965	3750	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h228	NC_074515.1:3261-3380:+	NC_074515.1	3261	3380	+	NC_074515.1_cds4	2425	4234	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h229	NC_074134.1:507-645:+	NC_074134.1	507	645	+	NC_074134.1_cds2	401	1865	+	0	1	1	False	False	maturation protein	2	1.0		A238	product	False	False	False
+A238	h230	NC_073910.1:3319-3440:+	NC_073910.1	3319	3440	+	NC_073910.1_cds5	2536	4282	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h231	NC_074144.1:2667-2786:+	NC_074144.1	2667	2786	+	NC_074144.1_cds3	2007	3570	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h232	NC_074460.1:2907-3029:+	NC_074460.1	2907	3029	+	NC_074460.1_cds3	1755	3888	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h233	NC_074012.1:3024-3143:+	NC_074012.1	3024	3143	+	NC_074012.1_cds3	2107	4015	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h234	NC_074094.1:2695-2814:+	NC_074094.1	2695	2814	+	NC_074094.1_cds3	1993	3697	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h235	NC_074422.1:2635-2756:+	NC_074422.1	2635	2756	+	NC_074422.1_cds3	1761	3582	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h236	NC_073908.1:2956-3099:+	NC_073908.1	2956	3099	+	NC_073908.1_cds4	2162	3935	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h237	NC_008294.1:2552-2676:+	NC_008294.1	2552	2676	+	NC_008294.1_cds4	1853	3476	+	0	1	11	False	False	RNA replicase, beta subunit	0	1.0				True	True	True
+A238	h238	NC_073872.1:2665-2795:+	NC_073872.1	2665	2795	+	NC_073872.1_cds3	1924	3643	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h239	NC_055057.1:2703-2803:+	NC_055057.1	2703	2803	+	NC_055057.1_cds3	1905	3741	+	0	1	11	False	False	RNA replicase beta subunit	0	1.0				True	True	True
+A238	h240	NC_074501.1:3405-3531:+	NC_074501.1	3405	3531	+	NC_074501.1_cds4	2476	4396	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h241	NC_137531.1:2860-2984:+	NC_137531.1	2860	2984	+	NC_137531.1_cds3	2053	3790	+	0	1	11	False	False	RNA replicase beta chain	0	1.0				True	True	True
+A238	h242	NC_139131.1:2650-2785:+	NC_139131.1	2650	2785	+	NC_139131.1_cds3	1664	3650	+	0	1	11	False	False	putative replicase protein	1	1.0				True	True	True
+A238	h243	NC_074045.1:2834-2958:+	NC_074045.1	2834	2958	+	NC_074045.1_cds4	2015	3797	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h244	NC_074504.1:3466-3587:+	NC_074504.1	3466	3587	+	NC_074504.1_cds3	2505	4213	+	0	1	1	False	True	RNA-directed RNA polymerase	2	1.0			partial	False	True	False
+A238	h245	NC_073930.1:3639-3739:+	NC_073930.1	3639	3739	+	NC_073930.1_cds5	2841	4716	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h246	NC_073979.1:2593-2708:+	NC_073979.1	2593	2708	+	NC_073979.1_cds3	1853	3803	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h247	NC_073916.1:2555-2677:+	NC_073916.1	2555	2677	+	NC_073916.1_cds4	1823	3440	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h248	NC_073912.1:2747-2866:+	NC_073912.1	2747	2866	+	NC_073912.1_cds3	1964	3746	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h249	NC_139125.1:2459-2588:+	NC_139125.1	2459	2588	+	NC_139125.1_cds3	1801	3373	+	0	1	11	False	False	RNA replicase beta chain	2	1.0				True	True	True
+A238	h250	NC_074384.1:2659-2778:+	NC_074384.1	2659	2778	+	NC_074384.1_cds3	1792	3937	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h251	NC_074213.1:2794-2930:+	NC_074213.1	2794	2930	+	NC_074213.1_cds3	1885	3796	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h252	NC_074364.1:3279-3418:+	NC_074364.1	3279	3418	+	NC_074364.1_cds4	2417	4247	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0	RNAVirus_1095		stage1	False	False	False
+A238	h253	NC_074202.1:3472-3616:+	NC_074202.1	3472	3616	+	NC_074202.1_cds3	2481	4530	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h254	NC_074010.1:2774-2893:+	NC_074010.1	2774	2893	+	NC_074010.1_cds3	2048	3746	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h255	NC_073915.1:2698-2817:+	NC_073915.1	2698	2817	+	NC_073915.1_cds4	2054	3656	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h256	NC_074520.1:2950-3050:+	NC_074520.1	2950	3050	+	NC_074520.1_cds3	2032	3913	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h257	NC_073990.1:2641-2782:+	NC_073990.1	2641	2782	+	NC_073990.1_cds3	1896	3651	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h258	NC_074407.1:2720-2842:+	NC_074407.1	2720	2842	+	NC_074407.1_cds3	1743	3690	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h259	NC_074427.1:2652-2774:+	NC_074427.1	2652	2774	+	NC_074427.1_cds3	1756	3580	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h260	NC_074517.1:3088-3202:+	NC_074517.1	3088	3202	+	NC_074517.1_cds3	2205	4108	+	0	1	1	False	True	RNA-directed RNA polymerase	2	1.0			partial	False	True	False
+A238	h261	NC_074141.1:2690-2814:+	NC_074141.1	2690	2814	+	NC_074141.1_cds3	2009	3608	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h262	NC_074108.1:3553-3693:+	NC_074108.1	3553	3693	+	NC_074108.1_cds5	2831	4451	+	0	1	1	False	True	RNA-directed RNA polymerase	1	1.0			partial	False	True	False
+A238	h263	NC_073926.1:2975-3095:+	NC_073926.1	2975	3095	+	NC_073926.1_cds4	2191	3843	+	0	1	1	False	True	RNA-directed RNA polymerase	2	1.0			partial	False	True	False
+A238	h264	NC_074374.1:3321-3450:+	NC_074374.1	3321	3450	+	NC_074374.1_cds4	2441	4271	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0	RNAVirus_1095		stage1	False	False	False
+A238	h266	NC_074199.1:3584-3723:+	NC_074199.1	3584	3723	+	NC_074199.1_cds5	2743	4558	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h267	NC_074101.1:2540-2675:+	NC_074101.1	2540	2675	+	NC_074101.1_cds3	1770	3396	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h268	NC_073900.1:2578-2709:+	NC_073900.1	2578	2709	+	NC_073900.1_cds3	1816	3580	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h269	NC_138366.1:2533-2657:+	NC_138366.1	2533	2657	+	NC_138366.1_cds3	1831	3460	+	0	1	11	False	False	putative replicase protein	0	1.0				True	True	True
+A238	h270	NC_074198.1:3286-3430:+	NC_074198.1	3286	3430	+	NC_074198.1_cds3	2448	4260	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h271	NC_074531.1:2861-2984:+	NC_074531.1	2861	2984	+	NC_074531.1_cds3	2014	3850	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h272	NC_074446.1:3245-3389:+	NC_074446.1	3245	3389	+	NC_074446.1_cds3	2254	4246	+	0	1	1	False	True	RNA-directed RNA polymerase	2	1.0			partial	False	True	False
+A238	h273	NC_074493.1:2740-2871:+	NC_074493.1	2740	2871	+	NC_074493.1_cds3	1867	3685	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h274	NC_074569.1:2713-2847:+	NC_074569.1	2713	2847	+	NC_074569.1_cds3	1858	3715	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h275	NC_074008.1:2850-2993:+	NC_074008.1	2850	2993	+	NC_074008.1_cds4	2197	3796	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h276	NC_073903.1:3066-3209:+	NC_073903.1	3066	3209	+	NC_073903.1_cds3	2287	4087	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h277	NC_073875.1:2545-2669:+	NC_073875.1	2545	2669	+	NC_073875.1_cds3	1876	3508	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h278	NC_074404.1:2787-2918:+	NC_074404.1	2787	2918	+	NC_074404.1_cds3	1690	3742	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h279	NC_074041.1:2702-2823:+	NC_074041.1	2702	2823	+	NC_074041.1_cds4	1907	3698	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_885		stage1	False	False	False
+A238	h280	NC_137322.1:2760-2895:+	NC_137322.1	2760	2895	+	NC_137322.1_cds3	2110	3712	+	0	1	11	False	False	putative replicase protein	1	1.0				True	True	True
+A238	h281	NC_137319.1:2628-2771:+	NC_137319.1	2628	2771	+	NC_137319.1_cds3	1873	3589	+	0	1	11	False	False	RNA replicase beta chain	1	1.0				True	True	True
+A238	h282	NC_074420.1:2822-2924:+	NC_074420.1	2822	2924	+	NC_074420.1_cds3	1861	3763	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h283	NC_073964.1:2681-2821:+	NC_073964.1	2681	2821	+	NC_073964.1_cds3	1902	3618	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h284	NC_074185.1:3223-3345:+	NC_074185.1	3223	3345	+	NC_074185.1_cds4	2312	4259	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h285	NC_074153.1:2592-2707:+	NC_074153.1	2592	2707	+	NC_074153.1_cds3	1760	3545	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h286	NC_074292.1:2760-2896:+	NC_074292.1	2760	2896	+	NC_074292.1_cds3	1857	3753	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h287	NC_074275.1:2884-2999:+	NC_074275.1	2884	2999	+	NC_074275.1_cds4	2040	3813	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h288	NC_074405.1:2930-3070:+	NC_074405.1	2930	3070	+	NC_074405.1_cds3	2027	3924	+	0	1	1	False	True	RNA-directed RNA polymerase	0	1.0			partial	False	True	False
+A238	h289	NC_074182.1:3304-3441:+	NC_074182.1	3304	3441	+	NC_074182.1_cds4	2416	4276	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h290	NC_137529.1:2643-2767:+	NC_137529.1	2643	2767	+	NC_137529.1_cds3	1878	3615	+	0	1	11	False	False	RNA replicase beta chain	0	1.0				True	True	True
+A238	h291	NC_074497.1:3028-3164:+	NC_074497.1	3028	3164	+	NC_074497.1_cds3	2191	4023	+	0	1	1	False	True	RNA-directed RNA polymerase	0	1.0			partial	False	True	False
+A238	h292	NC_073931.1:2892-3030:+	NC_073931.1	2892	3030	+	NC_073931.1_cds3	2119	4027	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h293	NC_074450.1:3003-3146:+	NC_074450.1	3003	3146	+	NC_074450.1_cds3	2113	3964	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h294	NC_074545.1:2887-2989:+	NC_074545.1	2887	2989	+	NC_074545.1_cds3	2007	3882	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h295	NC_074179.1:3305-3429:+	NC_074179.1	3305	3429	+	NC_074179.1_cds3	2524	4306	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h296	NC_073956.1:1961-2080:+	NC_073956.1	1961	2080	+	NC_073956.1_cds3	1605	2019	+	0	1	1	False	False	coat protein	1	0.48739495798319327		A238	product,coverage	False	False	False
+A238	h297	NC_074143.1:2809-2929:+	NC_074143.1	2809	2929	+	NC_074143.1_cds3	2133	3720	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h299	NC_074390.1:3138-3277:+	NC_074390.1	3138	3277	+	NC_074390.1_cds4	2144	4097	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h300	NC_073994.1:3030-3145:+	NC_073994.1	3030	3145	+	NC_073994.1_cds4	2228	3959	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h301	NC_074007.1:2563-2708:+	NC_074007.1	2563	2708	+	NC_074007.1_cds3	1924	3523	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h302	NC_139133.1:2735-2873:+	NC_139133.1	2735	2873	+	NC_139133.1_cds3	1761	3714	+	0	1	11	False	False	putative replicase protein	1	1.0				True	True	True
+A238	h303	NC_073924.1:2610-2736:+	NC_073924.1	2610	2736	+	NC_073924.1_cds4	1896	3501	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h304	NC_074467.1:2916-3043:+	NC_074467.1	2916	3043	+	NC_074467.1_cds3	1688	3932	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h305	NC_139179.1:2737-2868:+	NC_139179.1	2737	2868	+	NC_139179.1_cds3	1741	3715	+	0	1	11	False	False	putative replicase protein	0	1.0				True	True	True
+A238	h306	NC_074373.1:3285-3409:+	NC_074373.1	3285	3409	+	NC_074373.1_cds4	2411	4286	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0	RNAVirus_1095,RNAVirus_255		stage1	False	False	False
+A238	h307	NC_073984.1:2663-2798:+	NC_073984.1	2663	2798	+	NC_073984.1_cds3	1968	3579	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h308	NC_074110.1:2844-2987:+	NC_074110.1	2844	2987	+	NC_074110.1_cds3	2035	3612	+	0	1	1	False	True	RNA-directed RNA polymerase	1	1.0			partial	False	True	False
+A238	h309	NC_074079.1:2876-3004:+	NC_074079.1	2876	3004	+	NC_074079.1_cds5	2124	3873	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h310	NC_074131.1:2594-2713:+	NC_074131.1	2594	2713	+	NC_074131.1_cds3	1910	3533	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h311	NC_074105.1:2700-2824:+	NC_074105.1	2700	2824	+	NC_074105.1_cds3	1974	3744	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h312	NC_074482.1:2693-2814:+	NC_074482.1	2693	2814	+	NC_074482.1_cds3	1804	3613	+	0	1	1	False	True	RNA-directed RNA polymerase	2	1.0			partial	False	True	False
+A238	h313	NC_074536.1:3029-3141:+	NC_074536.1	3029	3141	+	NC_074536.1_cds3	2144	4010	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h314	NC_073879.1:2726-2848:+	NC_073879.1	2726	2848	+	NC_073879.1_cds3	1983	3729	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h315	NC_074474.1:2777-2904:+	NC_074474.1	2777	2904	+	NC_074474.1_cds3	1780	3790	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h316	NC_019922.1:2553-2691:+	NC_019922.1	2553	2691	+	NC_019922.1_cds4	1879	3451	+	0	1	11	False	False	replicase	1	1.0				True	True	True
+A238	h317	NC_073909.1:3240-3364:+	NC_073909.1	3240	3364	+	NC_073909.1_cds4	2391	4230	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h318	NC_074477.1:2725-2863:+	NC_074477.1	2725	2863	+	NC_074477.1_cds3	1709	3695	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h319	NC_074431.1:3005-3113:+	NC_074431.1	3005	3113	+	NC_074431.1_cds3	2052	3960	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h320	NC_073966.1:2975-3112:+	NC_073966.1	2975	3112	+	NC_073966.1_cds5	2268	3855	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h321	NC_139128.1:2586-2722:+	NC_139128.1	2586	2722	+	NC_139128.1_cds3	1927	3553	+	0	1	11	False	False	RNA-dependent RNA polymerase	1	1.0				True	True	True
+A238	h322	NC_074538.1:3095-3226:+	NC_074538.1	3095	3226	+	NC_074538.1_cds3	2210	4064	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h323	NC_073987.1:2814-2938:+	NC_073987.1	2814	2938	+	NC_073987.1_cds3	2124	3708	+	0	1	1	False	True	RNA-directed RNA polymerase	0	1.0			partial	False	True	False
+A238	h324	NC_074129.1:2617-2736:+	NC_074129.1	2617	2736	+	NC_074129.1_cds3	1924	3508	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h325	NC_074048.1:2937-3037:+	NC_074048.1	2937	3037	+	NC_074048.1_cds3	2085	3939	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h326	NC_074534.1:3128-3236:+	NC_074534.1	3128	3236	+	NC_074534.1_cds3	2239	4165	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h327	NC_074439.1:2703-2841:+	NC_074439.1	2703	2841	+	NC_074439.1_cds3	1720	3668	+	0	1	1	False	True	RNA-directed RNA polymerase	1	1.0			partial	False	True	False
+A238	h328	NC_073901.1:2971-3114:+	NC_073901.1	2971	3114	+	NC_073901.1_cds3	2174	4013	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h329	NC_074358.1:2857-2999:+	NC_074358.1	2857	2999	+	NC_074358.1_cds3	1914	3849	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h330	NC_074366.1:3417-3535:+	NC_074366.1	3417	3535	+	NC_074366.1_cds4	2480	3999	+	0	1	1	False	True	RNA-directed RNA polymerase	2	1.0			partial	False	True	False
+A238	h331	NC_074442.1:2704-2828:+	NC_074442.1	2704	2828	+	NC_074442.1_cds3	1849	3790	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h332	NC_074356.1:2996-3116:+	NC_074356.1	2996	3116	+	NC_074356.1_cds3	2157	3942	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h333	NC_074506.1:2841-2996:+	NC_074506.1	2841	2996	+	NC_074506.1_cds3	1966	3814	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h334	NC_074579.1:3085-3121:+	NC_074579.1	3085	3121	+	NC_074579.1_cds4	2146	4027	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A238	h335	NC_074190.1:3037-3154:+	NC_074190.1	3037	3154	+	NC_074190.1_cds3	2114	3995	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h336	NC_074178.1:3074-3207:+	NC_074178.1	3074	3207	+	NC_074178.1_cds3	2221	4129	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A238	h337	NC_074002.1:2917-3034:+	NC_074002.1	2917	3034	+	NC_074002.1_cds5	2248	3856	+	0	1	1	False	True	RNA-directed RNA polymerase	0	1.0			partial	False	True	False
+A238	h338	NC_074370.1:3301-3420:+	NC_074370.1	3301	3420	+	NC_074370.1_cds3	2438	4286	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0	RNAVirus_1095		stage1	False	False	False
+A238	h339	NC_074464.1:2637-2775:+	NC_074464.1	2637	2775	+	NC_074464.1_cds3	1633	3625	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A238	h341	NC_074296.1:2798-2894:+	NC_074296.1	2798	2894	+	NC_074296.1_cds3	1939	3733	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A424	h0	NC_074322.1:3982-4117:+	NC_074322.1	3982	4117	+	NC_074322.1_cds4	2292	4191	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0		A424		True	True	False
+A424	h1	NC_074415.1:3989-4122:+	NC_074415.1	3989	4122	+	NC_074415.1_cds4	2305	4201	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0		A424		True	True	False
+A424	h2	NC_074301.1:4246-4363:+	NC_074301.1	4246	4363	+	NC_074301.1_cds4	2556	4452	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0		A424		True	True	False
+A424	h3	NC_074622.1:4360-4505:+	NC_074622.1	4360	4505	+	NC_074622.1_cds5	2625	4575	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0		A424		True	True	False
+A424	h4	NC_074609.1:3895-4040:+	NC_074609.1	3895	4040	+	NC_074609.1_cds4	2205	4089	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0		A424		True	True	False
+A424	h5	NC_074599.1:3942-4087:+	NC_074599.1	3942	4087	+	NC_074599.1_cds4	2258	4136	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A424	h6	NC_074605.1:4161-4306:+	NC_074605.1	4161	4306	+	NC_074605.1_cds5	2456	4355	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A424	h7	NC_074396.1:3865-3995:+	NC_074396.1	3865	3995	+	NC_074396.1_cds4	2175	4065	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A424	h8	NC_074312.1:4310-4448:+	NC_074312.1	4310	4448	+	NC_074312.1_cds5	2569	4519	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A424	h9	NC_074317.1:3994-4127:+	NC_074317.1	3994	4127	+	NC_074317.1_cds5	2307	4218	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A424	h10	NC_074426.1:970-1080:+	NC_074426.1	970	1080	+	NC_074426.1_cds1	17	1190	+	0	1	1	False	False	maturation protein	1	1.0		A424	product	False	False	False
+A424	h11	NC_074339.1:4013-4158:+	NC_074339.1	4013	4158	+	NC_074339.1_cds4	2332	4207	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0	RNAVirus_679		stage1	False	False	False
+A424	h12	NC_137321.1:1120-1230:+	NC_137321.1	1120	1230	+	NC_137321.1_cds1	14	1322	+	0	1	11	False	False	maturation protein	1	1.0		A424	product	False	False	False
+A424	h13	NC_074324.1:4318-4453:+	NC_074324.1	4318	4453	+	NC_074324.1_cds6	2610	4527	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A424	h14	NC_074347.1:4063-4232:+	NC_074347.1	4063	4232	+	NC_074347.1_cds4	2373	4281	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0	RNAVirus_903,RNAVirus_978		stage1	False	False	False
+A424	h15	NC_074588.1:4670-4812:+	NC_074588.1	4670	4812	+	NC_074588.1_cds5	2926	4879	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A424	h16	NC_074577.1:844-964:+	NC_074577.1	844	964	+	NC_074577.1_cds1	74	1859	+	0	1	1	False	False	maturation protein	1	1.0		A424	product	False	False	False
+A424	h17	NC_074321.1:4298-4410:+	NC_074321.1	4298	4410	+	NC_074321.1_cds5	2575	4513	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A424	h18	NC_074627.1:3967-4090:+	NC_074627.1	3967	4090	+	NC_074627.1_cds4	2265	4164	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A462	h0	NC_074374.1:4030-4161:+	NC_074374.1	4030	4161	+	NC_074374.1_cds4	2441	4271	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A462		True	True	False
+A462	h1	NC_074369.1:4219-4350:+	NC_074369.1	4219	4350	+	NC_074369.1_cds4	2633	4460	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A462		True	True	False
+A462	h2	NC_074370.1:4024-4155:+	NC_074370.1	4024	4155	+	NC_074370.1_cds3	2438	4286	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A462		True	True	False
+A462	h3	NC_074373.1:4000-4131:+	NC_074373.1	4000	4131	+	NC_074373.1_cds4	2411	4286	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A462		True	True	False
+A462	h4	NC_074375.1:4003-4134:+	NC_074375.1	4003	4134	+	NC_074375.1_cds4	2417	4244	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A462		True	True	False
+A462	h5	NC_074363.1:4113-4244:+	NC_074363.1	4113	4244	+	NC_074363.1_cds4	2443	4432	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A462		True	True	False
+A462	h6	NC_074364.1:4003-4134:+	NC_074364.1	4003	4134	+	NC_074364.1_cds4	2417	4247	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A462		True	True	False
+A462	h7	NC_074368.1:3977-4108:+	NC_074368.1	3977	4108	+	NC_074368.1_cds4	2391	4215	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A462	h8	NC_074371.1:4112-4243:+	NC_074371.1	4112	4243	+	NC_074371.1_cds4	2436	4434	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A462		True	True	False
+A462	h9	NC_074362.1:4377-4508:+	NC_074362.1	4377	4508	+	NC_074362.1_cds3	2563	4675	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A462	h10	NC_074372.1:4162-4289:+	NC_074372.1	4162	4289	+	NC_074372.1_cds3	2441	4499	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A462	h11	NC_074365.1:4190-4321:+	NC_074365.1	4190	4321	+	NC_074365.1_cds4	2532	4482	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A462	h12	NC_074418.1:4351-4482:+	NC_074418.1	4351	4482	+	NC_074418.1_cds4	2600	4592	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A462	h13	NC_074417.1:4372-4503:+	NC_074417.1	4372	4503	+	NC_074417.1_cds4	2603	4613	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A602	h0	NC_073783.1:2765-2927:+	NC_073783.1	2765	2927	+	NC_073783.1_cds4	2713	4507	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0		A602		True	True	False
+A602	h1	NC_073831.1:2585-2738:+	NC_073831.1	2585	2738	+	NC_073831.1_cds4	2518	4291	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0		A602		True	True	False
+A602	h2	NC_073818.1:2129-2293:+	NC_073818.1	2129	2293	+	NC_073818.1_cds4	2058	3828	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A602		True	True	False
+A602	h3	NC_073764.1:2421-2541:+	NC_073764.1	2421	2541	+	NC_073764.1_cds4	2348	4073	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0		A602		True	True	False
+A602	h4	NC_073828.1:1930-2080:+	NC_073828.1	1930	2080	+	NC_073828.1_cds3	1827	3681	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0		A602		True	True	False
+A602	h5	NC_073845.1:2090-2210:+	NC_073845.1	2090	2210	+	NC_073845.1_cds3	2020	3739	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0		A602		True	True	False
+A602	h6	NC_073833.1:1967-2142:+	NC_073833.1	1967	2142	+	NC_073833.1_cds3	1922	3737	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0		A602		True	True	False
+A602	h7	NC_073835.1:2286-2463:+	NC_073835.1	2286	2463	+	NC_073835.1_cds3	2243	4052	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0		A602		True	True	False
+A602	h8	NC_073825.1:1930-2065:+	NC_073825.1	1930	2065	+	NC_073825.1_cds3	1827	3502	+	0	1	1	False	True	RNA-directed RNA polymerase	2	1.0		A602	partial	False	True	False
+A602	h9	NC_073795.1:2006-2162:+	NC_073795.1	2006	2162	+	NC_073795.1_cds3	1909	3622	+	0	1	1	False	True	RNA-directed RNA polymerase	2	1.0			partial	False	True	False
+A602	h10	NC_073879.1:2102-2240:+	NC_073879.1	2102	2240	+	NC_073879.1_cds3	1983	3729	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A602		True	True	False
+A118	h0	NC_139189.1:1580-1714:+	NC_139189.1	1580	1714	+	NC_139189.1_cds2	1294	1672	+	0	1	11	False	False	putative coat protein	2	0.6865671641791045		A118	product,coverage	False	False	False
+A118	h1	NC_139195.1:1579-1712:+	NC_139195.1	1579	1712	+	NC_139195.1_cds2	1290	1671	+	0	1	11	False	False	putative coat protein	2	0.6917293233082706		A118	product,coverage	False	False	False
+A118	h2	NC_074224.1:1577-1710:+	NC_074224.1	1577	1710	+	NC_074224.1_cds2	1291	1669	+	0	1	1	False	False	coat protein	2	0.6917293233082706		A118	product,coverage	False	False	False
+A118	h3	NC_139190.1:1556-1690:+	NC_139190.1	1556	1690	+	NC_139190.1_cds2	1270	1648	+	0	1	11	False	False	putative coat protein	2	0.6865671641791045		A118	product,coverage	False	False	False
+A118	h4	NC_074215.1:1589-1723:+	NC_074215.1	1589	1723	+	NC_074215.1_cds2	1306	1681	+	0	1	1	False	False	coat protein	2	0.6865671641791045		A118	product,coverage	False	False	False
+A118	h5	NC_139130.1:1584-1719:+	NC_139130.1	1584	1719	+	NC_139130.1_cds2	1299	1677	+	0	1	11	False	False	putative coat protein	0	0.6888888888888889		A118	product,coverage	False	False	False
+A118	h6	NC_139196.1:1539-1673:+	NC_139196.1	1539	1673	+	NC_139196.1_cds2	1250	1631	+	0	1	11	False	False	putative coat protein	2	0.6865671641791045		A118	product,coverage	False	False	False
+A118	h7	NC_074218.1:1582-1715:+	NC_074218.1	1582	1715	+	NC_074218.1_cds2	1293	1674	+	0	1	1	False	False	coat protein	2	0.6917293233082706			product,coverage	False	False	False
+A118	h8	NC_139176.1:1551-1655:+	NC_139176.1	1551	1655	+	NC_139176.1_cds2	1265	1643	+	0	1	11	False	False	putative coat protein	2	0.8846153846153846		A118	product,coverage	False	False	False
+A118	h9	NC_074222.1:1569-1688:+	NC_074222.1	1569	1688	+	NC_074222.1_cds2	1284	1662	+	0	1	1	False	False	coat protein	0	0.7815126050420168			product,coverage	False	False	False
+A118	h10	NC_139131.1:1504-1604:+	NC_139131.1	1504	1604	+	NC_139131.1_cds2	1218	1596	+	0	1	11	False	False	putative coat protein	2	0.92		A118	product,coverage	False	False	False
+A118	h11	NC_074216.1:1511-1630:+	NC_074216.1	1511	1630	+	NC_074216.1_cds2	1225	1603	+	0	1	1	False	False	coat protein	2	0.773109243697479			product,coverage	False	False	False
+A118	h12	NC_139136.1:1573-1707:+	NC_139136.1	1573	1707	+	NC_139136.1_cds2	1288	1666	+	0	1	11	False	False	putative coat protein	0	0.6940298507462687			product,coverage	False	False	False
+A118	h13	NC_139179.1:1560-1695:+	NC_139179.1	1560	1695	+	NC_139179.1_cds2	1274	1652	+	0	1	11	False	False	putative coat protein	2	0.6814814814814815			product,coverage	False	False	False
+A118	h14	NC_139177.1:1537-1641:+	NC_139177.1	1537	1641	+	NC_139177.1_cds2	1245	1629	+	0	1	11	False	False	putative coat protein	2	0.8846153846153846			product,coverage	False	False	False
+A118	h15	NC_139192.1:1525-1655:+	NC_139192.1	1525	1655	+	NC_139192.1_cds2	1242	1617	+	0	1	11	False	False	putative coat protein	2	0.7076923076923077		A118	product,coverage	False	False	False
+A118	h16	NC_074437.1:1655-1760:+	NC_074437.1	1655	1760	+	NC_074437.1_cds3	1369	1747	+	0	1	1	False	False	coat protein	2	0.8761904761904762			product,coverage	False	False	False
+A118	h17	NC_139178.1:1543-1673:+	NC_139178.1	1543	1673	+	NC_139178.1_cds2	1257	1635	+	0	1	11	False	False	putative coat protein	2	0.7076923076923077			product,coverage	False	False	False
+A118	h18	NC_074239.1:1539-1638:+	NC_074239.1	1539	1638	+	NC_074239.1_cds2	1253	1631	+	0	1	1	False	False	coat protein	2	0.9292929292929293			product,coverage	False	False	False
+A118	h19	NC_074219.1:1582-1678:+	NC_074219.1	1582	1678	+	NC_074219.1_cds2	1296	1674	+	0	1	1	False	False	coat protein	2	0.9583333333333334			product,coverage	False	False	False
+A118	h20	NC_139182.1:1584-1720:+	NC_139182.1	1584	1720	+	NC_139182.1_cds2	1294	1678	+	0	1	11	False	False	putative coat protein	1	0.6911764705882353			product,coverage	False	False	False
+A118	h21	NC_139194.1:1516-1621:+	NC_139194.1	1516	1621	+	NC_139194.1_cds2	1230	1608	+	0	1	11	False	False	putative coat protein	2	0.8761904761904762			product,coverage	False	False	False
+A118	h22	NC_139180.1:1532-1624:+	NC_139180.1	1532	1624	+	NC_139180.1_cds2	1241	1619	+	0	1	11	False	False	putative coat protein	0	0.9456521739130435			product,coverage	False	False	False
+A118	h23	NC_139132.1:1574-1670:+	NC_139132.1	1574	1670	+	NC_139132.1_cds2	1283	1667	+	0	1	11	False	False	putative coat protein	0	0.96875			product,coverage	False	False	False
+A118	h24	NC_074407.1:1549-1649:+	NC_074407.1	1549	1649	+	NC_074407.1_cds2	1260	1641	+	0	1	1	False	False	coat protein	2	0.92			product,coverage	False	False	False
+A118	h25	NC_074440.1:1559-1664:+	NC_074440.1	1559	1664	+	NC_074440.1_cds2	1274	1652	+	0	1	1	False	False	coat protein	0	0.8857142857142857			product,coverage	False	False	False
+A118	h26	NC_074220.1:1569-1665:+	NC_074220.1	1569	1665	+	NC_074220.1_cds2	1283	1661	+	0	1	1	False	False	coat protein	2	0.9583333333333334			product,coverage	False	False	False
+A118	h27	NC_074240.1:1515-1614:+	NC_074240.1	1515	1614	+	NC_074240.1_cds2	1229	1607	+	0	1	1	False	False	coat protein	2	0.9292929292929293			product,coverage	False	False	False
+A118	h28	NC_139199.1:1532-1632:+	NC_139199.1	1532	1632	+	NC_139199.1_cds2	1246	1624	+	0	1	11	False	False	putative coat protein	2	0.92			product,coverage	False	False	False
+A118	h29	NC_074438.1:1561-1660:+	NC_074438.1	1561	1660	+	NC_074438.1_cds3	1275	1653	+	0	1	1	False	False	coat protein	2	0.9292929292929293			product,coverage	False	False	False
+A118	h30	NC_074221.1:1683-1779:+	NC_074221.1	1683	1779	+	NC_074221.1_cds2	1392	1770	+	0	1	1	False	False	coat protein	0	0.90625			product,coverage	False	False	False
+A118	h31	NC_074223.1:1522-1624:+	NC_074223.1	1522	1624	+	NC_074223.1_cds2	1236	1614	+	0	1	1	False	False	coat protein	2	0.9019607843137255			product,coverage	False	False	False
+A118	h32	NC_139187.1:1512-1582:+	NC_139187.1	1512	1582	+	NC_139187.1_cds2	1203	1581	+	0	1	11	False	False	putative coat protein	0	0.9857142857142858			product,coverage	False	False	False
+A118	h33	NC_139188.1:1539-1638:+	NC_139188.1	1539	1638	+	NC_139188.1_cds2	1248	1626	+	0	1	11	False	False	putative coat protein	0	0.8787878787878788			product,coverage	False	False	False
+A118	h34	NC_074294.1:1532-1626:+	NC_074294.1	1532	1626	+	NC_074294.1_cds2	1246	1624	+	0	1	1	False	False	coat protein	2	0.9787234042553191			product,coverage	False	False	False
+A118	h35	NC_139197.1:1494-1602:+	NC_139197.1	1494	1602	+	NC_139197.1_cds2	1208	1586	+	0	1	11	False	False	putative coat protein	2	0.8518518518518519			product,coverage	False	False	False
+A118	h36	NC_074439.1:1563-1662:+	NC_074439.1	1563	1662	+	NC_074439.1_cds2	1277	1655	+	0	1	1	False	False	coat protein	2	0.9292929292929293			product,coverage	False	False	False
+A118	h37	NC_139181.1:1592-1655:+	NC_139181.1	1592	1655	+	NC_139181.1_cds2	1283	1661	+	0	1	11	False	False	putative coat protein	0	1.0			product	False	False	False
+A118	h38	NC_074374.1:3756-3880:+	NC_074374.1	3756	3880	+	NC_074374.1_cds4	2441	4271	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0		A118		True	True	False
+A118	h39	NC_139198.1:1654-1741:+	NC_139198.1	1654	1741	+	NC_139198.1_cds2	1355	1733	+	0	1	11	False	False	putative coat protein	1	0.9080459770114943			product,coverage	False	False	False
+A118	h40	NC_139191.1:1572-1671:+	NC_139191.1	1572	1671	+	NC_139191.1_cds2	1286	1664	+	0	1	11	False	False	putative coat protein	2	0.9292929292929293			product,coverage	False	False	False
+A118	h41	NC_074217.1:1550-1685:+	NC_074217.1	1550	1685	+	NC_074217.1_cds2	1258	1642	+	0	1	1	False	False	coat protein	2	0.6814814814814815			product,coverage	False	False	False
+A118	h42	NC_074406.1:1554-1655:+	NC_074406.1	1554	1655	+	NC_074406.1_cds2	1262	1646	+	0	1	1	False	False	coat protein	2	0.9108910891089109			product,coverage	False	False	False
+A118	h43	NC_139133.1:1480-1579:+	NC_139133.1	1480	1579	+	NC_139133.1_cds2	1194	1572	+	0	1	11	False	False	putative coat protein	2	0.9292929292929293			product,coverage	False	False	False
+A418	h0	NC_074604.1:441-572:+	NC_074604.1	441	572	+	NC_074604.1_cds1	0	1482	+	0	1	1	False	True	maturation protein	0	1.0		A418	product,partial	False	False	False
+A418	h1	NC_074318.1:438-569:+	NC_074318.1	438	569	+	NC_074318.1_cds1	78	1476	+	0	1	1	False	False	maturation protein	0	1.0		A418	product	False	False	False
+A418	h2	NC_074243.1:439-570:+	NC_074243.1	439	570	+	NC_074243.1_cds1	94	1447	+	0	1	1	False	False	maturation protein	0	1.0		A418	product	False	False	False
+A418	h3	NC_074402.1:440-571:+	NC_074402.1	440	571	+	NC_074402.1_cds1	86	1451	+	0	1	1	False	False	maturation protein	0	1.0		A418	product	False	False	False
+A418	h4	NC_074483.1:441-572:+	NC_074483.1	441	572	+	NC_074483.1_cds1	84	1488	+	0	1	1	False	False	maturation protein	0	1.0		A418	product	False	False	False
+A418	h5	NC_074340.1:423-560:+	NC_074340.1	423	560	+	NC_074340.1_cds1	84	1431	+	0	1	1	False	False	maturation protein	0	1.0		A418	product	False	False	False
+A418	h6	NC_074250.1:474-605:+	NC_074250.1	474	605	+	NC_074250.1_cds1	93	1482	+	0	1	1	False	False	maturation protein	0	1.0		A418	product	False	False	False
+A418	h7	NC_074432.1:475-588:+	NC_074432.1	475	588	+	NC_074432.1_cds1	82	1462	+	0	1	1	False	False	maturation protein	0	1.0		A418	product	False	False	False
+A418	h8	NC_074325.1:509-623:+	NC_074325.1	509	623	+	NC_074325.1_cds1	96	1503	+	0	1	1	False	False	maturation protein	1	1.0		A418	product	False	False	False
+A418	h9	NC_074268.1:463-595:+	NC_074268.1	463	595	+	NC_074268.1_cds1	101	1487	+	0	1	1	False	False	maturation protein	1	1.0			product	False	False	False
+A418	h10	NC_074584.1:447-575:+	NC_074584.1	447	575	+	NC_074584.1_cds1	90	1452	+	0	1	1	False	False	maturation protein	0	1.0			product	False	False	False
+A418	h11	NC_074338.1:432-559:+	NC_074338.1	432	559	+	NC_074338.1_cds1	0	1448	+	2	3	1	False	True	maturation protein	0	1.0			frame,product,partial	False	False	False
+A418	h12	NC_074324.1:536-596:+	NC_074324.1	536	596	+	NC_074324.1_cds2	84	1491	+	0	1	1	False	False	maturation protein	1	1.0			product	False	False	False
+A144	h0	NC_074542.1:2320-2463:+	NC_074542.1	2320	2463	+	NC_074542.1_cds3	2149	3691	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_413	A144	stage1	False	False	False
+A144	h1	NC_074543.1:2291-2434:+	NC_074543.1	2291	2434	+	NC_074543.1_cds3	2120	3974	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h2	NC_074531.1:2185-2328:+	NC_074531.1	2185	2328	+	NC_074531.1_cds3	2014	3850	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_412,RNAVirus_413	A144	stage1	False	False	False
+A144	h3	NC_074520.1:2203-2346:+	NC_074520.1	2203	2346	+	NC_074520.1_cds3	2032	3913	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0		A144		True	True	False
+A144	h4	NC_074545.1:2178-2321:+	NC_074545.1	2178	2321	+	NC_074545.1_cds3	2007	3882	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h5	NC_074538.1:2381-2524:+	NC_074538.1	2381	2524	+	NC_074538.1_cds3	2210	4064	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_413		stage1	False	False	False
+A144	h7	NC_074527.1:2381-2524:+	NC_074527.1	2381	2524	+	NC_074527.1_cds4	2213	4028	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0		A144		True	True	False
+A144	h8	NC_074541.1:2247-2390:+	NC_074541.1	2247	2390	+	NC_074541.1_cds3	2076	4068	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h9	NC_074532.1:2276-2419:+	NC_074532.1	2276	2419	+	NC_074532.1_cds5	2105	3929	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h10	NC_074515.1:2563-2706:+	NC_074515.1	2563	2706	+	NC_074515.1_cds4	2425	4234	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0		A144		True	True	False
+A144	h11	NC_074534.1:2413-2556:+	NC_074534.1	2413	2556	+	NC_074534.1_cds3	2239	4165	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_413		stage1	False	False	False
+A144	h12	NC_074528.1:2190-2333:+	NC_074528.1	2190	2333	+	NC_074528.1_cds3	1941	3714	+	0	1	1	False	True	RNA-directed RNA polymerase	0	1.0	RNAVirus_412,RNAVirus_413		stage1,partial	False	False	False
+A144	h13	NC_074265.1:2264-2407:+	NC_074265.1	2264	2407	+	NC_074265.1_cds3	2111	4056	+	0	1	1	False	True	RNA-directed RNA polymerase	0	1.0	RNAVirus_413		stage1,partial	False	False	False
+A144	h15	NC_074271.1:2205-2348:+	NC_074271.1	2205	2348	+	NC_074271.1_cds4	2028	4017	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h16	NC_074537.1:2591-2734:+	NC_074537.1	2591	2734	+	NC_074537.1_cds4	2420	4319	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h17	NC_074536.1:2315-2458:+	NC_074536.1	2315	2458	+	NC_074536.1_cds3	2144	4010	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h18	NC_074257.1:2101-2244:+	NC_074257.1	2101	2244	+	NC_074257.1_cds3	1948	3748	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_413		stage1	False	False	False
+A144	h19	NC_074523.1:2414-2557:+	NC_074523.1	2414	2557	+	NC_074523.1_cds3	2240	4220	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0		A144		True	True	False
+A144	h20	NC_074344.1:2176-2319:+	NC_074344.1	2176	2319	+	NC_074344.1_cds3	2023	3895	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_413		stage1	False	False	False
+A144	h22	NC_074341.1:1951-2094:+	NC_074341.1	1951	2094	+	NC_074341.1_cds3	1798	3601	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h24	NC_074249.1:2106-2249:+	NC_074249.1	2106	2249	+	NC_074249.1_cds3	1965	3750	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_413		stage1	False	False	False
+A144	h25	NC_074597.1:2220-2363:+	NC_074597.1	2220	2363	+	NC_074597.1_cds3	2067	3867	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_1514		stage1	False	False	False
+A144	h26	NC_074248.1:2081-2224:+	NC_074248.1	2081	2224	+	NC_074248.1_cds3	1895	3770	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0		A144		True	True	False
+A144	h28	NC_074521.1:2150-2311:+	NC_074521.1	2150	2311	+	NC_074521.1_cds3	1979	3881	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0		A144		True	True	False
+A144	h30	NC_074346.1:2061-2204:+	NC_074346.1	2061	2204	+	NC_074346.1_cds3	1920	3714	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0		A144		True	True	False
+A144	h31	NC_074287.1:1986-2129:+	NC_074287.1	1986	2129	+	NC_074287.1_cds3	1833	3633	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0		A144		True	True	False
+A144	h33	NC_074254.1:2219-2362:+	NC_074254.1	2219	2362	+	NC_074254.1_cds4	2081	3866	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_412,RNAVirus_413		stage1	False	False	False
+A144	h34	NC_074256.1:2181-2324:+	NC_074256.1	2181	2324	+	NC_074256.1_cds3	2028	3975	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h35	NC_074263.1:2067-2210:+	NC_074263.1	2067	2210	+	NC_074263.1_cds3	1914	3693	+	0	1	1	False	True	RNA-directed RNA polymerase	0	1.0			partial	False	True	False
+A144	h36	NC_074390.1:2297-2440:+	NC_074390.1	2297	2440	+	NC_074390.1_cds4	2144	4097	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h37	NC_074533.1:2153-2314:+	NC_074533.1	2153	2314	+	NC_074533.1_cds3	1982	3890	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h38	NC_074359.1:2212-2352:+	NC_074359.1	2212	2352	+	NC_074359.1_cds3	2059	3895	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_413		stage1	False	False	False
+A144	h39	NC_074314.1:2217-2360:+	NC_074314.1	2217	2360	+	NC_074314.1_cds4	2064	3768	+	0	1	1	False	True	RNA-directed RNA polymerase	0	1.0	RNAVirus_412,RNAVirus_413		stage1,partial	False	False	False
+A144	h40	NC_074334.1:2159-2302:+	NC_074334.1	2159	2302	+	NC_074334.1_cds3	2006	3887	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_412,RNAVirus_413		stage1	False	False	False
+A144	h41	NC_074546.1:2305-2437:+	NC_074546.1	2305	2437	+	NC_074546.1_cds3	2134	4057	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0		A144		True	True	False
+A144	h44	NC_074482.1:1957-2106:+	NC_074482.1	1957	2106	+	NC_074482.1_cds3	1804	3613	+	0	1	1	False	True	RNA-directed RNA polymerase	0	1.0			partial	False	True	False
+A144	h45	NC_074243.1:2110-2253:+	NC_074243.1	2110	2253	+	NC_074243.1_cds3	1957	3760	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h49	NC_074247.1:2078-2221:+	NC_074247.1	2078	2221	+	NC_074247.1_cds4	1925	3722	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h50	NC_074260.1:2174-2317:+	NC_074260.1	2174	2317	+	NC_074260.1_cds3	2021	3839	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_1514		stage1	False	False	False
+A144	h51	NC_074591.1:2187-2330:+	NC_074591.1	2187	2330	+	NC_074591.1_cds3	2034	3858	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_1514,RNAVirus_413		stage1	False	False	False
+A144	h52	NC_074255.1:2078-2204:+	NC_074255.1	2078	2204	+	NC_074255.1_cds3	1877	3752	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_412,RNAVirus_413		stage1	False	False	False
+A144	h54	NC_074539.1:2117-2278:+	NC_074539.1	2117	2278	+	NC_074539.1_cds3	1946	3851	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0		A144		True	True	False
+A144	h55	NC_074313.1:2330-2473:+	NC_074313.1	2330	2473	+	NC_074313.1_cds3	2189	3989	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_413		stage1	False	False	False
+A144	h56	NC_074519.1:2447-2579:+	NC_074519.1	2447	2579	+	NC_074519.1_cds3	2276	4289	+	0	1	1	False	True	RNA-directed RNA polymerase	0	1.0			partial	False	True	False
+A144	h57	NC_074630.1:2085-2231:+	NC_074630.1	2085	2231	+	NC_074630.1_cds4	1932	3750	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h58	NC_074428.1:2081-2224:+	NC_074428.1	2081	2224	+	NC_074428.1_cds3	1928	3725	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h59	NC_074318.1:2173-2316:+	NC_074318.1	2173	2316	+	NC_074318.1_cds3	2020	3823	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h61	NC_074432.1:2120-2263:+	NC_074432.1	2120	2263	+	NC_074432.1_cds3	1967	3791	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h62	NC_074526.1:2436-2568:+	NC_074526.1	2436	2568	+	NC_074526.1_cds3	2265	4344	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0		A144		True	True	False
+A144	h64	NC_074518.1:2723-2855:+	NC_074518.1	2723	2855	+	NC_074518.1_cds4	2549	4649	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h65	NC_074606.1:2201-2344:+	NC_074606.1	2201	2344	+	NC_074606.1_cds4	2048	3920	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h67	NC_074246.1:2049-2192:+	NC_074246.1	2049	2192	+	NC_074246.1_cds3	1896	3939	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h69	NC_074209.1:2075-2194:+	NC_074209.1	2075	2194	+	NC_074209.1_cds3	1919	3794	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h71	NC_074483.1:2155-2298:+	NC_074483.1	2155	2298	+	NC_074483.1_cds3	2185	3802	+	0	1	1	False	False	RNA-directed RNA polymerase	0	0.7902097902097902			coverage	False	False	False
+A144	h72	NC_074621.1:2096-2239:+	NC_074621.1	2096	2239	+	NC_074621.1_cds4	1943	3746	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h74	NC_074336.1:2111-2254:+	NC_074336.1	2111	2254	+	NC_074336.1_cds3	1958	3836	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_413		stage1	False	False	False
+A144	h75	NC_074595.1:2166-2309:+	NC_074595.1	2166	2309	+	NC_074595.1_cds4	2028	3870	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_413		stage1	False	False	False
+A144	h77	NC_074613.1:2251-2394:+	NC_074613.1	2251	2394	+	NC_074613.1_cds3	2098	3904	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_413		stage1	False	False	False
+A144	h78	NC_074300.1:2535-2684:+	NC_074300.1	2535	2684	+	NC_074300.1_cds4	2382	4269	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0		A144		True	True	False
+A144	h79	NC_074264.1:2165-2308:+	NC_074264.1	2165	2308	+	NC_074264.1_cds3	2012	3818	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h81	NC_074307.1:2341-2493:+	NC_074307.1	2341	2493	+	NC_074307.1_cds4	2152	4051	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_412,RNAVirus_413		stage1	False	False	False
+A144	h82	NC_074614.1:2401-2550:+	NC_074614.1	2401	2550	+	NC_074614.1_cds4	2248	4067	+	0	1	1	False	True	RNA-directed RNA polymerase	0	1.0	RNAVirus_412,RNAVirus_413		stage1,partial	False	False	False
+A144	h83	NC_074608.1:2529-2678:+	NC_074608.1	2529	2678	+	NC_074608.1_cds4	2376	4296	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h85	NC_074517.1:2379-2522:+	NC_074517.1	2379	2522	+	NC_074517.1_cds3	2205	4108	+	0	1	1	False	True	RNA-directed RNA polymerase	0	1.0			partial	False	True	False
+A144	h86	NC_074345.1:2515-2664:+	NC_074345.1	2515	2664	+	NC_074345.1_cds4	2362	4255	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h87	NC_074586.1:2222-2365:+	NC_074586.1	2222	2365	+	NC_074586.1_cds3	2069	3926	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h88	NC_074250.1:2139-2282:+	NC_074250.1	2139	2282	+	NC_074250.1_cds3	1986	3786	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_413		stage1	False	False	False
+A144	h89	NC_074283.1:2259-2393:+	NC_074283.1	2259	2393	+	NC_074283.1_cds3	2196	3993	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_1514,RNAVirus_413		stage1	False	False	False
+A144	h90	NC_074611.1:2502-2651:+	NC_074611.1	2502	2651	+	NC_074611.1_cds5	2349	4239	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h92	NC_074604.1:2153-2296:+	NC_074604.1	2153	2296	+	NC_074604.1_cds3	2000	3803	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h94	NC_074289.1:2699-2842:+	NC_074289.1	2699	2842	+	NC_074289.1_cds5	2546	4424	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_413		stage1	False	False	False
+A144	h95	NC_074627.1:2418-2561:+	NC_074627.1	2418	2561	+	NC_074627.1_cds4	2265	4164	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h97	NC_074585.1:2283-2432:+	NC_074585.1	2283	2432	+	NC_074585.1_cds3	2130	4026	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h100	NC_074402.1:2111-2254:+	NC_074402.1	2111	2254	+	NC_074402.1_cds3	1958	3758	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h101	NC_074587.1:2503-2652:+	NC_074587.1	2503	2652	+	NC_074587.1_cds4	2350	4237	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h102	NC_074302.1:2254-2397:+	NC_074302.1	2254	2397	+	NC_074302.1_cds3	2101	3889	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_413		stage1	False	False	False
+A144	h103	NC_074309.1:2198-2332:+	NC_074309.1	2198	2332	+	NC_074309.1_cds3	2045	3851	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_412,RNAVirus_413		stage1	False	False	False
+A144	h104	NC_074268.1:2169-2312:+	NC_074268.1	2169	2312	+	NC_074268.1_cds3	2016	3834	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h105	NC_074338.1:2107-2250:+	NC_074338.1	2107	2250	+	NC_074338.1_cds3	1954	3754	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_413		stage1	False	False	False
+A144	h107	NC_074325.1:2167-2310:+	NC_074325.1	2167	2310	+	NC_074325.1_cds3	2014	3865	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_413		stage1	False	False	False
+A144	h108	NC_074596.1:2503-2652:+	NC_074596.1	2503	2652	+	NC_074596.1_cds4	2350	4240	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h111	NC_074631.1:2582-2725:+	NC_074631.1	2582	2725	+	NC_074631.1_cds5	2429	4328	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h112	NC_074342.1:2564-2713:+	NC_074342.1	2564	2713	+	NC_074342.1_cds4	2411	4313	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h113	NC_074280.1:2094-2237:+	NC_074280.1	2094	2237	+	NC_074280.1_cds3	1941	3788	+	0	1	1	False	True	RNA-directed RNA polymerase	0	1.0			partial	False	True	False
+A144	h114	NC_074401.1:2244-2390:+	NC_074401.1	2244	2390	+	NC_074401.1_cds4	2091	3897	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h115	NC_074321.1:2728-2871:+	NC_074321.1	2728	2871	+	NC_074321.1_cds5	2575	4513	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h116	NC_074273.1:2181-2327:+	NC_074273.1	2181	2327	+	NC_074273.1_cds4	2028	3834	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_413		stage1	False	False	False
+A144	h117	NC_074379.1:1969-2101:+	NC_074379.1	1969	2101	+	NC_074379.1_cds3	1816	3958	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0		A144		True	True	False
+A144	h118	NC_074584.1:2115-2258:+	NC_074584.1	2115	2258	+	NC_074584.1_cds3	1962	3780	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h119	NC_074316.1:2267-2405:+	NC_074316.1	2267	2405	+	NC_074316.1_cds3	2114	3968	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h120	NC_074306.1:2201-2335:+	NC_074306.1	2201	2335	+	NC_074306.1_cds3	2048	3642	+	0	1	1	False	True	RNA-directed RNA polymerase	0	1.0	RNAVirus_413		stage1,partial	False	False	False
+A144	h121	NC_074489.1:2417-2563:+	NC_074489.1	2417	2563	+	NC_074489.1_cds4	2264	4076	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h122	NC_074332.1:2427-2582:+	NC_074332.1	2427	2582	+	NC_074332.1_cds3	2274	4227	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h123	NC_074311.1:2496-2645:+	NC_074311.1	2496	2645	+	NC_074311.1_cds5	2343	4233	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h125	NC_074326.1:2472-2627:+	NC_074326.1	2472	2627	+	NC_074326.1_cds4	2316	4224	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h126	NC_074398.1:2006-2123:+	NC_074398.1	2006	2123	+	NC_074398.1_cds3	1853	3680	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h128	NC_074267.1:2254-2403:+	NC_074267.1	2254	2403	+	NC_074267.1_cds3	2101	3949	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_413		stage1	False	False	False
+A144	h129	NC_074414.1:2463-2597:+	NC_074414.1	2463	2597	+	NC_074414.1_cds3	2310	4164	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h130	NC_074529.1:2334-2510:+	NC_074529.1	2334	2510	+	NC_074529.1_cds4	2163	4032	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_413	A144	stage1	False	False	False
+A144	h131	NC_074622.1:2778-2921:+	NC_074622.1	2778	2921	+	NC_074622.1_cds5	2625	4575	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h132	NC_074599.1:2411-2554:+	NC_074599.1	2411	2554	+	NC_074599.1_cds4	2258	4136	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h133	NC_074387.1:2131-2271:+	NC_074387.1	2131	2271	+	NC_074387.1_cds4	1978	3775	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h134	NC_074602.1:1981-2124:+	NC_074602.1	1981	2124	+	NC_074602.1_cds3	1828	3706	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_413		stage1	False	False	False
+A144	h135	NC_074589.1:2393-2542:+	NC_074589.1	2393	2542	+	NC_074589.1_cds4	2240	4139	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h136	NC_074509.1:2189-2338:+	NC_074509.1	2189	2338	+	NC_074509.1_cds4	2036	3833	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h137	NC_074245.1:1994-2111:+	NC_074245.1	1994	2111	+	NC_074245.1_cds3	1841	3671	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h138	NC_074510.1:2498-2635:+	NC_074510.1	2498	2635	+	NC_074510.1_cds3	2339	4229	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_412,RNAVirus_413		stage1	False	False	False
+A144	h139	NC_074445.1:2078-2221:+	NC_074445.1	2078	2221	+	NC_074445.1_cds3	1925	3713	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h140	NC_074626.1:2217-2363:+	NC_074626.1	2217	2363	+	NC_074626.1_cds3	2064	3870	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h141	NC_074272.1:2255-2389:+	NC_074272.1	2255	2389	+	NC_074272.1_cds3	2102	3896	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_413		stage1	False	False	False
+A144	h142	NC_074535.1:2558-2713:+	NC_074535.1	2558	2713	+	NC_074535.1_cds4	2348	4289	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h143	NC_074290.1:2711-2854:+	NC_074290.1	2711	2854	+	NC_074290.1_cds5	2540	4472	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_413		stage1	False	False	False
+A144	h144	NC_074339.1:2485-2625:+	NC_074339.1	2485	2625	+	NC_074339.1_cds4	2332	4207	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h145	NC_074588.1:3079-3222:+	NC_074588.1	3079	3222	+	NC_074588.1_cds5	2926	4879	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h146	NC_074252.1:1982-2131:+	NC_074252.1	1982	2131	+	NC_074252.1_cds3	1829	3656	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h147	NC_074395.1:1951-2094:+	NC_074395.1	1951	2094	+	NC_074395.1_cds3	1798	3616	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h148	NC_074610.1:2731-2874:+	NC_074610.1	2731	2874	+	NC_074610.1_cds5	2608	4489	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_412,RNAVirus_413		stage1	False	False	False
+A144	h149	NC_074516.1:2600-2758:+	NC_074516.1	2600	2758	+	NC_074516.1_cds4	2369	4376	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h150	NC_074258.1:2357-2500:+	NC_074258.1	2357	2500	+	NC_074258.1_cds3	2174	4010	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h151	NC_074360.1:2114-2254:+	NC_074360.1	2114	2254	+	NC_074360.1_cds3	1961	3812	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_909		stage1	False	False	False
+A144	h152	NC_074269.1:2227-2373:+	NC_074269.1	2227	2373	+	NC_074269.1_cds3	2074	3877	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_412		stage1	False	False	False
+A144	h153	NC_074609.1:2358-2498:+	NC_074609.1	2358	2498	+	NC_074609.1_cds4	2205	4089	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_412,RNAVirus_413		stage1	False	False	False
+A144	h154	NC_074301.1:2709-2852:+	NC_074301.1	2709	2852	+	NC_074301.1_cds4	2556	4452	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h155	NC_074413.1:2366-2509:+	NC_074413.1	2366	2509	+	NC_074413.1_cds3	2213	4169	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h156	NC_074426.1:1915-2058:+	NC_074426.1	1915	2058	+	NC_074426.1_cds3	1762	3556	+	0	1	1	False	True	RNA-directed RNA polymerase	0	1.0			partial	False	True	False
+A144	h157	NC_074592.1:2224-2367:+	NC_074592.1	2224	2367	+	NC_074592.1_cds3	2071	3865	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h158	NC_074410.1:2235-2381:+	NC_074410.1	2235	2381	+	NC_074410.1_cds3	2082	3885	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h159	NC_074600.1:2379-2519:+	NC_074600.1	2379	2519	+	NC_074600.1_cds3	2226	4131	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_413		stage1	False	False	False
+A144	h160	NC_074617.1:2817-2960:+	NC_074617.1	2817	2960	+	NC_074617.1_cds6	2649	4566	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_413		stage1	False	False	False
+A144	h161	NC_074253.1:2213-2359:+	NC_074253.1	2213	2359	+	NC_074253.1_cds4	2060	3866	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h162	NC_074381.1:1960-2092:+	NC_074381.1	1960	2092	+	NC_074381.1_cds3	1807	3958	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h163	NC_074380.1:1943-2075:+	NC_074380.1	1943	2075	+	NC_074380.1_cds3	1790	4022	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h164	NC_074598.1:2675-2815:+	NC_074598.1	2675	2815	+	NC_074598.1_cds5	2522	4421	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_413		stage1	False	False	False
+A144	h165	NC_074524.1:2229-2372:+	NC_074524.1	2229	2372	+	NC_074524.1_cds3	2055	4032	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h166	NC_074424.1:2094-2246:+	NC_074424.1	2094	2246	+	NC_074424.1_cds3	1941	3783	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_412,RNAVirus_413		stage1	False	False	False
+A144	h167	NC_074399.1:2066-2218:+	NC_074399.1	2066	2218	+	NC_074399.1_cds3	1913	3737	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0		A144		True	True	False
+A144	h168	NC_074605.1:2609-2752:+	NC_074605.1	2609	2752	+	NC_074605.1_cds5	2456	4355	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h169	NC_074573.1:2367-2513:+	NC_074573.1	2367	2513	+	NC_074573.1_cds4	2214	4020	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h170	NC_074333.1:2509-2658:+	NC_074333.1	2509	2658	+	NC_074333.1_cds4	2398	3964	+	0	1	1	False	True	RNA-directed RNA polymerase	0	1.0			partial	False	True	False
+A144	h172	NC_074331.1:2276-2419:+	NC_074331.1	2276	2419	+	NC_074331.1_cds3	2123	4031	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h173	NC_074337.1:2533-2685:+	NC_074337.1	2533	2685	+	NC_074337.1_cds5	2380	4297	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_1514		stage1	False	False	False
+A144	h175	NC_074590.1:2329-2469:+	NC_074590.1	2329	2469	+	NC_074590.1_cds4	2176	4063	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_412,RNAVirus_413		stage1	False	False	False
+A144	h176	NC_074226.1:2066-2200:+	NC_074226.1	2066	2200	+	NC_074226.1_cds3	1913	3722	+	0	1	1	False	True	RNA-directed RNA polymerase	0	1.0	RNAVirus_412		stage1,partial	False	False	False
+A144	h177	NC_074603.1:2479-2634:+	NC_074603.1	2479	2634	+	NC_074603.1_cds3	2326	4282	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h178	NC_074266.1:2194-2340:+	NC_074266.1	2194	2340	+	NC_074266.1_cds3	2041	3847	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h179	NC_074324.1:2763-2906:+	NC_074324.1	2763	2906	+	NC_074324.1_cds6	2610	4527	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h180	NC_074411.1:2118-2261:+	NC_074411.1	2118	2261	+	NC_074411.1_cds3	1965	3819	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h183	NC_074308.1:2761-2910:+	NC_074308.1	2761	2910	+	NC_074308.1_cds6	2608	4513	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h184	NC_074296.1:2095-2244:+	NC_074296.1	2095	2244	+	NC_074296.1_cds3	1939	3733	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h186	NC_074317.1:2460-2603:+	NC_074317.1	2460	2603	+	NC_074317.1_cds5	2307	4218	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h187	NC_074315.1:2367-2528:+	NC_074315.1	2367	2528	+	NC_074315.1_cds4	2214	4038	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h188	NC_074620.1:2360-2515:+	NC_074620.1	2360	2515	+	NC_074620.1_cds4	2207	4127	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h189	NC_074612.1:2531-2680:+	NC_074612.1	2531	2680	+	NC_074612.1_cds5	2351	4334	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h190	NC_074487.1:2103-2243:+	NC_074487.1	2103	2243	+	NC_074487.1_cds3	1950	3744	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_413		stage1	False	False	False
+A144	h191	NC_074544.1:2804-2939:+	NC_074544.1	2804	2939	+	NC_074544.1_cds4	2633	4661	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h192	NC_074625.1:2451-2597:+	NC_074625.1	2451	2597	+	NC_074625.1_cds4	2298	4266	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_412		stage1	False	False	False
+A144	h193	NC_074384.1:1945-2077:+	NC_074384.1	1945	2077	+	NC_074384.1_cds3	1792	3937	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h194	NC_074422.1:1914-2034:+	NC_074422.1	1914	2034	+	NC_074422.1_cds3	1761	3582	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h195	NC_074415.1:2458-2601:+	NC_074415.1	2458	2601	+	NC_074415.1_cds4	2305	4201	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_412,RNAVirus_413		stage1	False	False	False
+A144	h196	NC_074408.1:2123-2240:+	NC_074408.1	2123	2240	+	NC_074408.1_cds3	1953	3759	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A144	h197	NC_074242.1:2431-2574:+	NC_074242.1	2431	2574	+	NC_074242.1_cds4	2278	4072	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h198	NC_074327.1:2330-2467:+	NC_074327.1	2330	2467	+	NC_074327.1_cds3	2177	3989	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h200	NC_074628.1:2678-2824:+	NC_074628.1	2678	2824	+	NC_074628.1_cds5	2525	4427	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_413		stage1	False	False	False
+A144	h202	NC_074397.1:2443-2598:+	NC_074397.1	2443	2598	+	NC_074397.1_cds4	2290	4110	+	0	1	1	False	True	RNA-directed RNA polymerase	0	1.0			partial	False	True	False
+A144	h204	NC_074377.1:1988-2096:+	NC_074377.1	1988	2096	+	NC_074377.1_cds4	1809	3948	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A144	h205	NC_074376.1:1967-2104:+	NC_074376.1	1967	2104	+	NC_074376.1_cds3	1829	4019	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h206	NC_074582.1:2193-2307:+	NC_074582.1	2193	2307	+	NC_074582.1_cds4	2040	3861	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h207	NC_074420.1:2113-2251:+	NC_074420.1	2113	2251	+	NC_074420.1_cds3	1861	3763	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_413		stage1	False	False	False
+A144	h208	NC_074564.1:2276-2399:+	NC_074564.1	2276	2399	+	NC_074564.1_cds3	2123	3980	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_412,RNAVirus_413		stage1	False	False	False
+A144	h209	NC_074231.1:2241-2384:+	NC_074231.1	2241	2384	+	NC_074231.1_cds3	2088	3927	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h210	NC_074579.1:2302-2454:+	NC_074579.1	2302	2454	+	NC_074579.1_cds4	2146	4027	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h211	NC_074583.1:2659-2799:+	NC_074583.1	2659	2799	+	NC_074583.1_cds4	2506	4306	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_412,RNAVirus_413		stage1	False	False	False
+A144	h213	NC_074593.1:2506-2661:+	NC_074593.1	2506	2661	+	NC_074593.1_cds4	2353	4261	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	HepC_CRE		stage1	False	False	False
+A144	h214	NC_074378.1:2053-2187:+	NC_074378.1	2053	2187	+	NC_074378.1_cds3	1900	4066	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h215	NC_074430.1:2127-2259:+	NC_074430.1	2127	2259	+	NC_074430.1_cds4	1974	3719	+	0	1	1	False	True	RNA-directed RNA polymerase	0	1.0			partial	False	True	False
+A144	h217	NC_074288.1:2299-2448:+	NC_074288.1	2299	2448	+	NC_074288.1_cds3	2146	4039	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h218	NC_074421.1:1853-1990:+	NC_074421.1	1853	1990	+	NC_074421.1_cds3	1700	3512	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h221	NC_073984.1:3511-3640:+	NC_073984.1	3511	3640	+	NC_073984.1_cds3	1968	3579	+	0	1	1	False	False	RNA-directed RNA polymerase	2	0.5271317829457365		A144	coverage	False	False	False
+A144	h222	NC_074303.1:2462-2588:+	NC_074303.1	2462	2588	+	NC_074303.1_cds4	2295	4188	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0	RNAVirus_412		stage1	False	False	False
+A144	h223	NC_074567.1:2115-2237:+	NC_074567.1	2115	2237	+	NC_074567.1_cds3	1962	3777	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_412,RNAVirus_413		stage1	False	False	False
+A144	h224	NC_074403.1:1868-1990:+	NC_074403.1	1868	1990	+	NC_074403.1_cds3	1712	3545	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_413		stage1	False	False	False
+A144	h225	NC_074347.1:2591-2672:+	NC_074347.1	2591	2672	+	NC_074347.1_cds4	2373	4281	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A144	h226	NC_074385.1:2200-2326:+	NC_074385.1	2200	2326	+	NC_074385.1_cds4	2047	3970	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h227	NC_074229.1:2285-2428:+	NC_074229.1	2285	2428	+	NC_074229.1_cds3	2096	3974	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h228	NC_074484.1:2136-2291:+	NC_074484.1	2136	2291	+	NC_074484.1_cds3	2013	3801	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h229	NC_074442.1:2002-2120:+	NC_074442.1	2002	2120	+	NC_074442.1_cds3	1849	3790	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h230	NC_074293.1:2032-2152:+	NC_074293.1	2032	2152	+	NC_074293.1_cds3	1876	3742	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_412		stage1	False	False	False
+A144	h231	NC_074297.1:3157-3280:+	NC_074297.1	3157	3280	+	NC_074297.1_cds5	3004	4819	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h232	NC_074237.1:2236-2370:+	NC_074237.1	2236	2370	+	NC_074237.1_cds3	2209	3922	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h233	NC_074367.1:2552-2635:+	NC_074367.1	2552	2635	+	NC_074367.1_cds3	2333	4060	+	0	1	1	False	True	RNA-directed RNA polymerase	0	1.0	RNAVirus_247		stage1,partial	False	False	False
+A144	h234	NC_074383.1:1955-2087:+	NC_074383.1	1955	2087	+	NC_074383.1_cds4	1802	3935	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h235	NC_074566.1:2013-2135:+	NC_074566.1	2013	2135	+	NC_074566.1_cds3	1860	3752	+	0	1	1	False	True	RNA-directed RNA polymerase	0	1.0	RNAVirus_412,RNAVirus_413		stage1,partial	False	False	False
+A144	h237	NC_074234.1:2281-2421:+	NC_074234.1	2281	2421	+	NC_074234.1_cds3	2128	3961	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h238	NC_074382.1:1976-2110:+	NC_074382.1	1976	2110	+	NC_074382.1_cds3	1823	3965	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h239	NC_074453.1:2518-2642:+	NC_074453.1	2518	2642	+	NC_074453.1_cds3	2343	4140	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0	RNAVirus_412		stage1	False	False	False
+A144	h240	NC_074373.1:2570-2710:+	NC_074373.1	2570	2710	+	NC_074373.1_cds4	2411	4286	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_412,RNAVirus_413		stage1	False	False	False
+A144	h241	NC_074371.1:2655-2738:+	NC_074371.1	2655	2738	+	NC_074371.1_cds4	2436	4434	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_247		stage1	False	False	False
+A144	h242	NC_074513.1:1989-2083:+	NC_074513.1	1989	2083	+	NC_074513.1_cds3	1829	3671	+	0	1	1	False	True	RNA-directed RNA polymerase	2	1.0			partial	False	True	False
+A144	h243	NC_074443.1:2163-2297:+	NC_074443.1	2163	2297	+	NC_074443.1_cds3	1995	3783	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h245	NC_074418.1:2825-2899:+	NC_074418.1	2825	2899	+	NC_074418.1_cds4	2600	4592	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h246	NC_074490.1:2734-2851:+	NC_074490.1	2734	2851	+	NC_074490.1_cds4	2572	4351	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_247,RNAVirus_412,RNAVirus_413		stage1	False	False	False
+A144	h247	NC_074488.1:1973-2053:+	NC_074488.1	1973	2053	+	NC_074488.1_cds3	1817	3581	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h248	NC_074227.1:2135-2275:+	NC_074227.1	2135	2275	+	NC_074227.1_cds3	1982	3779	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A144	h249	NC_074568.1:2042-2185:+	NC_074568.1	2042	2185	+	NC_074568.1_cds3	1889	3677	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_412,RNAVirus_413		stage1	False	False	False
+A152	h0	NC_074258.1:3388-3520:+	NC_074258.1	3388	3520	+	NC_074258.1_cds3	2174	4010	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A152		True	True	False
+A152	h1	NC_074302.1:3264-3405:+	NC_074302.1	3264	3405	+	NC_074302.1_cds3	2101	3889	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A152		True	True	False
+A152	h2	NC_074328.1:3320-3452:+	NC_074328.1	3320	3452	+	NC_074328.1_cds3	2136	3939	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h3	NC_074334.1:3184-3316:+	NC_074334.1	3184	3316	+	NC_074334.1_cds3	2006	3887	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0	RNAVirus_327	A152	stage1	False	False	False
+A152	h4	NC_074613.1:3285-3417:+	NC_074613.1	3285	3417	+	NC_074613.1_cds3	2098	3904	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h6	NC_074304.1:3317-3449:+	NC_074304.1	3317	3449	+	NC_074304.1_cds4	2097	3960	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h7	NC_074313.1:3373-3505:+	NC_074313.1	3373	3505	+	NC_074313.1_cds3	2189	3989	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0	RNAVirus_790		stage1	False	False	False
+A152	h8	NC_074432.1:3136-3268:+	NC_074432.1	3136	3268	+	NC_074432.1_cds3	1967	3791	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A152		True	True	False
+A152	h9	NC_074340.1:3105-3237:+	NC_074340.1	3105	3237	+	NC_074340.1_cds3	1939	3736	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h10	NC_074590.1:3351-3483:+	NC_074590.1	3351	3483	+	NC_074590.1_cds4	2176	4063	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A152		True	True	False
+A152	h11	NC_074242.1:3456-3588:+	NC_074242.1	3456	3588	+	NC_074242.1_cds4	2278	4072	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h12	NC_074339.1:3507-3639:+	NC_074339.1	3507	3639	+	NC_074339.1_cds4	2332	4207	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h13	NC_074624.1:3331-3463:+	NC_074624.1	3331	3463	+	NC_074624.1_cds3	2057	3998	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A152		True	True	False
+A152	h14	NC_074249.1:3131-3258:+	NC_074249.1	3131	3258	+	NC_074249.1_cds3	1965	3750	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h15	NC_074320.1:2957-3089:+	NC_074320.1	2957	3089	+	NC_074320.1_cds3	1782	3579	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h16	NC_074602.1:3048-3180:+	NC_074602.1	3048	3180	+	NC_074602.1_cds3	1828	3706	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h17	NC_074344.1:3210-3342:+	NC_074344.1	3210	3342	+	NC_074344.1_cds3	2023	3895	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h18	NC_074283.1:3335-3467:+	NC_074283.1	3335	3467	+	NC_074283.1_cds3	2196	3993	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h19	NC_074250.1:3152-3284:+	NC_074250.1	3152	3284	+	NC_074250.1_cds3	1986	3786	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h20	NC_074259.1:3192-3324:+	NC_074259.1	3192	3324	+	NC_074259.1_cds3	1993	3898	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h21	NC_074325.1:3180-3312:+	NC_074325.1	3180	3312	+	NC_074325.1_cds3	2014	3865	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h22	NC_074338.1:3120-3252:+	NC_074338.1	3120	3252	+	NC_074338.1_cds3	1954	3754	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h23	NC_074616.1:3123-3255:+	NC_074616.1	3123	3255	+	NC_074616.1_cds3	1939	3745	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h24	NC_074412.1:3198-3330:+	NC_074412.1	3198	3330	+	NC_074412.1_cds3	1969	3823	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h25	NC_074609.1:3380-3512:+	NC_074609.1	3380	3512	+	NC_074609.1_cds4	2205	4089	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h26	NC_074591.1:3240-3368:+	NC_074591.1	3240	3368	+	NC_074591.1_cds3	2034	3858	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A152	h27	NC_074243.1:3123-3255:+	NC_074243.1	3123	3255	+	NC_074243.1_cds3	1957	3760	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h28	NC_074604.1:3169-3301:+	NC_074604.1	3169	3301	+	NC_074604.1_cds3	2000	3803	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h29	NC_074413.1:3436-3568:+	NC_074413.1	3436	3568	+	NC_074413.1_cds3	2213	4169	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h30	NC_074257.1:3125-3261:+	NC_074257.1	3125	3261	+	NC_074257.1_cds3	1948	3748	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A152	h31	NC_074268.1:3182-3314:+	NC_074268.1	3182	3314	+	NC_074268.1_cds3	2016	3834	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h32	NC_074573.1:3398-3505:+	NC_074573.1	3398	3505	+	NC_074573.1_cds4	2214	4020	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h33	NC_074426.1:2969-3099:+	NC_074426.1	2969	3099	+	NC_074426.1_cds3	1762	3556	+	0	1	1	False	True	RNA-directed RNA polymerase	2	1.0			partial	False	True	False
+A152	h34	NC_074425.1:3204-3327:+	NC_074425.1	3204	3327	+	NC_074425.1_cds4	1999	3817	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0	RNAVirus_529		stage1	False	False	False
+A152	h35	NC_074246.1:3080-3212:+	NC_074246.1	3080	3212	+	NC_074246.1_cds3	1896	3939	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h36	NC_074260.1:3220-3352:+	NC_074260.1	3220	3352	+	NC_074260.1_cds3	2021	3839	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h37	NC_074326.1:3547-3680:+	NC_074326.1	3547	3680	+	NC_074326.1_cds4	2316	4224	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A152	h38	NC_074248.1:3151-3283:+	NC_074248.1	3151	3283	+	NC_074248.1_cds3	1895	3770	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0	RNAVirus_529		stage1	False	False	False
+A152	h39	NC_074251.1:3338-3471:+	NC_074251.1	3338	3471	+	NC_074251.1_cds3	2182	3994	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A152	h40	NC_074235.1:3391-3526:+	NC_074235.1	3391	3526	+	NC_074235.1_cds3	2036	4031	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h41	NC_074403.1:2926-3058:+	NC_074403.1	2926	3058	+	NC_074403.1_cds3	1712	3545	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h42	NC_074585.1:3357-3485:+	NC_074585.1	3357	3485	+	NC_074585.1_cds3	2130	4026	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A152	h43	NC_074287.1:3014-3146:+	NC_074287.1	3014	3146	+	NC_074287.1_cds3	1833	3633	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h44	NC_074318.1:3189-3321:+	NC_074318.1	3189	3321	+	NC_074318.1_cds3	2020	3823	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h45	NC_074341.1:2976-3108:+	NC_074341.1	2976	3108	+	NC_074341.1_cds3	1798	3601	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0	RNAVirus_327		stage1	False	False	False
+A152	h46	NC_074424.1:3164-3296:+	NC_074424.1	3164	3296	+	NC_074424.1_cds3	1941	3783	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h47	NC_074346.1:3120-3224:+	NC_074346.1	3120	3224	+	NC_074346.1_cds3	1920	3714	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_327		stage1	False	False	False
+A152	h48	NC_074601.1:3284-3416:+	NC_074601.1	3284	3416	+	NC_074601.1_cds4	2088	3921	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0	RNAVirus_327		stage1	False	False	False
+A152	h49	NC_074261.1:3427-3559:+	NC_074261.1	3427	3559	+	NC_074261.1_cds4	2240	4049	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h50	NC_074307.1:3384-3516:+	NC_074307.1	3384	3516	+	NC_074307.1_cds4	2152	4051	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h51	NC_074398.1:3058-3190:+	NC_074398.1	3058	3190	+	NC_074398.1_cds3	1853	3680	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h52	NC_074620.1:3447-3580:+	NC_074620.1	3447	3580	+	NC_074620.1_cds4	2207	4127	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A152	h53	NC_074402.1:3124-3256:+	NC_074402.1	3124	3256	+	NC_074402.1_cds3	1958	3758	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0	RNAVirus_529		stage1	False	False	False
+A152	h54	NC_074247.1:3103-3235:+	NC_074247.1	3103	3235	+	NC_074247.1_cds4	1925	3722	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h55	NC_074336.1:3136-3268:+	NC_074336.1	3136	3268	+	NC_074336.1_cds3	1958	3836	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h56	NC_074428.1:3102-3238:+	NC_074428.1	3102	3238	+	NC_074428.1_cds3	1928	3725	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A152	h57	NC_074390.1:3496-3607:+	NC_074390.1	3496	3607	+	NC_074390.1_cds4	2144	4097	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0		A152		True	True	False
+A152	h58	NC_074400.1:2973-3105:+	NC_074400.1	2973	3105	+	NC_074400.1_cds3	1762	3658	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h59	NC_074347.1:3554-3686:+	NC_074347.1	3554	3686	+	NC_074347.1_cds4	2373	4281	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h60	NC_074414.1:3541-3656:+	NC_074414.1	3541	3656	+	NC_074414.1_cds3	2310	4164	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A152	h61	NC_074401.1:3272-3395:+	NC_074401.1	3272	3395	+	NC_074401.1_cds4	2091	3897	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h62	NC_074587.1:3587-3702:+	NC_074587.1	3587	3702	+	NC_074587.1_cds4	2350	4237	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A152	h63	NC_074611.1:3569-3701:+	NC_074611.1	3569	3701	+	NC_074611.1_cds5	2349	4239	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h64	NC_074623.1:3179-3311:+	NC_074623.1	3179	3311	+	NC_074623.1_cds3	1854	3801	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h65	NC_074550.1:3312-3430:+	NC_074550.1	3312	3430	+	NC_074550.1_cds3	2066	3941	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A152	h66	NC_074595.1:3191-3323:+	NC_074595.1	3191	3323	+	NC_074595.1_cds4	2028	3870	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h68	NC_074487.1:3125-3257:+	NC_074487.1	3125	3257	+	NC_074487.1_cds3	1950	3744	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h69	NC_074598.1:3697-3829:+	NC_074598.1	3697	3829	+	NC_074598.1_cds5	2522	4421	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h70	NC_074399.1:3118-3250:+	NC_074399.1	3118	3250	+	NC_074399.1_cds3	1913	3737	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h71	NC_074285.1:2987-3109:+	NC_074285.1	2987	3109	+	NC_074285.1_cds3	1673	3382	+	0	1	1	False	True	RNA-directed RNA polymerase	0	1.0		A152	partial	False	True	False
+A152	h72	NC_074628.1:3703-3835:+	NC_074628.1	3703	3835	+	NC_074628.1_cds5	2525	4427	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h73	NC_074345.1:3596-3717:+	NC_074345.1	3596	3717	+	NC_074345.1_cds4	2362	4255	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0	RNAVirus_327		stage1	False	False	False
+A152	h74	NC_074333.1:3631-3762:+	NC_074333.1	3631	3762	+	NC_074333.1_cds4	2398	3964	+	0	1	1	False	True	RNA-directed RNA polymerase	0	1.0	RNAVirus_327		stage1,partial	False	False	False
+A152	h75	NC_074592.1:3276-3381:+	NC_074592.1	3276	3381	+	NC_074592.1_cds3	2071	3865	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h76	NC_074618.1:2869-2993:+	NC_074618.1	2869	2993	+	NC_074618.1_cds3	1692	3402	+	0	1	1	False	True	RNA-directed RNA polymerase	2	1.0			partial	False	True	False
+A152	h77	NC_074266.1:3222-3332:+	NC_074266.1	3222	3332	+	NC_074266.1_cds3	2041	3847	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h78	NC_074303.1:3470-3602:+	NC_074303.1	3470	3602	+	NC_074303.1_cds4	2295	4188	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h79	NC_074630.1:3131-3263:+	NC_074630.1	3131	3263	+	NC_074630.1_cds4	1932	3750	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h80	NC_074342.1:3645-3778:+	NC_074342.1	3645	3778	+	NC_074342.1_cds4	2411	4313	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A152	h81	NC_074614.1:3479-3603:+	NC_074614.1	3479	3603	+	NC_074614.1_cds4	2248	4067	+	0	1	1	False	True	RNA-directed RNA polymerase	2	1.0	RNAVirus_327		stage1,partial	False	False	False
+A152	h82	NC_074621.1:3142-3253:+	NC_074621.1	3142	3253	+	NC_074621.1_cds4	1943	3746	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h83	NC_074619.1:3122-3254:+	NC_074619.1	3122	3254	+	NC_074619.1_cds4	1944	3747	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h84	NC_074549.1:3372-3495:+	NC_074549.1	3372	3495	+	NC_074549.1_cds3	2104	4000	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h85	NC_074245.1:3046-3178:+	NC_074245.1	3046	3178	+	NC_074245.1_cds3	1841	3671	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h86	NC_074615.1:3188-3310:+	NC_074615.1	3188	3310	+	NC_074615.1_cds3	2000	3779	+	0	1	1	False	True	RNA-directed RNA polymerase	0	1.0			partial	False	True	False
+A152	h87	NC_074584.1:3128-3260:+	NC_074584.1	3128	3260	+	NC_074584.1_cds3	1962	3780	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h88	NC_074254.1:3258-3376:+	NC_074254.1	3258	3376	+	NC_074254.1_cds4	2081	3866	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A152	h89	NC_074330.1:3224-3342:+	NC_074330.1	3224	3342	+	NC_074330.1_cds3	1990	3832	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A152	h90	NC_074314.1:3239-3371:+	NC_074314.1	3239	3371	+	NC_074314.1_cds4	2064	3768	+	0	1	1	False	True	RNA-directed RNA polymerase	1	1.0			partial	False	True	False
+A152	h91	NC_074263.1:3104-3236:+	NC_074263.1	3104	3236	+	NC_074263.1_cds3	1914	3693	+	0	1	1	False	True	RNA-directed RNA polymerase	1	1.0			partial	False	True	False
+A152	h92	NC_074310.1:2967-3099:+	NC_074310.1	2967	3099	+	NC_074310.1_cds3	1789	3589	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0	RNAVirus_529		stage1	False	False	False
+A152	h93	NC_074337.1:3633-3753:+	NC_074337.1	3633	3753	+	NC_074337.1_cds5	2380	4297	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h94	NC_074230.1:3175-3307:+	NC_074230.1	3175	3307	+	NC_074230.1_cds3	1994	3794	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h95	NC_074385.1:3324-3456:+	NC_074385.1	3324	3456	+	NC_074385.1_cds4	2047	3970	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h96	NC_074606.1:3247-3358:+	NC_074606.1	3247	3358	+	NC_074606.1_cds4	2048	3920	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0	RNAVirus_327		stage1	False	False	False
+A152	h97	NC_074332.1:3554-3686:+	NC_074332.1	3554	3686	+	NC_074332.1_cds3	2274	4227	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0	RNAVirus_327		stage1	False	False	False
+A152	h98	NC_074593.1:3581-3714:+	NC_074593.1	3581	3714	+	NC_074593.1_cds4	2353	4261	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A152	h99	NC_074608.1:3627-3743:+	NC_074608.1	3627	3743	+	NC_074608.1_cds4	2376	4296	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A152	h100	NC_074395.1:3012-3135:+	NC_074395.1	3012	3135	+	NC_074395.1_cds3	1798	3616	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h101	NC_074323.1:3085-3202:+	NC_074323.1	3085	3202	+	NC_074323.1_cds3	1892	3695	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h102	NC_074329.1:3223-3339:+	NC_074329.1	3223	3339	+	NC_074329.1_cds3	2029	3904	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A152	h103	NC_074273.1:3209-3319:+	NC_074273.1	3209	3319	+	NC_074273.1_cds4	2028	3834	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h104	NC_074210.1:3178-3285:+	NC_074210.1	3178	3285	+	NC_074210.1_cds3	1975	3838	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A152	h105	NC_074311.1:3585-3695:+	NC_074311.1	3585	3695	+	NC_074311.1_cds5	2343	4233	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A152	h106	NC_074551.1:3318-3441:+	NC_074551.1	3318	3441	+	NC_074551.1_cds3	2080	3943	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h107	NC_074282.1:3419-3551:+	NC_074282.1	3419	3551	+	NC_074282.1_cds4	2187	4059	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h108	NC_074629.1:3610-3742:+	NC_074629.1	3610	3742	+	NC_074629.1_cds4	2459	4352	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0	RNAVirus_790		stage1	False	False	False
+A152	h109	NC_073782.1:599-730:+	NC_073782.1	599	730	+	NC_073782.1_cds1	93	1305	+	0	1	1	False	False	maturation protein	1	1.0		A152	product	False	False	False
+A152	h110	NC_074290.1:3733-3865:+	NC_074290.1	3733	3865	+	NC_074290.1_cds5	2540	4472	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h111	NC_074270.1:3035-3157:+	NC_074270.1	3035	3157	+	NC_074270.1_cds3	1847	3644	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A152	h112	NC_074352.1:3146-3262:+	NC_074352.1	3146	3262	+	NC_074352.1_cds3	1841	3767	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A152	h113	NC_074236.1:3311-3437:+	NC_074236.1	3311	3437	+	NC_074236.1_cds3	2085	3942	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h114	NC_074586.1:3262-3394:+	NC_074586.1	3262	3394	+	NC_074586.1_cds3	2069	3926	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h115	NC_074622.1:3810-3916:+	NC_074622.1	3810	3916	+	NC_074622.1_cds5	2625	4575	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A152	h116	NC_074265.1:3482-3573:+	NC_074265.1	3482	3573	+	NC_074265.1_cds3	2111	4056	+	0	1	1	False	True	RNA-directed RNA polymerase	0	1.0	RNAVirus_327		stage1,partial	False	False	False
+A152	h117	NC_074492.1:2916-3032:+	NC_074492.1	2916	3032	+	NC_074492.1_cds3	1728	3525	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A152	h118	NC_074461.1:3040-3172:+	NC_074461.1	3040	3172	+	NC_074461.1_cds3	1784	3683	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h119	NC_074518.1:3790-3922:+	NC_074518.1	3790	3922	+	NC_074518.1_cds4	2549	4649	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0	RNAVirus_529		stage1	False	False	False
+A152	h120	NC_074617.1:3840-3946:+	NC_074617.1	3840	3946	+	NC_074617.1_cds6	2649	4566	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A152	h121	NC_074271.1:3409-3527:+	NC_074271.1	3409	3527	+	NC_074271.1_cds4	2028	4017	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A152	h122	NC_074397.1:3579-3705:+	NC_074397.1	3579	3705	+	NC_074397.1_cds4	2290	4110	+	0	1	1	False	True	RNA-directed RNA polymerase	1	1.0			partial	False	True	False
+A152	h123	NC_074269.1:3255-3365:+	NC_074269.1	3255	3365	+	NC_074269.1_cds3	2074	3877	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h124	NC_074319.1:3205-3328:+	NC_074319.1	3205	3328	+	NC_074319.1_cds4	2018	3893	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h125	NC_074489.1:3451-3561:+	NC_074489.1	3451	3561	+	NC_074489.1_cds4	2264	4076	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0	RNAVirus_790		stage1	False	False	False
+A152	h126	NC_074327.1:3388-3474:+	NC_074327.1	3388	3474	+	NC_074327.1_cds3	2177	3989	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h127	NC_074600.1:3401-3533:+	NC_074600.1	3401	3533	+	NC_074600.1_cds3	2226	4131	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h128	NC_074483.1:3168-3300:+	NC_074483.1	3168	3300	+	NC_074483.1_cds3	2185	3802	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h129	NC_074405.1:3178-3320:+	NC_074405.1	3178	3320	+	NC_074405.1_cds3	2027	3924	+	0	1	1	False	True	RNA-directed RNA polymerase	1	1.0		A152	partial	False	True	False
+A152	h130	NC_074244.1:3311-3429:+	NC_074244.1	3311	3429	+	NC_074244.1_cds3	2119	3931	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A152	h131	NC_074343.1:3125-3257:+	NC_074343.1	3125	3257	+	NC_074343.1_cds4	1947	3750	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h132	NC_074625.1:3589-3728:+	NC_074625.1	3589	3728	+	NC_074625.1_cds4	2298	4266	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A152	h133	NC_074410.1:3285-3395:+	NC_074410.1	3285	3395	+	NC_074410.1_cds3	2082	3885	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A152	h134	NC_074603.1:3619-3741:+	NC_074603.1	3619	3741	+	NC_074603.1_cds3	2326	4282	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A152	h135	NC_074348.1:3108-3237:+	NC_074348.1	3108	3237	+	NC_074348.1_cds3	1816	3742	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h136	NC_074589.1:3462-3595:+	NC_074589.1	3462	3595	+	NC_074589.1_cds4	2240	4139	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A152	h137	NC_074382.1:3046-3136:+	NC_074382.1	3046	3136	+	NC_074382.1_cds3	1823	3965	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h138	NC_074316.1:3307-3439:+	NC_074316.1	3307	3439	+	NC_074316.1_cds3	2114	3968	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h139	NC_074376.1:3009-3127:+	NC_074376.1	3009	3127	+	NC_074376.1_cds3	1829	4019	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0	RNAVirus_24		stage1	False	False	False
+A152	h140	NC_074605.1:3674-3784:+	NC_074605.1	3674	3784	+	NC_074605.1_cds5	2456	4355	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A152	h141	NC_074452.1:2200-2320:+	NC_074452.1	2200	2320	+	NC_074452.1_cds3	1909	3892	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0		A152		True	True	False
+A152	h142	NC_074460.1:3248-3380:+	NC_074460.1	3248	3380	+	NC_074460.1_cds3	1755	3888	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h143	NC_074256.1:3367-3485:+	NC_074256.1	3367	3485	+	NC_074256.1_cds3	2028	3975	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0	RNAVirus_529		stage1	False	False	False
+A152	h144	NC_074384.1:3015-3105:+	NC_074384.1	3015	3105	+	NC_074384.1_cds3	1792	3937	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h145	NC_074253.1:3245-3356:+	NC_074253.1	3245	3356	+	NC_074253.1_cds4	2060	3866	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A152	h146	NC_074331.1:3301-3433:+	NC_074331.1	3301	3433	+	NC_074331.1_cds3	2123	4031	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h147	NC_074387.1:3158-3279:+	NC_074387.1	3158	3279	+	NC_074387.1_cds4	1978	3775	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A152	h148	NC_074437.1:3147-3279:+	NC_074437.1	3147	3279	+	NC_074437.1_cds4	1816	3778	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h149	NC_074267.1:3324-3456:+	NC_074267.1	3324	3456	+	NC_074267.1_cds3	2101	3949	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0	RNAVirus_327		stage1	False	False	False
+A152	h150	NC_074212.1:3227-3362:+	NC_074212.1	3227	3362	+	NC_074212.1_cds3	2049	3800	+	0	1	1	False	True	RNA-directed RNA polymerase	1	1.0			partial	False	True	False
+A152	h151	NC_074486.1:3137-3234:+	NC_074486.1	3137	3234	+	NC_074486.1_cds3	1940	3767	+	0	1	1	False	True	RNA-directed RNA polymerase	0	1.0	RNAVirus_327		stage1,partial	False	False	False
+A152	h152	NC_074300.1:3599-3731:+	NC_074300.1	3599	3731	+	NC_074300.1_cds4	2382	4269	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h153	NC_074301.1:3755-3860:+	NC_074301.1	3755	3860	+	NC_074301.1_cds4	2556	4452	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h154	NC_074404.1:3131-3246:+	NC_074404.1	3131	3246	+	NC_074404.1_cds3	1690	3742	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0	RNAVirus_790		stage1	False	False	False
+A152	h155	NC_074597.1:3252-3377:+	NC_074597.1	3252	3377	+	NC_074597.1_cds3	2067	3867	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_529		stage1	False	False	False
+A152	h156	NC_074378.1:3103-3213:+	NC_074378.1	3103	3213	+	NC_074378.1_cds3	1900	4066	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A152	h157	NC_074288.1:3326-3462:+	NC_074288.1	3326	3462	+	NC_074288.1_cds3	2146	4039	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A152	h158	NC_074511.1:2948-3071:+	NC_074511.1	2948	3071	+	NC_074511.1_cds3	1623	3576	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h159	NC_074599.1:3438-3543:+	NC_074599.1	3438	3543	+	NC_074599.1_cds4	2258	4136	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A152	h160	NC_074308.1:3837-3969:+	NC_074308.1	3837	3969	+	NC_074308.1_cds6	2608	4513	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h161	NC_074272.1:3301-3412:+	NC_074272.1	3301	3412	+	NC_074272.1_cds3	2102	3896	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h162	NC_074297.1:4174-4287:+	NC_074297.1	4174	4287	+	NC_074297.1_cds5	3004	4819	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A152	h163	NC_074377.1:3032-3127:+	NC_074377.1	3032	3127	+	NC_074377.1_cds4	1809	3948	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h164	NC_074380.1:3013-3103:+	NC_074380.1	3013	3103	+	NC_074380.1_cds3	1790	4022	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h165	NC_074612.1:3600-3733:+	NC_074612.1	3600	3733	+	NC_074612.1_cds5	2351	4334	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A152	h166	NC_074381.1:3030-3120:+	NC_074381.1	3030	3120	+	NC_074381.1_cds3	1807	3958	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h167	NC_074484.1:3189-3311:+	NC_074484.1	3189	3311	+	NC_074484.1_cds3	2013	3801	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A152	h168	NC_074631.1:3604-3736:+	NC_074631.1	3604	3736	+	NC_074631.1_cds5	2429	4328	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h169	NC_074280.1:3144-3251:+	NC_074280.1	3144	3251	+	NC_074280.1_cds3	1941	3788	+	0	1	1	False	True	RNA-directed RNA polymerase	0	1.0			partial	False	True	False
+A152	h170	NC_074355.1:3096-3216:+	NC_074355.1	3096	3216	+	NC_074355.1_cds3	1777	3721	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h171	NC_074211.1:3333-3433:+	NC_074211.1	3333	3433	+	NC_074211.1_cds3	2135	3935	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A152	h172	NC_074234.1:3320-3456:+	NC_074234.1	3320	3456	+	NC_074234.1_cds3	2128	3961	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A152	h173	NC_074544.1:3874-4006:+	NC_074544.1	3874	4006	+	NC_074544.1_cds4	2633	4661	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0	RNAVirus_327,RNAVirus_529		stage1	False	False	False
+A152	h174	NC_074276.1:3153-3283:+	NC_074276.1	3153	3283	+	NC_074276.1_cds3	1844	3818	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0	RNAVirus_529		stage1	False	False	False
+A152	h175	NC_074315.1:3438-3545:+	NC_074315.1	3438	3545	+	NC_074315.1_cds4	2214	4038	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A152	h176	NC_139192.1:3078-3196:+	NC_139192.1	3078	3196	+	NC_139192.1_cds3	1727	3695	+	0	1	11	False	False	putative replicase protein	2	1.0	RNAVirus_529		stage1	False	False	False
+A152	h177	NC_074388.1:3327-3439:+	NC_074388.1	3327	3439	+	NC_074388.1_cds3	2126	3899	+	0	1	1	False	True	RNA-directed RNA polymerase	2	1.0			partial	False	True	False
+A152	h178	NC_074415.1:3497-3615:+	NC_074415.1	3497	3615	+	NC_074415.1_cds4	2305	4201	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A152	h179	NC_139196.1:3061-3193:+	NC_139196.1	3061	3193	+	NC_139196.1_cds3	1733	3701	+	0	1	11	False	False	putative replicase protein	1	1.0	RNAVirus_327,RNAVirus_529		stage1	False	False	False
+A152	h180	NC_074306.1:3229-3367:+	NC_074306.1	3229	3367	+	NC_074306.1_cds3	2048	3642	+	0	1	1	False	True	RNA-directed RNA polymerase	1	1.0			partial	False	True	False
+A152	h181	NC_074379.1:3039-3129:+	NC_074379.1	3039	3129	+	NC_074379.1_cds3	1816	3958	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h182	NC_074233.1:3358-3482:+	NC_074233.1	3358	3482	+	NC_074233.1_cds3	2097	3987	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A152	h183	NC_073932.1:3465-3584:+	NC_073932.1	3465	3584	+	NC_073932.1_cds3	2377	4159	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h184	NC_074278.1:3136-3268:+	NC_074278.1	3136	3268	+	NC_074278.1_cds3	1832	3761	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0	RNAVirus_529		stage1	False	False	False
+A152	h185	NC_074312.1:3769-3857:+	NC_074312.1	3769	3857	+	NC_074312.1_cds5	2569	4519	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A152	h186	NC_074533.1:3205-3331:+	NC_074533.1	3205	3331	+	NC_074533.1_cds3	1982	3890	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h187	NC_074596.1:3570-3702:+	NC_074596.1	3570	3702	+	NC_074596.1_cds4	2350	4240	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0	RNAVirus_327		stage1	False	False	False
+A152	h188	NC_074396.1:3354-3485:+	NC_074396.1	3354	3485	+	NC_074396.1_cds4	2175	4065	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_327		stage1	False	False	False
+A152	h189	NC_074423.1:2915-3009:+	NC_074423.1	2915	3009	+	NC_074423.1_cds3	1738	3529	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A152	h190	NC_074383.1:3004-3112:+	NC_074383.1	3004	3112	+	NC_074383.1_cds4	1802	3935	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0	RNAVirus_24		stage1	False	False	False
+A152	h191	NC_074436.1:3002-3142:+	NC_074436.1	3002	3142	+	NC_074436.1_cds3	1691	3641	+	0	1	1	False	True	RNA-directed RNA polymerase	0	1.0			partial	False	True	False
+A152	h192	NC_074529.1:3399-3527:+	NC_074529.1	3399	3527	+	NC_074529.1_cds4	2163	4032	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0	RNAVirus_327,RNAVirus_529		stage1	False	False	False
+A152	h193	NC_074455.1:3046-3164:+	NC_074455.1	3046	3164	+	NC_074455.1_cds3	1773	3660	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True
+A152	h194	NC_074607.1:3283-3411:+	NC_074607.1	3283	3411	+	NC_074607.1_cds3	2113	3901	+	0	1	1	False	False	RNA-directed RNA polymerase	0	1.0				True	True	True
+A152	h195	NC_074349.1:3112-3237:+	NC_074349.1	3112	3237	+	NC_074349.1_cds3	1820	3791	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h196	NC_139187.1:2995-3120:+	NC_139187.1	2995	3120	+	NC_139187.1_cds3	1670	3617	+	0	1	11	False	False	putative replicase protein	1	1.0				True	True	True
+A152	h197	NC_074442.1:3036-3150:+	NC_074442.1	3036	3150	+	NC_074442.1_cds3	1849	3790	+	0	1	1	False	False	RNA-directed RNA polymerase	1	1.0				True	True	True
+A152	h198	NC_074335.1:3318-3427:+	NC_074335.1	3318	3427	+	NC_074335.1_cds3	2078	3944	+	0	1	1	False	False	RNA-directed RNA polymerase	2	1.0				True	True	True

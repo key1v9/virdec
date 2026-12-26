@@ -1,0 +1,10 @@
+id	nr98	seeds	stage1	partial	clean_with_partial	clean	clean_non_seed	product	coverage	frame	clean_excluded	clean_excluded_by_seed
+A107	160	26	0	13	160	147	121	0	0	0	13	26
+A238	339	14	11	31	325	294	283	3	1	0	45	11
+A424	19	8	2	0	14	14	9	3	0	0	5	5
+A462	14	8	0	0	14	14	6	0	0	0	0	8
+A602	11	10	0	2	11	9	0	0	0	0	2	9
+A118	44	11	0	0	1	1	0	43	42	0	43	1
+A418	13	9	0	2	0	0	0	13	0	1	13	0
+A144	204	18	68	18	134	124	110	0	2	0	80	14
+A152	197	11	33	17	163	150	143	1	0	0	47	7
