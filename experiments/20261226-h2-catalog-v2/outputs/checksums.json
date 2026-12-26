@@ -1,0 +1,11 @@
+{
+  "batched_cmsearch_hits.tsv": "ab4984903c7b87f9c916b78943538ffa7e2d5666a794402e540ca0b2cc2b20bf",
+  "candidate_catalog_v2.json": "c14b64c8fe148d3e135971ebaf40149273f6928451ba73967b7658fc16422c72",
+  "candidate_catalog_v2.tsv": "4eb4b64d23e9ffc08f9c2e8511c20f69ca9473ce3e470ec970031f162be808a0",
+  "cluster_evidence.tsv": "dd9c1b3a401f9ba9df49c1d9f49c8df249b0f3489f77f8ceb1dfd692962b77d2",
+  "grammar_rules_catalog.json": "3b6b108c41a678f32c05dcfc8dbcbf8a6b2e67056baa18a1b96738194e183434",
+  "grammar_rules_summary.tsv": "08b84e9015aaf8e0a203eea60e726dad6af01d5c69075fc0a6829d0836ff8756",
+  "h2_evidence.zip": "f5c397189c2d0e89cbdf364192432c8e073909972e54cd957e162a070097184d",
+  "rscape_significant_pairs.tsv": "dd7738cc25cfde991dc77a8cfd21e8d770a8f6f5bbb8800cf8fc83c49502d429",
+  "stage1_recruit_overlaps.tsv": "00f5b008cab018c4cc6ca024cec52d4576d0f5d316420d5a2b12f35f2f0bfeb6"
+}

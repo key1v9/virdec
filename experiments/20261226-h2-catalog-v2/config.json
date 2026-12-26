@@ -1,0 +1,25 @@
+{
+  "base_commit": "da4f862f4198101bc506473012bcbb515f6a9c51",
+  "builder_sha256": "1b136e96a14224b427aeb69554db4f8e87cb72d8a1c512985c21e57800b73419",
+  "index_sha256": "c2164bf43581c7d0dc1cf29e95cc43818cfef184a46c1b5b6ac9760cc8a090d6",
+  "minimum_frequency": 2,
+  "models": {
+    "fremin": 10006,
+    "rfam": 4336
+  },
+  "repair_use_mdl": false,
+  "seed": 42,
+  "source": "20261226-h2-discover-candidates",
+  "source_sha256": {
+    "command.txt": "39c3af2fe476515cf4b19877481a411e19dafc3e22343df76fe9151f45a83053",
+    "config.json": "afff777ce1bccd5707a435ecb77d201f01afc1bc3d736db5dbd766e49c73cf59",
+    "metrics.json": "840ed066dcd25e32cc751836951e6b44b8163026bb4118eaa9d3ca6653168674",
+    "outputs/checksums.json": "2abc11d0ad1a45508832d0bf42b1af8cc1fbe08da6c0d01c536c1651a28a4a2e"
+  },
+  "stochastic_operations": false,
+  "structural_tokens": "split_helices",
+  "temperature_c": 37,
+  "threshold_exclusive": 0.01,
+  "tree_view": "topo",
+  "viennarna": "2.8.0"
+}

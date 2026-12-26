@@ -1,0 +1,55 @@
+{
+  "also_strict_raw_rfam_negative": [
+    "A346",
+    "A418",
+    "A424",
+    "A457",
+    "A462",
+    "A473",
+    "A602",
+    "C238"
+  ],
+  "batch_hits": {
+    "fremin": 495,
+    "rfam": 43,
+    "rfam_ga": 0
+  },
+  "clusters": 22,
+  "families": 21,
+  "grammar": {
+    "structural_repair": {
+      "corpus_rules": 1958,
+      "family_rules": 3521
+    },
+    "tree_repair": {
+      "corpus_rules": 220,
+      "family_rules": 481
+    }
+  },
+  "nr98_documents": 1290,
+  "passes_elib_and_ga": [
+    "A107",
+    "A118",
+    "A238",
+    "A346",
+    "A418",
+    "A424",
+    "A457",
+    "A462",
+    "A473",
+    "A602",
+    "B040",
+    "C238"
+  ],
+  "significant_pairs": 98,
+  "stage1_boundary_rows": 1,
+  "stage1_intersections": 196,
+  "supplied_pairs": 23,
+  "with_supplied_support": [
+    "A107",
+    "A238",
+    "A424",
+    "A462",
+    "A602"
+  ]
+}
