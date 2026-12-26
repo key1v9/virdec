@@ -1,0 +1,48 @@
+{
+  "cohorts": {
+    "leviviricetes": {
+      "bp": 3684787,
+      "records": 941
+    },
+    "rfam_sparse_riboviria": {
+      "bp": 3209795,
+      "families": {
+        "Betaflexiviridae": 158,
+        "Botourmiaviridae": 148,
+        "Secoviridae": 199,
+        "Tombusviridae": 103
+      },
+      "records": 608
+    },
+    "small_dna_phage": {
+      "bp": 1485792,
+      "records": 196
+    }
+  },
+  "searches": {
+    "fremin": {
+      "by_cohort": {
+        "leviviricetes": 1814,
+        "rfam_sparse_riboviria": 596,
+        "small_dna_phage": 8
+      },
+      "hits": 2418,
+      "models": 1511,
+      "models_with_hits": 366,
+      "seconds": 1488.8883063751273,
+      "targets_with_hits": 968
+    },
+    "rfam": {
+      "by_cohort": {
+        "leviviricetes": 3,
+        "rfam_sparse_riboviria": 146,
+        "small_dna_phage": 2
+      },
+      "hits": 151,
+      "models": 281,
+      "models_with_hits": 28,
+      "seconds": 535.3394020418637,
+      "targets_with_hits": 66
+    }
+  }
+}

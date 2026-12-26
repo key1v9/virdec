@@ -1,0 +1,18 @@
+
+# Power analysis of given structure 
+#
+# Powertype = SINGLE SUBSTITUTIONS
+# covary  left_pos      right_pos    substitutions      power   nseff(%)       % canonical_pairs
+#-------------------------------------------------------------------------------------------------
+          30		96		10		0.36	11.07 (58.2%)	92.0
+          31		95		14		0.48	9.62 (50.6%)	84.3
+          32		94		8		0.28	12.07 (63.5%)	100.0
+     *    33		93		12		0.42	12.23 (64.4%)	92.9
+          34		92		15		0.51	16.28 (85.7%)	85.5
+          35		91		1		0.00	14.47 (76.2%)	100.0
+#
+# BPAIRS 6
+# avg substitutions per BP  10.0
+# BPAIRS expected to covary 2.1 +/- 1.1
+# BPAIRS observed to covary 1
+#

@@ -1,0 +1,39 @@
+# HEAD d7555ab9c03c9715e85f7617f54dc2f1cfb5aee4
+# 0420849cd440f67d31eca11f145da623ecbcbf9b6e2988b095a6f2f0a7e482ef scripts/run_h2_discovery.py
+# 644ef4ffe5fd5ee08aa69164f2f346278e8339a289c787fecdd139a6f3eb6c48 src/virdec/discover/masking.py
+uv run python scripts/run_h2_discovery.py mask --cpu 6
+# HEAD d7555ab9c03c9715e85f7617f54dc2f1cfb5aee4
+# 70eaf6d3dd17d9ec7d67ed65d3ff7857c2f869891baeae8aff4c29b778a3649f scripts/run_h2_discovery.py
+# 3fbb77d7c4b279606b30f259eef08d0375d72257ca9212a45398567e43f9cbfa src/virdec/discover/masking.py
+# e65cabd6ccb9219d061e91ea50adc212fdf79e5466327885c7a990a4bdc2607b src/virdec/discover/decompiler_pipeline.py
+uv run python scripts/run_h2_discovery.py scan --cpu 6
+# HEAD 1e798811f8b3863c2276bf82158da4d17593fe34
+# 20e57e6071cb7eabb33b3b0c50e3813d150cd82a7bc4cddd039ec6a4f21946ee scripts/run_h2_discovery.py
+# 3fbb77d7c4b279606b30f259eef08d0375d72257ca9212a45398567e43f9cbfa src/virdec/discover/masking.py
+# cc763011182f39c8b6e3ea6aa40218189b1dcb73bffe889072dbbe5391467b46 src/virdec/discover/decompiler_pipeline.py
+uv run python scripts/run_h2_discovery.py cluster --cpu 6
+# HEAD 1e798811f8b3863c2276bf82158da4d17593fe34
+# 8293545c62d0e75e1fa90db7b54bae0d8e3d264dbf414b94bf49bb6c200968aa scripts/run_h2_discovery.py
+# 3fbb77d7c4b279606b30f259eef08d0375d72257ca9212a45398567e43f9cbfa src/virdec/discover/masking.py
+# af149288fa9a92d4b95dec2bf0fd56ad07be6fc4b31a9c981367d659175e1bd2 src/virdec/discover/decompiler_pipeline.py
+uv run python scripts/run_h2_discovery.py screen --resume --cpu 8
+# HEAD 1e798811f8b3863c2276bf82158da4d17593fe34
+# 8293545c62d0e75e1fa90db7b54bae0d8e3d264dbf414b94bf49bb6c200968aa scripts/run_h2_discovery.py
+# 23916dc0359c95036800f439b8e9cf364d7e10fd0c4c654aa0005cd29021c55f src/virdec/discover/masking.py
+# 174ebc26cb8613a4a933f8c575bf76dc619788d14aebe3e569769b2e3122d002 src/virdec/discover/decompiler_pipeline.py
+uv run python scripts/run_h2_discovery.py screen --resume --cpu 8
+# HEAD 1e798811f8b3863c2276bf82158da4d17593fe34
+# 2231afb7f0a16607885ca8742070d2805ca9f3a76e93815460bafbf7c5544aab scripts/run_h2_discovery.py
+# 23916dc0359c95036800f439b8e9cf364d7e10fd0c4c654aa0005cd29021c55f src/virdec/discover/masking.py
+# 174ebc26cb8613a4a933f8c575bf76dc619788d14aebe3e569769b2e3122d002 src/virdec/discover/decompiler_pipeline.py
+uv run python scripts/run_h2_discovery.py screen --resume --cpu 8
+# HEAD 1e798811f8b3863c2276bf82158da4d17593fe34
+# 2231afb7f0a16607885ca8742070d2805ca9f3a76e93815460bafbf7c5544aab scripts/run_h2_discovery.py
+# 23916dc0359c95036800f439b8e9cf364d7e10fd0c4c654aa0005cd29021c55f src/virdec/discover/masking.py
+# 174ebc26cb8613a4a933f8c575bf76dc619788d14aebe3e569769b2e3122d002 src/virdec/discover/decompiler_pipeline.py
+uv run python scripts/run_h2_discovery.py control --resume --cpu 8
+# HEAD 1e798811f8b3863c2276bf82158da4d17593fe34
+# 2231afb7f0a16607885ca8742070d2805ca9f3a76e93815460bafbf7c5544aab scripts/run_h2_discovery.py
+# 23916dc0359c95036800f439b8e9cf364d7e10fd0c4c654aa0005cd29021c55f src/virdec/discover/masking.py
+# 174ebc26cb8613a4a933f8c575bf76dc619788d14aebe3e569769b2e3122d002 src/virdec/discover/decompiler_pipeline.py
+uv run python scripts/run_h2_discovery.py report --resume --cpu 8

@@ -1,0 +1,18 @@
+{
+  "batched_library_screen": {
+    "batch_bp": 231408,
+    "batch_sequences": 1813,
+    "fremin_seconds": 991.7025681249797,
+    "rfam_ga_seconds": 1497.7801672080532,
+    "rfam_seconds": 1411.2028149999678
+  },
+  "counts": {
+    "LOW_CONSENSUS": 1335,
+    "LOW_DEPTH": 11,
+    "RECRUITED": 22
+  },
+  "rfam_all_sha256": "22c72f3477e6b6629e07c38e6c0423ab998e6ca1873ff8a94c6f052c78d00e2a",
+  "seconds": 4694.247054250445,
+  "tier1_bp": 57359324,
+  "tier1_records": 9681
+}

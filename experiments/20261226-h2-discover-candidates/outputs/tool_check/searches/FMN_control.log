@@ -1,0 +1,56 @@
+# cmbuild :: covariance model construction from multiple sequence alignments
+# INFERNAL 1.1.5 (Sep 2023)
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# CM file:                                            /Users/key/virdec/experiments/20261226-h2-discover-candidates/outputs/tool_check/cms/FMN_control.cm
+# alignment file:                                     /Users/key/virdec/experiments/20261226-h2-discover-candidates/outputs/tool_check/alignments/FMN_control.seed.sto
+# name (the single) CM:                               FMN_control
+# minimum symbol fraction in a consensus column:      0.3
+# input alignment refinement prior to model building: on
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+#
+# Refining MSA for CM: FMN_control (aln:    1 cm:      1)
+#
+# iter  bit score sum fract diff
+# ----- ------------- ----------
+      1       1580.13          -
+      2       1580.13      0.000
+#                                                                      rel entropy
+#                                                                      -----------
+# idx    name                     nseq eff_nseq   alen  clen  bps bifs    CM   HMM description
+# ------ -------------------- -------- -------- ------ ----- ---- ---- ----- ----- -----------
+       1 FMN_control                14     1.99    142   142   27    3 0.590 0.440 
+#
+# Refined alignments used to build CMs saved in file /Users/key/virdec/experiments/20261226-h2-discover-candidates/outputs/tool_check/alignments/FMN_control.refined.sto.
+#
+# CPU time: 0.25u 0.00s 00:00:00.25 Elapsed: 00:00:00.26
+# cmcalibrate :: fit exponential tails for CM E-values
+# INFERNAL 1.1.5 (Sep 2023)
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# CM file:                                     /Users/key/virdec/experiments/20261226-h2-discover-candidates/outputs/tool_check/cms/FMN_control.cm
+# total sequence length to search per mode:    0.05 Mb
+# random number seed set to:                   42
+# number of worker threads:                    8 [--cpu]
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+#
+# Calibrating CM(s):
+#
+#                        predicted                                                   actual   
+#                       running time              percent complete                running time
+# model name            (hr:min:sec)  [........25........50........75..........]  (hr:min:sec)
+# --------------------  ------------  ------------------------------------------  ------------
+  FMN_control               00:00:02  [========================================]      00:00:07
+#
+# Calibration summary statistics:
+#
+#                           exponential tail fit mu        exponential tail fit lambda         total number of hits      
+#                       -------------------------------  -------------------------------  -------------------------------
+# model name            glc cyk glc ins loc cyk loc ins  glc cyk glc ins loc cyk loc ins  glc cyk glc ins loc cyk loc ins
+# --------------------  ------- ------- ------- -------  ------- ------- ------- -------  ------- ------- ------- -------
+  FMN_control            -13.66   -7.27   -0.17    1.41    0.431   0.401   0.624   0.768      459     471   13715    9975
+#
+# CPU time: 36.64u 0.22s 00:00:36.86 Elapsed: 00:00:07.51
+[ok]

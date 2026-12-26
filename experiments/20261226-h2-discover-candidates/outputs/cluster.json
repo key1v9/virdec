@@ -1,0 +1,71 @@
+{
+  "counts": {
+    "leviviricetes": {
+      "assisted": {
+        "clusters": 571,
+        "similarity_cut": 0.06715559959411621
+      },
+      "built": 873,
+      "loci": 10579,
+      "matrix_sha256": {
+        "G3_tree_edit_ens": "9b2bfd5881b71d38ab7cbc44fbae57435d85b097371a61b6ac0efedcb8d87524",
+        "VirDec_Struct": "2ecaaa29612c2a45e9936ce75970e500687fe2029533c8723d6a16e754f95b6e",
+        "assisted": "2ad358bba4a4166804781c1d50dae7c217e5e13147a4b099e06cbe57b51cd7ee",
+        "blastn": "2cfdcf39b20356dec51898fd6acf5e2a76ff7bc413c004c0793ae52088e8967f",
+        "ncd_zstd_covar_tokens": "c56ddf5f1b61e5173aba8af37c1b5c7c9462e3c6a2e8137d843134d3a7de0251",
+        "structure": "483f3a4c4fb3f7bc99ca52c71d433f3fcce66479fc78dd790b97d0761f0df896"
+      },
+      "nr95": 10575,
+      "selected": 873,
+      "structure": {
+        "clusters": 302,
+        "similarity_cut": 0.23681044578552246
+      }
+    },
+    "rfam_sparse_riboviria": {
+      "assisted": {
+        "clusters": 283,
+        "similarity_cut": 0.07351678609848022
+      },
+      "built": 404,
+      "loci": 4376,
+      "matrix_sha256": {
+        "G3_tree_edit_ens": "44cd0fb99603357c9791d81553c925e07d5845a9880538f4dd6489377b19427c",
+        "VirDec_Struct": "bc704a8364b5e18359fe4702d0809a522cec46261708c86af9f7c54eee9ea00e",
+        "assisted": "b615a90f9f45ddc98e03e1df08dd2a1c4d61065f3f3eb01ab6a080a3069ad67f",
+        "blastn": "80b7c9f6574e461798a53ca25bff671cd4a550f673b6feb18b8ebc87a0e38a19",
+        "ncd_zstd_covar_tokens": "b18d9c1b9478da32c4ad64259eddad95521855240f37f8e828c206fc7e8e5e92",
+        "structure": "9801a0c01e52737b3d64394f2cefadf537f7234f27ef641421f6a8690ffdef4a"
+      },
+      "nr95": 4320,
+      "selected": 404,
+      "structure": {
+        "clusters": 121,
+        "similarity_cut": 0.19424420595169067
+      }
+    },
+    "small_dna_phage": {
+      "assisted": {
+        "clusters": 62,
+        "similarity_cut": 0.10213428735733032
+      },
+      "built": 91,
+      "loci": 1348,
+      "matrix_sha256": {
+        "G3_tree_edit_ens": "630ea3f14967cf4d7319ffda811d19a3c980287f878837d271da99947130fe0d",
+        "VirDec_Struct": "d176cadb1f5b30f80a5815b64a7481f793aa7edc15af4430db900db8cddd7ed9",
+        "assisted": "bba37277efdda77f5571b2e7ad1465b1b2fa85256625ec53a054180d5e0c4fcf",
+        "blastn": "924d71b9a3eaf181ddb556fc147188e5d720239b88a8323384478aa907e29886",
+        "ncd_zstd_covar_tokens": "f46ab19580c829095744359063a7297b4f4489c96dbe40225adf38a3c0b9e104",
+        "structure": "2aa09f8bc5713d2cca303339445c16529025f988998680b8899654ee380b50be"
+      },
+      "nr95": 1198,
+      "selected": 91,
+      "structure": {
+        "clusters": 29,
+        "similarity_cut": 0.19470000267028809
+      }
+    }
+  },
+  "seconds": 2885.5675027919933
+}

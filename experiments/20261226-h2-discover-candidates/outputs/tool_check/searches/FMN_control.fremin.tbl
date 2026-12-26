@@ -1,0 +1,81 @@
+#target name         accession query name           accession mdl mdl from   mdl to seq from   seq to strand trunc pass   gc  bias  score   E-value inc description of target
+#------------------- --------- -------------------- --------- --- -------- -------- -------- -------- ------ ----- ---- ---- ----- ------ --------- --- ---------------------
+h23                  -         DNAVirus_1809        -          cm        1       62       31       84      +    no    1 0.67   0.0   13.8    0.0061 !   -
+s3                   -         DNAVirus_3222        -          cm        1       44      103       69      -    no    1 0.57   0.0   15.7    0.0094 !   -
+h24                  -         DNAVirus_3222        -          cm        1       44      103       69      -    no    1 0.57   0.0   15.7    0.0094 !   -
+s3                   -         DNAVirus_343         -          cm        1       42       31       94      +    no    1 0.66   0.0   21.7   1.8e-05 !   -
+h24                  -         DNAVirus_343         -          cm        1       42       31       94      +    no    1 0.66   0.0   21.7   1.8e-05 !   -
+h7                   -         DNAVirus_343         -          cm        1       42       52       87      +    no    1 0.67   0.0   18.4   0.00016 !   -
+s12                  -         DNAVirus_343         -          cm        1       42       45       74      +    no    1 0.50   0.0   17.8   0.00026 !   -
+h29                  -         DNAVirus_343         -          cm        1       42       45       74      +    no    1 0.50   0.0   17.8   0.00026 !   -
+s2                   -         DNAVirus_343         -          cm        1       42       52       87      +    no    1 0.69   0.0   16.8    0.0005 !   -
+h2                   -         DNAVirus_343         -          cm        1       42       52       87      +    no    1 0.69   0.0   16.8    0.0005 !   -
+s1                   -         DNAVirus_343         -          cm        1       42       67      113      +    no    1 0.55   0.0   15.4    0.0013 !   -
+h20                  -         DNAVirus_343         -          cm        1       42       67      113      +    no    1 0.55   0.0   15.4    0.0013 !   -
+s9                   -         DNAVirus_343         -          cm       27       41       74       88      +    no    1 0.47   0.0   12.5    0.0087 !   -
+s10                  -         DNAVirus_343         -          cm       27       41       74       88      +    no    1 0.47   0.0   12.5    0.0087 !   -
+h6                   -         DNAVirus_343         -          cm       27       41       74       88      +    no    1 0.47   0.0   12.5    0.0087 !   -
+h8                   -         DNAVirus_343         -          cm       27       41       74       88      +    no    1 0.47   0.0   12.5    0.0087 !   -
+s6                   -         DNAVirus_360         -          cm        1       33       37       66      +    no    1 0.57   0.0   16.0    0.0013 !   -
+h3                   -         DNAVirus_360         -          cm        1       33       37       66      +    no    1 0.57   0.0   16.0    0.0013 !   -
+s6                   -         DNAVirus_360         -          cm        1       33       66       37      -    no    1 0.57   0.0   14.6    0.0041 !   -
+h3                   -         DNAVirus_360         -          cm        1       33       66       37      -    no    1 0.57   0.0   14.6    0.0041 !   -
+s3                   -         DNAVirus_4187        -          cm        1       92      115       44      -    no    1 0.62   0.0   17.4    0.0048 !   -
+h24                  -         DNAVirus_4187        -          cm        1       92      115       44      -    no    1 0.62   0.0   17.4    0.0048 !   -
+s1                   -         DNAVirus_5236        -          cm        1       19       33       13      -    no    3 0.71   0.0   17.3    0.0066 !   -
+h20                  -         DNAVirus_5236        -          cm        1       19       33       13      -    no    3 0.71   0.0   17.3    0.0066 !   -
+h21                  -         DNAVirus_5236        -          cm        1       19       33       13      -    no    3 0.71   0.0   17.3    0.0066 !   -
+h28                  -         DNAVirus_5236        -          cm        1       19       33       13      -    no    3 0.71   0.0   17.3    0.0066 !   -
+s9                   -         DNAVirus_5252        -          cm        1       46       33       73      +    no    1 0.44   0.0   17.1    0.0045 !   -
+h6                   -         DNAVirus_5252        -          cm        1       46       33       73      +    no    1 0.44   0.0   17.1    0.0045 !   -
+h26                  -         DNAVirus_5383        -          cm        1       72      118       64      -    no    1 0.36   0.0   22.4   0.00035 !   -
+h23                  -         DNAVirus_5743        -          cm        1       42      110       73      -    no    1 0.58   0.0   20.0   0.00018 !   -
+h18                  -         DNAVirus_5743        -          cm        1       42      111       74      -    no    1 0.55   0.0   18.0   0.00075 !   -
+s3                   -         DNAVirus_5787        -          cm        1       49       10       40      +    no    1 0.68   0.0   16.4    0.0032 !   -
+h24                  -         DNAVirus_5787        -          cm        1       49       10       40      +    no    1 0.68   0.0   16.4    0.0032 !   -
+s2                   -         DNAVirus_6071        -          cm        1       59       95       54      -    no    1 0.71   0.0   16.7    0.0096 !   -
+h2                   -         DNAVirus_6071        -          cm        1       59       95       54      -    no    1 0.71   0.0   16.7    0.0096 !   -
+h9                   -         DNAVirus_6164        -          cm        1       64       79       30      -    no    1 0.30   0.0   19.2    0.0022 !   -
+s3                   -         DNAVirus_6428        -          cm        1       68       95       36      -    no    1 0.63   0.0   19.3    0.0011 !   -
+h24                  -         DNAVirus_6428        -          cm        1       68       95       36      -    no    1 0.63   0.0   19.3    0.0011 !   -
+s6                   -         DNAVirus_6528        -          cm        1       71       15       76      +    no    1 0.61   0.0   16.6    0.0031 !   -
+h3                   -         DNAVirus_6528        -          cm        1       71       15       76      +    no    1 0.61   0.0   16.6    0.0031 !   -
+h9                   -         DNAVirus_6686        -          cm       20       47       56       81      +    no    1 0.15   0.0   18.4     0.006 !   -
+h9                   -         DNAVirus_6686        -          cm       20       47       81       56      -    no    1 0.15   0.0   18.4     0.006 !   -
+h13                  -         DNAVirus_6831        -          cm        1       57      116       59      -    no    1 0.38   0.0   17.3    0.0016 !   -
+s0                   -         DNAVirus_6831        -          cm        1       57       57        7      -    no    1 0.61   0.0   17.1    0.0019 !   -
+h15                  -         DNAVirus_6831        -          cm        1       57       57        7      -    no    1 0.61   0.0   17.1    0.0019 !   -
+h23                  -         DNAVirus_6831        -          cm        1       57      100        7      -    no    1 0.66   0.0   14.7    0.0099 !   -
+h13                  -         DNAVirus_6895        -          cm        1       60       65      100      +    no    1 0.42   0.0   15.2    0.0036 !   -
+s9                   -         DNAVirus_815         -          cm        1       48       19       45      +    no    1 0.52   0.0   15.1    0.0099 !   -
+s10                  -         DNAVirus_815         -          cm        1       48       19       45      +    no    1 0.52   0.0   15.1    0.0099 !   -
+h6                   -         DNAVirus_815         -          cm        1       48       19       45      +    no    1 0.52   0.0   15.1    0.0099 !   -
+h8                   -         DNAVirus_815         -          cm        1       48       19       45      +    no    1 0.52   0.0   15.1    0.0099 !   -
+h16                  -         DNAVirus_8523        -          cm        1       36       91       74      -    no    1 0.44   0.0   15.2    0.0062 !   -
+h9                   -         DNAVirus_8955        -          cm        1       63        8       82      +    no    1 0.41   0.0   21.1    0.0083 !   -
+h9                   -         RNAVirus_1110        -          cm        1       67       78       10      -    no    1 0.41   0.0   16.6    0.0095 !   -
+s2                   -         RNAVirus_1412        -          cm        1       39       63       83      +    no    1 0.62   0.0   15.4    0.0014 !   -
+h2                   -         RNAVirus_1412        -          cm        1       39       63       83      +    no    1 0.62   0.0   15.4    0.0014 !   -
+h0                   -         RNAVirus_1541        -          cm        1       57       94       61      -    no    1 0.41   0.0   17.6    0.0026 !   -
+s3                   -         RNAVirus_278         -          cm        1       67        9       72      +    no    1 0.70   0.0   16.1    0.0048 !   -
+h24                  -         RNAVirus_278         -          cm        1       67        9       72      +    no    1 0.70   0.0   16.1    0.0048 !   -
+h18                  -         RNAVirus_289         -          cm        1       40       84      102      +    no    1 0.58   0.0   16.6    0.0018 !   -
+h26                  -         RNAVirus_289         -          cm        1       40       99      117      +    no    1 0.37   0.0   14.2    0.0081 !   -
+s3                   -         RNAVirus_388         -          cm        1       43       39       94      +    no    1 0.62   0.0   18.5    0.0012 !   -
+h24                  -         RNAVirus_388         -          cm        1       43       39       94      +    no    1 0.62   0.0   18.5    0.0012 !   -
+h1                   -         RNAVirus_60          -          cm        1       33       32        1      -    3'    3 0.56   0.0   16.6    0.0019 !   -
+h4                   -         RNAVirus_60          -          cm        1       33       32        1      -    3'    3 0.50   0.0   14.8    0.0053 !   -
+h18                  -         RNAVirus_661         -          cm        1       42        9       38      +    no    1 0.67   0.0   14.2    0.0046 !   -
+h25                  -         RNAVirus_692         -          cm        1       49       88       35      -    no    1 0.46   0.0   22.7   8.8e-05 !   -
+h7                   -         RNAVirus_692         -          cm        1       49       68       35      -    no    1 0.68   0.0   16.1    0.0046 !   -
+h23                  -         RNAVirus_783         -          cm        1       53       84       38      -    no    1 0.64   0.0   19.2   0.00058 !   -
+#
+# Program:         cmsearch
+# Version:         1.1.5 (Sep 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /Users/key/virdec/data/raw/fremin2023/fremin2023_all.cm
+# Target file:     /Users/key/virdec/experiments/20261226-h2-discover-candidates/outputs/tool_check/tmperi_sl0q/all.fa
+# Option settings: /Users/key/virdec/.tools/infernal/bin/cmsearch --tblout /Users/key/virdec/experiments/20261226-h2-discover-candidates/outputs/tool_check/searches/FMN_control.fremin.tbl --noali -E 0.01 --cpu 8 /Users/key/virdec/data/raw/fremin2023/fremin2023_all.cm /Users/key/virdec/experiments/20261226-h2-discover-candidates/outputs/tool_check/tmperi_sl0q/all.fa 
+# Current dir:     /Users/key/virdec
+# Date:            Sat Dec 26 14:40:12 2026
+# [ok]

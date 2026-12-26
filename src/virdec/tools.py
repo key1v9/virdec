@@ -244,6 +244,8 @@ def _parse_cov(path: Path) -> list[CovaryingPair]:
         while idx < len(parts) and not parts[idx].isdigit():
             idx += 1
         f = parts[idx:]
+        if len(f) < 7:
+            continue
         pairs.append(
             CovaryingPair(
                 flag,

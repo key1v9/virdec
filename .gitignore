@@ -31,3 +31,15 @@ data/cache/
 *.fa.gz
 *.fasta.gz
 *.cm.i1*
+
+# Large regenerable intermediate discovery dumps (hashes committed in outputs/checksums.json)
+experiments/*/outputs/*_pairs.tsv.gz
+experiments/*/outputs/*_ranked.json
+experiments/*/outputs/selected.json
+experiments/*/outputs/loci.json
+experiments/*/outputs/triage.tsv.gz
+experiments/*/outputs/searches/
+experiments/*/outputs/alignments/*.seed.sto
+experiments/*/outputs/alignments/*.refined.sto
+experiments/*/outputs/alignments/*.all.sto
+experiments/*/source/

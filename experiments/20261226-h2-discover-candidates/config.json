@@ -1,0 +1,43 @@
+{
+  "boltzmann": 20,
+  "calibration_mb": 0.05,
+  "cm_E": 0.01,
+  "commit": "d7555ab9c03c9715e85f7617f54dc2f1cfb5aee4",
+  "cpu": 6,
+  "distance_quantile": 0.1,
+  "entropy_bits": 1.2,
+  "entropy_width": 24,
+  "family_overlap": 0.5,
+  "inputs": {
+    "data/manifests/refseq_tier1_index.tsv.gz": "c2164bf43581c7d0dc1cf29e95cc43818cfef184a46c1b5b6ac9760cc8a090d6",
+    "data/manifests/rfam_viral_families.tsv": "ba228416e49d7e9fb8ec4b2822c48068711ae87ee0fc3d6fa36a83f5bfd2729c",
+    "data/raw/fremin2023/RNAVirus.cm": "c696646f037642ad2d3772bfa7ba0c0bda169095b44d0f3153ab5a54eba528c7",
+    "data/raw/fremin2023/fremin2023_all.cm": "e82d5258d878cc87db15b27506ce9b1ce3f558c452147f256f97c915f2344bab",
+    "data/raw/refseq_viral/tier1_cds.bed": "5080aed3869248c58f7a6dbe80736ecefa74e3460ea0c1ba7ccb0f656cb0bf10",
+    "data/raw/refseq_viral/tier1_genomes.fna": "1d93f9986156a1c2c0a9d4525fd842adb7833038c35775fed2de1d8297281df6",
+    "data/raw/rfam/Rfam.cm.gz": "12ee654602c581f5a6da414e7525c89ce1d826d4adeea0c7358db89c756197b8"
+  },
+  "max_gap_fraction": 0.7,
+  "mfe_per_nt": -0.25,
+  "min_cluster": 8,
+  "min_consensus_pairs": 4,
+  "min_nr98": 10,
+  "min_strict": 3,
+  "min_string_gain_exclusive": 0.0,
+  "min_tree_savings_exclusive": 0.0,
+  "nr95_exclusive": 0.95,
+  "nr98_inclusive": 0.98,
+  "paired_fraction": 0.45,
+  "recruit_E": 0.0001,
+  "refine": "cmbuild --refine",
+  "rscape_E": 0.05,
+  "seed": 42,
+  "shuffles": [
+    10,
+    30
+  ],
+  "step": 40,
+  "strict_E": 1e-06,
+  "width": 120,
+  "z": -2.0
+}

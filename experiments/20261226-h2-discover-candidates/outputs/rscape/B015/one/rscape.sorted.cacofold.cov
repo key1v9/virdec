@@ -1,0 +1,11 @@
+
+# The predicted CaCoFold structure
+# BPAIRS observed to covary 1
+#
+#
+# Method Target_E-val [cov_min,cov_max] [FP | TP True Found | Sen PPV F] 
+# GTp    0.05         [-9.10,23.46]     [0 | 1 38 1 | 2.63 100.00 5.13] 
+#
+# in_fold in_given   left_pos       right_pos      score           E-value    pvalue       substitutions        power   nseff(%)        % canonical_pairs
+#----------------------------------------------------------------------------------------------------------------------------------------------------------
+*	*	        64	       100	23.45848	0.000289293	3.34597e-08	11		0.39	9.25 (46.3%)	95.6

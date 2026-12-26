@@ -1,0 +1,44 @@
+{
+  "counts": {
+    "leviviricetes": {
+      "folded": 80514,
+      "grammar_pass": 40676,
+      "grid": 89777,
+      "in_orf": 79363,
+      "known_bp": 103248,
+      "loci": 10579,
+      "masked_bp": 110704,
+      "thermo_pass": 69554,
+      "utr_intergenic": 1151,
+      "z10_pass": 45301,
+      "z30_pass": 40676
+    },
+    "rfam_sparse_riboviria": {
+      "folded": 68265,
+      "grammar_pass": 8232,
+      "grid": 78742,
+      "in_orf": 63890,
+      "known_bp": 42372,
+      "loci": 4376,
+      "masked_bp": 63076,
+      "thermo_pass": 27931,
+      "utr_intergenic": 4375,
+      "z10_pass": 10321,
+      "z30_pass": 8232
+    },
+    "small_dna_phage": {
+      "folded": 30635,
+      "grammar_pass": 1998,
+      "grid": 36664,
+      "in_orf": 28505,
+      "known_bp": 428,
+      "loci": 1348,
+      "masked_bp": 19031,
+      "thermo_pass": 13007,
+      "utr_intergenic": 2130,
+      "z10_pass": 2715,
+      "z30_pass": 1998
+    }
+  },
+  "seconds": 4985.465775333345
+}
