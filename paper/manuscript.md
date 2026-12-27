@@ -68,9 +68,9 @@ For alignment controls we compared the observed qualifying count with 100 draws 
 
 We ordered streams by SHA-256 of serialized content, used the content itself to resolve ties and restored both matrix axes before comparison. The maximum absolute difference was 0.0 for permutations with seeds 101 and 202. An [independent recheck](../docs/audits/phase2_benchmark_skeptic_recheck.md) using seed 99999 also permuted lookup identifiers and labels and found `max_abs_diff = 0.0`. The result holds for fixed folds. Historical sampling seeds incorporated record identifiers. The replay retained development settings chosen under the defect and reused an observed holdout. **All corrected held-out comparisons are exploratory.**
 
-![Retrieval before and after correction, development BLASTn coverage and held-out decoy discrimination](figures/fig1_h1_twilight_and_c1.png)
+![Retrieval before and after correction, held-out BLASTn coverage and held-out decoy discrimination](figures/fig1_h1_twilight_and_c1.png)
 
-**Figure 1.** The grouped-order row records the retracted computation. The bit-score panel uses known development pairs. The decoy panel asks whether a sequence resembles a real RNA, a different task from identifying its relatives.
+**Figure 1.** The grouped-order row records the retracted computation. The bit-score panel uses known held-out pairs (`7,601` true pairs across `58` multi-sequence families). The decoy panel asks whether a sequence resembles a real RNA, a different task from identifying its relatives.
 
 **Table 1. Selected exploratory results.** AP columns pool pairs. MAP55 weights families equally. ARI uses all records. A dash denotes an unregistered clustering cut. [Complete table with bootstrap intervals](tables/table1_h1_heldout_exploratory.md).
 
@@ -92,7 +92,7 @@ We ordered streams by SHA-256 of serialized content, used the content itself to 
 
 Length alone reached MAP55 of 0.4190 and length plus GC reached 0.4461. Curated seed boundaries thus carried substantial predictive information. ROOL and GOLLD contributed 777/2,518 twilight positives and, by rank, 63.6% of VirDec-Full's pooled AP55 **in the retracted run only**. Their larger component, CC23, supplied 1,594/2,518 positives. Pair counts persist after correction, whereas shares of AP depend on the ranking. The 20 families occupied only six components. No component-level MAP55 contrast survived global BH adjustment across the 11 contrasts (minimum q = 0.1719). This sensitivity analysis has limited power.
 
-On development data, 22.54% of true pairs fell below the 20-bit criterion overall, rising to 74.32% below 55% identity and 88.02% below 45%. This measures potential loss of direct links. Indirect links may remain. On the separate held-out decoy task, MFE z alone reached AUROC 0.8778, compared with 0.6703 for tree savings and 0.8618 for the best recorded blend. The MFE retrieval row in Table 1 uses six features.
+On held-out data (Figure 1, right top), 26.33% (`2,001/7,601`) of true pairs fell below the 20-bit criterion overall, 8.93% (`454/5,083`) at 55–95% identity, 61.44% (`1,547/2,518`) below 55% identity, and 66.61% (`770/1,156`) below 45%. On development data (`14,805` true pairs), the corresponding fractions were 22.54% overall, 9.50% at 55–95%, 74.32% below 55% identity, and 88.02% below 45%. This measures potential loss of direct links. Indirect links may remain. On the separate held-out decoy task, MFE z alone reached AUROC 0.8778, compared with 0.6703 for tree savings and 0.8618 for the best recorded blend. The MFE retrieval row in Table 1 uses six features.
 
 The [development compression check](README.md#development-compression-check) qualitatively reproduced the raw-sequence limitation reported by Cherniavsky and Ladner [@dnasequitur]. Neither raw Sequitur nor exact Krichevsky–Trofimov MDL Re-Pair beat the two-bit nucleotide baseline. Selected discrete context and fold alphabets yielded substantial savings against their own token streams. Changing the alphabet changes what must be encoded. Savings on predicted structures cannot be read as lossless compression of the original genomes.
 
