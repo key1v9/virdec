@@ -1,0 +1,3936 @@
+{
+  "accessions": {
+    "NC_001426.1": {
+      "nuccore_created": "1986/11/18",
+      "organism": "Enterobacteria phage GA",
+      "refseq_locus_date": "03-JUN-2022",
+      "submission_dates": [
+        "03-JUN-2022"
+      ]
+    },
+    "NC_008294.1": {
+      "nuccore_created": "2006/08/24",
+      "organism": "Pseudomonas phage PRR1",
+      "refseq_locus_date": "13-AUG-2018",
+      "submission_dates": [
+        "03-JUL-2006",
+        "24-AUG-2006"
+      ]
+    },
+    "NC_019922.1": {
+      "nuccore_created": "2012/12/19",
+      "organism": "Enterobacteria phage Hgal1",
+      "refseq_locus_date": "13-AUG-2018",
+      "submission_dates": [
+        "10-MAY-2012",
+        "19-DEC-2012"
+      ]
+    },
+    "NC_055057.1": {
+      "nuccore_created": "2021/05/27",
+      "organism": "Leviviridae sp.",
+      "refseq_locus_date": "10-JAN-2023",
+      "submission_dates": [
+        "21-AUG-2015",
+        "27-MAY-2021"
+      ]
+    },
+    "NC_073764.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR7976325_2",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073783.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR7976310_1",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073795.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR5466337_1",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073818.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.2_8",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073825.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage ESE018",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073828.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR7976325_1",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073831.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR5466725_4",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073833.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6960551_1",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073835.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.2_15",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073845.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR7976356_2",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073864.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.1_26",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073869.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6960540_1",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073872.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.4_18",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073874.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR7976301_6",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073875.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR7976300_3",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073879.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR7976310_11",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073896.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.2_12",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073900.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.4_9",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073901.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR5466725_13",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073902.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR7976299_8",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073903.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR7976299_9",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073906.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.1_9",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073907.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.3_17",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073908.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.3_9",
+      "refseq_locus_date": "07-MAY-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "07-MAY-2023"
+      ]
+    },
+    "NC_073909.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR5208570_1",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073910.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR5466727_3",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073912.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6960799_14",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073915.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR5466729_1",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073916.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.1_10",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073924.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.1_38",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073926.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage EMS014",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073930.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR5466337_2",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073931.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR5466727_2",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073932.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR5466725_14",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073933.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR7976325_12",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073934.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_13",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073941.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage AVE017",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073956.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.1_35",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073964.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR7976327_1",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073965.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR7976357_5",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073966.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6253161_1",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073979.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6960799_12",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073984.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6960799_8",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073987.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.4_22",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073989.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.1_18",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073990.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.1_48",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_073994.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.3_22",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_074002.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.2_51",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_074007.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.2_29",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_074008.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.3_25",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_074010.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR7976325_10",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_074012.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR7976299_10",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_074013.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR7976326_3",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_074032.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.3_11",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_074041.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR7976299_6",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_074042.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_34",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_074045.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.1_22",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_074046.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.2_10",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_074047.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.2_19",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_074048.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR5208570_3",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_074063.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6960803_6",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_074079.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_30",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_074094.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR7976325_9",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_074101.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6960803_13",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_074105.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR7976310_7",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_074108.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.1_35",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_074110.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage ESO010",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_074113.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6960803_5",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_074115.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.1_13",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_074129.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.2_35",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_074131.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_49",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_074134.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage ESE005",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_074141.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR5467091_5",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_074143.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR7976325_8",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_074144.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.1_22",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_074153.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6255733_3",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "26-APR-2023"
+      ]
+    },
+    "NC_074178.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR7976300_1",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074179.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6960799_3",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074182.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6960507_1",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074185.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6960799_2",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074187.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR7976325_4",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074190.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR7976310_4",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074198.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR5466725_5",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074199.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR7976310_3",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074202.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6960799_4",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074209.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR5467091_11",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074210.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.2_21",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074211.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.4_21",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074212.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.2_9",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074213.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.4_6",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074225.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_33",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074226.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_44",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074227.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.1_38",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074229.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.2_18",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074230.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.2_28",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074231.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.1_5",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074232.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.1_34",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074233.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.1_33",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074234.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.3_21",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074235.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.1_10",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074236.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.1_11",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074237.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.1_34",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074238.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.4_8",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074242.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.4_9",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074243.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.1_23",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074244.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.1_19",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074245.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.2_25",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074246.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.2_32",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074247.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.2_7",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074248.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage ESE015",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074249.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.3_10",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074250.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.3_11",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074251.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.3_20",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074252.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.3_26",
+      "refseq_locus_date": "07-MAY-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "07-MAY-2023"
+      ]
+    },
+    "NC_074253.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_21",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074254.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_22",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074255.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR5466728_4",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074256.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6960799_35",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074257.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR7976310_13",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074258.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.2_11",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074259.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.2_23",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074260.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.2_25",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074261.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.2_9",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074262.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.2_26",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074263.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.3_9",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074264.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.1_19",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074265.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.4_10",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074266.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_23",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074267.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_54",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074268.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_24",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074269.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_55",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074270.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.1_37",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074271.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.1_8",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074272.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.2_25",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074273.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.4_9",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074275.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR5466727_8",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074280.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.1_14",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074281.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR5466725_20",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074283.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.1_4",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074287.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.3_13",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074288.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.4_14",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074289.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.3_11",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074290.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.1_3",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074292.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_35",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074295.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_39",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074296.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6960803_14",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074297.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6960802_3",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074300.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.2_15",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074301.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.2_20",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074302.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.1_8",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074303.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.3_14",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074304.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.4_5",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074305.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.3_7",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074306.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.1_21",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074307.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.1_7",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074308.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.3_5",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074309.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.3_3",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074310.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.1_23",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074311.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.2_8",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074312.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.3_10",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074313.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.1_6",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074314.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.1_11",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074315.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.2_10",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074316.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.2_16",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074317.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.2_2",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074318.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.2_27",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074319.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.2_20",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074320.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.2_32",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074321.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.2_39",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074322.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.2_4",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074323.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage ESO002",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074324.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.1_1",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074325.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.1_14",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074326.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.1_10",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074327.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.1_16",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074328.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.1_36",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074329.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.1_39",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074330.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.1_42",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074331.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.2_16",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074332.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.2_1",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074333.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.2_29",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074334.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.2_30",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074335.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.2_31",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074336.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_25",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074337.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_3",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074338.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_27",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074339.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_4",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074340.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_40",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074341.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_46",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074342.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_52",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074343.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_58",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074344.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_56",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074345.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_6",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074346.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.1_17",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074347.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.1_2",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074356.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6960799_36",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074358.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR7976310_14",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074360.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.2_21",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074362.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.1_1",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074363.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.1_2",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074364.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.3_12",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074365.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6960549_5",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074366.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.1_16",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074368.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.1_24",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074369.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.2_8",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074370.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.1_12",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074371.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.1_2",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074372.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.2_15",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074373.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.1_25",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074374.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.3_16",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074375.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.1_5",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074384.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.2_22",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074385.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.1_17",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074388.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.2_2",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074390.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR5467091_16",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074395.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.3_5",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074396.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.4_13",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074397.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.2_13",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074398.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.4_17",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074399.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.3_7",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074400.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.2_3",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074401.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_26",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074402.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_29",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074403.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.1_14",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074404.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR7976325_28",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074405.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR5466337_3",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074406.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR7976310_16",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074407.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6960799_40",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074408.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6255733_6",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074410.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.2_17",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074411.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.2_29",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074412.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.1_50",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074413.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_8",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074414.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.2_2",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074415.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.1_4",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074416.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6960549_9",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074417.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR5466727_9",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074418.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR5467090_7",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074420.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_65",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074422.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6960799_34",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074423.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6960551_14",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074424.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_16",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074425.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.4_10",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074426.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.2_13",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074427.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.4_26",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074428.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6960509_17",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074430.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR7976299_18",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074431.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR7976325_27",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074432.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.2_6",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074439.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_47",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074442.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6253161_3",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074443.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6255733_5",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074445.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.1_25",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074446.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.1_13",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074450.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.1_37",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074460.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.2_22",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074464.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.2_23",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074467.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_12",
+      "refseq_locus_date": "07-MAY-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "07-MAY-2023"
+      ]
+    },
+    "NC_074474.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.4_19",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074477.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.2_45",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074482.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6960509_16",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074483.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.4_16",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074484.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.1_11",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074486.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.3_10",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074487.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR5467090_8",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074489.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.1_31",
+      "refseq_locus_date": "07-MAY-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "07-MAY-2023"
+      ]
+    },
+    "NC_074490.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6049586_2",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074492.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.3_14",
+      "refseq_locus_date": "07-MAY-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "07-MAY-2023"
+      ]
+    },
+    "NC_074493.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.1_19",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074494.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6255746_3",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074497.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.1_33",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074500.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.2_18",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074501.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.1_30",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074504.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR5466338_4",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074506.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.2_24",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074513.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.2_48",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074515.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.4_13",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074517.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.2_1",
+      "refseq_locus_date": "07-MAY-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "07-MAY-2023"
+      ]
+    },
+    "NC_074520.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.3_18",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074524.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.1_4",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074531.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6960799_33",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074534.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.3_6",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074536.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.2_3",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074538.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.2_40",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074542.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.2_16",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074545.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.3_7",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074549.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.1_3",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074550.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.1_7",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074551.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.1_17",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074569.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR7976357_10",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074573.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.2_14",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074577.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR5466725_21",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074578.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR7976299_19",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074579.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6254353_2",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074581.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.1_21",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074582.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_31",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074584.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.2_23",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074585.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.2_3",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074586.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.2_4",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074587.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.4_17",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074588.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.3_13",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074589.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.2_9",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074590.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.3_15",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074591.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.3_3",
+      "refseq_locus_date": "07-MAY-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "07-MAY-2023"
+      ]
+    },
+    "NC_074592.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage SRR6960802_4",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074593.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.4_2",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074594.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.4_23",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074595.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.4_20",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074596.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.4_3",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074597.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.4_6",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074598.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.2_35",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074599.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.2_39",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074600.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.2_37",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074601.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.2_5",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074602.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.3_12",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074603.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.3_18",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074604.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.3_8",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074605.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.4_16",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074606.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.4_11",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074607.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.4_19",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074608.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.4_6",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074609.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.4_8",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074610.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.3_4",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074611.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.3_5",
+      "refseq_locus_date": "07-MAY-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "07-MAY-2023"
+      ]
+    },
+    "NC_074612.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.3_6",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074613.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.3_8",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074614.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gerhypos.4_1",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074615.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.1_32",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074616.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.1_30",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074617.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.2_1",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074618.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Zoerhiza.2_12",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074619.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.4_15",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074620.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.4_5",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074621.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.4_7",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074622.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.1_1",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074623.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.1_18",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074624.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.1_15",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074625.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.1_3",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074626.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Gephyllon.1_6",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074627.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.2_41",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074628.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.2_50",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074629.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.2_42",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074630.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.3_1",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_074631.1": {
+      "nuccore_created": "2023/04/27",
+      "organism": "ssRNA phage Esthiorhiza.2_1",
+      "refseq_locus_date": "28-APR-2023",
+      "submission_dates": [
+        "01-SEP-2020",
+        "27-APR-2023"
+      ]
+    },
+    "NC_137319.1": {
+      "nuccore_created": "2026/02/24",
+      "organism": "Sanya fiers-like virus 22",
+      "refseq_locus_date": "21-MAR-2026",
+      "submission_dates": [
+        "03-FEB-2022",
+        "21-MAR-2026"
+      ]
+    },
+    "NC_137321.1": {
+      "nuccore_created": "2026/02/24",
+      "organism": "Sanya fiers-like virus 5",
+      "refseq_locus_date": "24-FEB-2026",
+      "submission_dates": [
+        "03-FEB-2022",
+        "24-FEB-2026"
+      ]
+    },
+    "NC_137322.1": {
+      "nuccore_created": "2026/02/24",
+      "organism": "Yuhrihovirus faecadaptatum",
+      "refseq_locus_date": "24-FEB-2026",
+      "submission_dates": [
+        "21-MAY-2021",
+        "24-FEB-2026"
+      ]
+    },
+    "NC_137529.1": {
+      "nuccore_created": "2026/03/10",
+      "organism": "Sanya fiers-like virus 49",
+      "refseq_locus_date": "25-MAR-2026",
+      "submission_dates": [
+        "03-FEB-2022",
+        "25-MAR-2026"
+      ]
+    },
+    "NC_137531.1": {
+      "nuccore_created": "2026/03/10",
+      "organism": "Sanya fiers-like virus 11",
+      "refseq_locus_date": "30-MAR-2026",
+      "submission_dates": [
+        "03-FEB-2022",
+        "30-MAR-2026"
+      ]
+    },
+    "NC_138364.1": {
+      "nuccore_created": "2026/03/25",
+      "organism": "Perrunavirus faecadaptatum",
+      "refseq_locus_date": "25-MAR-2026",
+      "submission_dates": [
+        "21-MAY-2021",
+        "25-MAR-2026"
+      ]
+    },
+    "NC_138366.1": {
+      "nuccore_created": "2026/03/25",
+      "organism": "Perrunavirus faecivivens",
+      "refseq_locus_date": "25-MAR-2026",
+      "submission_dates": [
+        "21-MAY-2021",
+        "25-MAR-2026"
+      ]
+    },
+    "NC_139125.1": {
+      "nuccore_created": "2026/04/17",
+      "organism": "Guiyang fiers-like virus 5",
+      "refseq_locus_date": "17-APR-2026",
+      "submission_dates": [
+        "03-FEB-2022",
+        "17-APR-2026"
+      ]
+    },
+    "NC_139127.1": {
+      "nuccore_created": "2026/04/17",
+      "organism": "Fushun levivirus 5",
+      "refseq_locus_date": "17-APR-2026",
+      "submission_dates": [
+        "14-MAY-2021",
+        "17-APR-2026"
+      ]
+    },
+    "NC_139128.1": {
+      "nuccore_created": "2026/04/17",
+      "organism": "Grapevine-associated levi-like virus 10",
+      "refseq_locus_date": "17-APR-2026",
+      "submission_dates": [
+        "05-FEB-2021",
+        "17-APR-2026"
+      ]
+    },
+    "NC_139131.1": {
+      "nuccore_created": "2026/04/21",
+      "organism": "Alehxovirus allofundihabitans",
+      "refseq_locus_date": "05-SEP-2026",
+      "submission_dates": [
+        "05-SEP-2026",
+        "21-MAY-2021"
+      ]
+    },
+    "NC_139133.1": {
+      "nuccore_created": "2026/04/21",
+      "organism": "Alehxovirus allofundivivens",
+      "refseq_locus_date": "21-APR-2026",
+      "submission_dates": [
+        "21-APR-2026",
+        "21-MAY-2021"
+      ]
+    },
+    "NC_139179.1": {
+      "nuccore_created": "2026/04/23",
+      "organism": "Alehxovirus faecadaptatum",
+      "refseq_locus_date": "23-APR-2026",
+      "submission_dates": [
+        "21-MAY-2021",
+        "23-APR-2026"
+      ]
+    }
+  },
+  "components": {
+    "A107": {
+      "accessions": [
+        "NC_074187.1",
+        "NC_074209.1",
+        "NC_074210.1",
+        "NC_074211.1",
+        "NC_074212.1",
+        "NC_074229.1",
+        "NC_074230.1",
+        "NC_074242.1",
+        "NC_074243.1",
+        "NC_074244.1",
+        "NC_074245.1",
+        "NC_074246.1",
+        "NC_074247.1",
+        "NC_074248.1",
+        "NC_074249.1",
+        "NC_074250.1",
+        "NC_074251.1",
+        "NC_074253.1",
+        "NC_074254.1",
+        "NC_074255.1",
+        "NC_074256.1",
+        "NC_074257.1",
+        "NC_074258.1",
+        "NC_074259.1",
+        "NC_074260.1",
+        "NC_074261.1",
+        "NC_074262.1",
+        "NC_074263.1",
+        "NC_074264.1",
+        "NC_074266.1",
+        "NC_074267.1",
+        "NC_074268.1",
+        "NC_074269.1",
+        "NC_074270.1",
+        "NC_074272.1",
+        "NC_074273.1",
+        "NC_074280.1",
+        "NC_074283.1",
+        "NC_074287.1",
+        "NC_074288.1",
+        "NC_074289.1",
+        "NC_074290.1",
+        "NC_074300.1",
+        "NC_074301.1",
+        "NC_074302.1",
+        "NC_074303.1",
+        "NC_074304.1",
+        "NC_074307.1",
+        "NC_074308.1",
+        "NC_074309.1",
+        "NC_074310.1",
+        "NC_074311.1",
+        "NC_074312.1",
+        "NC_074313.1",
+        "NC_074314.1",
+        "NC_074315.1",
+        "NC_074316.1",
+        "NC_074317.1",
+        "NC_074318.1",
+        "NC_074319.1",
+        "NC_074320.1",
+        "NC_074321.1",
+        "NC_074322.1",
+        "NC_074323.1",
+        "NC_074325.1",
+        "NC_074326.1",
+        "NC_074327.1",
+        "NC_074328.1",
+        "NC_074329.1",
+        "NC_074330.1",
+        "NC_074331.1",
+        "NC_074332.1",
+        "NC_074333.1",
+        "NC_074334.1",
+        "NC_074335.1",
+        "NC_074336.1",
+        "NC_074337.1",
+        "NC_074338.1",
+        "NC_074339.1",
+        "NC_074340.1",
+        "NC_074341.1",
+        "NC_074342.1",
+        "NC_074343.1",
+        "NC_074344.1",
+        "NC_074345.1",
+        "NC_074346.1",
+        "NC_074347.1",
+        "NC_074388.1",
+        "NC_074390.1",
+        "NC_074395.1",
+        "NC_074396.1",
+        "NC_074397.1",
+        "NC_074398.1",
+        "NC_074401.1",
+        "NC_074402.1",
+        "NC_074410.1",
+        "NC_074411.1",
+        "NC_074412.1",
+        "NC_074414.1",
+        "NC_074415.1",
+        "NC_074423.1",
+        "NC_074424.1",
+        "NC_074425.1",
+        "NC_074426.1",
+        "NC_074428.1",
+        "NC_074431.1",
+        "NC_074432.1",
+        "NC_074460.1",
+        "NC_074482.1",
+        "NC_074483.1",
+        "NC_074484.1",
+        "NC_074489.1",
+        "NC_074513.1",
+        "NC_074573.1",
+        "NC_074584.1",
+        "NC_074585.1",
+        "NC_074586.1",
+        "NC_074587.1",
+        "NC_074588.1",
+        "NC_074589.1",
+        "NC_074590.1",
+        "NC_074591.1",
+        "NC_074593.1",
+        "NC_074595.1",
+        "NC_074596.1",
+        "NC_074597.1",
+        "NC_074598.1",
+        "NC_074599.1",
+        "NC_074600.1",
+        "NC_074601.1",
+        "NC_074602.1",
+        "NC_074603.1",
+        "NC_074604.1",
+        "NC_074605.1",
+        "NC_074606.1",
+        "NC_074607.1",
+        "NC_074608.1",
+        "NC_074609.1",
+        "NC_074610.1",
+        "NC_074611.1",
+        "NC_074612.1",
+        "NC_074613.1",
+        "NC_074614.1",
+        "NC_074615.1",
+        "NC_074616.1",
+        "NC_074617.1",
+        "NC_074618.1",
+        "NC_074619.1",
+        "NC_074620.1",
+        "NC_074621.1",
+        "NC_074622.1",
+        "NC_074623.1",
+        "NC_074624.1",
+        "NC_074625.1",
+        "NC_074626.1",
+        "NC_074627.1",
+        "NC_074628.1",
+        "NC_074629.1",
+        "NC_074630.1",
+        "NC_074631.1"
+      ],
+      "by_2014": [],
+      "nc073_or_074": 160
+    },
+    "A238": {
+      "accessions": [
+        "NC_001426.1",
+        "NC_008294.1",
+        "NC_019922.1",
+        "NC_055057.1",
+        "NC_073864.1",
+        "NC_073869.1",
+        "NC_073872.1",
+        "NC_073874.1",
+        "NC_073875.1",
+        "NC_073879.1",
+        "NC_073896.1",
+        "NC_073900.1",
+        "NC_073901.1",
+        "NC_073902.1",
+        "NC_073903.1",
+        "NC_073906.1",
+        "NC_073907.1",
+        "NC_073908.1",
+        "NC_073909.1",
+        "NC_073910.1",
+        "NC_073912.1",
+        "NC_073915.1",
+        "NC_073916.1",
+        "NC_073924.1",
+        "NC_073926.1",
+        "NC_073930.1",
+        "NC_073931.1",
+        "NC_073932.1",
+        "NC_073933.1",
+        "NC_073934.1",
+        "NC_073941.1",
+        "NC_073956.1",
+        "NC_073964.1",
+        "NC_073965.1",
+        "NC_073966.1",
+        "NC_073979.1",
+        "NC_073984.1",
+        "NC_073987.1",
+        "NC_073989.1",
+        "NC_073990.1",
+        "NC_073994.1",
+        "NC_074002.1",
+        "NC_074007.1",
+        "NC_074008.1",
+        "NC_074010.1",
+        "NC_074012.1",
+        "NC_074013.1",
+        "NC_074032.1",
+        "NC_074041.1",
+        "NC_074042.1",
+        "NC_074045.1",
+        "NC_074046.1",
+        "NC_074047.1",
+        "NC_074048.1",
+        "NC_074063.1",
+        "NC_074079.1",
+        "NC_074094.1",
+        "NC_074101.1",
+        "NC_074105.1",
+        "NC_074108.1",
+        "NC_074110.1",
+        "NC_074113.1",
+        "NC_074115.1",
+        "NC_074129.1",
+        "NC_074131.1",
+        "NC_074134.1",
+        "NC_074141.1",
+        "NC_074143.1",
+        "NC_074144.1",
+        "NC_074153.1",
+        "NC_074178.1",
+        "NC_074179.1",
+        "NC_074182.1",
+        "NC_074185.1",
+        "NC_074190.1",
+        "NC_074198.1",
+        "NC_074199.1",
+        "NC_074202.1",
+        "NC_074209.1",
+        "NC_074210.1",
+        "NC_074211.1",
+        "NC_074212.1",
+        "NC_074213.1",
+        "NC_074225.1",
+        "NC_074226.1",
+        "NC_074227.1",
+        "NC_074229.1",
+        "NC_074230.1",
+        "NC_074231.1",
+        "NC_074232.1",
+        "NC_074233.1",
+        "NC_074234.1",
+        "NC_074235.1",
+        "NC_074236.1",
+        "NC_074237.1",
+        "NC_074238.1",
+        "NC_074242.1",
+        "NC_074243.1",
+        "NC_074244.1",
+        "NC_074245.1",
+        "NC_074246.1",
+        "NC_074247.1",
+        "NC_074248.1",
+        "NC_074249.1",
+        "NC_074250.1",
+        "NC_074251.1",
+        "NC_074252.1",
+        "NC_074253.1",
+        "NC_074254.1",
+        "NC_074255.1",
+        "NC_074256.1",
+        "NC_074257.1",
+        "NC_074258.1",
+        "NC_074259.1",
+        "NC_074260.1",
+        "NC_074261.1",
+        "NC_074262.1",
+        "NC_074263.1",
+        "NC_074264.1",
+        "NC_074265.1",
+        "NC_074266.1",
+        "NC_074267.1",
+        "NC_074268.1",
+        "NC_074269.1",
+        "NC_074270.1",
+        "NC_074271.1",
+        "NC_074272.1",
+        "NC_074273.1",
+        "NC_074275.1",
+        "NC_074280.1",
+        "NC_074281.1",
+        "NC_074283.1",
+        "NC_074287.1",
+        "NC_074288.1",
+        "NC_074289.1",
+        "NC_074290.1",
+        "NC_074292.1",
+        "NC_074295.1",
+        "NC_074296.1",
+        "NC_074297.1",
+        "NC_074300.1",
+        "NC_074301.1",
+        "NC_074302.1",
+        "NC_074303.1",
+        "NC_074304.1",
+        "NC_074305.1",
+        "NC_074306.1",
+        "NC_074307.1",
+        "NC_074308.1",
+        "NC_074309.1",
+        "NC_074310.1",
+        "NC_074311.1",
+        "NC_074312.1",
+        "NC_074313.1",
+        "NC_074314.1",
+        "NC_074315.1",
+        "NC_074316.1",
+        "NC_074317.1",
+        "NC_074318.1",
+        "NC_074319.1",
+        "NC_074320.1",
+        "NC_074321.1",
+        "NC_074322.1",
+        "NC_074323.1",
+        "NC_074324.1",
+        "NC_074325.1",
+        "NC_074326.1",
+        "NC_074327.1",
+        "NC_074328.1",
+        "NC_074329.1",
+        "NC_074330.1",
+        "NC_074331.1",
+        "NC_074332.1",
+        "NC_074333.1",
+        "NC_074334.1",
+        "NC_074335.1",
+        "NC_074336.1",
+        "NC_074337.1",
+        "NC_074338.1",
+        "NC_074339.1",
+        "NC_074340.1",
+        "NC_074341.1",
+        "NC_074342.1",
+        "NC_074343.1",
+        "NC_074344.1",
+        "NC_074345.1",
+        "NC_074346.1",
+        "NC_074347.1",
+        "NC_074356.1",
+        "NC_074358.1",
+        "NC_074360.1",
+        "NC_074364.1",
+        "NC_074366.1",
+        "NC_074370.1",
+        "NC_074373.1",
+        "NC_074374.1",
+        "NC_074384.1",
+        "NC_074385.1",
+        "NC_074388.1",
+        "NC_074390.1",
+        "NC_074395.1",
+        "NC_074396.1",
+        "NC_074397.1",
+        "NC_074398.1",
+        "NC_074399.1",
+        "NC_074400.1",
+        "NC_074401.1",
+        "NC_074402.1",
+        "NC_074403.1",
+        "NC_074404.1",
+        "NC_074405.1",
+        "NC_074406.1",
+        "NC_074407.1",
+        "NC_074408.1",
+        "NC_074410.1",
+        "NC_074411.1",
+        "NC_074412.1",
+        "NC_074413.1",
+        "NC_074414.1",
+        "NC_074415.1",
+        "NC_074416.1",
+        "NC_074420.1",
+        "NC_074422.1",
+        "NC_074423.1",
+        "NC_074424.1",
+        "NC_074425.1",
+        "NC_074426.1",
+        "NC_074427.1",
+        "NC_074428.1",
+        "NC_074430.1",
+        "NC_074431.1",
+        "NC_074432.1",
+        "NC_074439.1",
+        "NC_074442.1",
+        "NC_074443.1",
+        "NC_074445.1",
+        "NC_074446.1",
+        "NC_074450.1",
+        "NC_074460.1",
+        "NC_074464.1",
+        "NC_074467.1",
+        "NC_074474.1",
+        "NC_074477.1",
+        "NC_074482.1",
+        "NC_074483.1",
+        "NC_074484.1",
+        "NC_074486.1",
+        "NC_074487.1",
+        "NC_074489.1",
+        "NC_074490.1",
+        "NC_074492.1",
+        "NC_074493.1",
+        "NC_074494.1",
+        "NC_074497.1",
+        "NC_074500.1",
+        "NC_074501.1",
+        "NC_074504.1",
+        "NC_074506.1",
+        "NC_074513.1",
+        "NC_074515.1",
+        "NC_074517.1",
+        "NC_074520.1",
+        "NC_074524.1",
+        "NC_074531.1",
+        "NC_074534.1",
+        "NC_074536.1",
+        "NC_074538.1",
+        "NC_074542.1",
+        "NC_074545.1",
+        "NC_074549.1",
+        "NC_074550.1",
+        "NC_074551.1",
+        "NC_074569.1",
+        "NC_074573.1",
+        "NC_074577.1",
+        "NC_074578.1",
+        "NC_074579.1",
+        "NC_074581.1",
+        "NC_074582.1",
+        "NC_074584.1",
+        "NC_074585.1",
+        "NC_074586.1",
+        "NC_074587.1",
+        "NC_074588.1",
+        "NC_074589.1",
+        "NC_074590.1",
+        "NC_074591.1",
+        "NC_074592.1",
+        "NC_074593.1",
+        "NC_074594.1",
+        "NC_074595.1",
+        "NC_074596.1",
+        "NC_074597.1",
+        "NC_074598.1",
+        "NC_074599.1",
+        "NC_074600.1",
+        "NC_074601.1",
+        "NC_074602.1",
+        "NC_074603.1",
+        "NC_074604.1",
+        "NC_074605.1",
+        "NC_074606.1",
+        "NC_074607.1",
+        "NC_074608.1",
+        "NC_074609.1",
+        "NC_074610.1",
+        "NC_074611.1",
+        "NC_074612.1",
+        "NC_074613.1",
+        "NC_074614.1",
+        "NC_074615.1",
+        "NC_074616.1",
+        "NC_074617.1",
+        "NC_074618.1",
+        "NC_074619.1",
+        "NC_074620.1",
+        "NC_074621.1",
+        "NC_074622.1",
+        "NC_074623.1",
+        "NC_074624.1",
+        "NC_074625.1",
+        "NC_074626.1",
+        "NC_074627.1",
+        "NC_074628.1",
+        "NC_074629.1",
+        "NC_074630.1",
+        "NC_074631.1",
+        "NC_137319.1",
+        "NC_137322.1",
+        "NC_137529.1",
+        "NC_137531.1",
+        "NC_138364.1",
+        "NC_138366.1",
+        "NC_139125.1",
+        "NC_139127.1",
+        "NC_139128.1",
+        "NC_139131.1",
+        "NC_139133.1",
+        "NC_139179.1"
+      ],
+      "by_2014": [
+        "NC_001426.1",
+        "NC_008294.1",
+        "NC_019922.1"
+      ],
+      "nc073_or_074": 323
+    },
+    "A424": {
+      "accessions": [
+        "NC_074301.1",
+        "NC_074312.1",
+        "NC_074317.1",
+        "NC_074321.1",
+        "NC_074322.1",
+        "NC_074324.1",
+        "NC_074339.1",
+        "NC_074347.1",
+        "NC_074396.1",
+        "NC_074415.1",
+        "NC_074426.1",
+        "NC_074577.1",
+        "NC_074588.1",
+        "NC_074599.1",
+        "NC_074605.1",
+        "NC_074609.1",
+        "NC_074622.1",
+        "NC_074627.1",
+        "NC_137321.1"
+      ],
+      "by_2014": [],
+      "nc073_or_074": 18
+    },
+    "A462": {
+      "accessions": [
+        "NC_074362.1",
+        "NC_074363.1",
+        "NC_074364.1",
+        "NC_074365.1",
+        "NC_074368.1",
+        "NC_074369.1",
+        "NC_074370.1",
+        "NC_074371.1",
+        "NC_074372.1",
+        "NC_074373.1",
+        "NC_074374.1",
+        "NC_074375.1",
+        "NC_074417.1",
+        "NC_074418.1"
+      ],
+      "by_2014": [],
+      "nc073_or_074": 14
+    },
+    "A602": {
+      "accessions": [
+        "NC_073764.1",
+        "NC_073783.1",
+        "NC_073795.1",
+        "NC_073818.1",
+        "NC_073825.1",
+        "NC_073828.1",
+        "NC_073831.1",
+        "NC_073833.1",
+        "NC_073835.1",
+        "NC_073845.1",
+        "NC_073879.1"
+      ],
+      "by_2014": [],
+      "nc073_or_074": 11
+    }
+  },
+  "coordinate_intersections_performed": false,
+  "interpretation": "NCBI createdate and submitted references are date evidence. LOCUS dates can be updates. Later dates cannot rule out older species or synonyms. Survey coverage remains unverified.",
+  "literature": {
+    "crossref_rows": [
+      75,
+      75,
+      75,
+      75,
+      75,
+      75,
+      75,
+      75
+    ],
+    "direct_requests": [
+      "https://api.biorxiv.org/details/biorxiv/2026-12-25/2026-12-26/0",
+      "https://api.biorxiv.org/details/medrxiv/2026-12-25/2026-12-26/0"
+    ],
+    "doi_or_id": 173,
+    "keyed": 175
+  },
+  "local_check": "find data literature -iname '*synplot*' -o -iname '*scanfold*' -o -iname '*structuromedb*'",
+  "local_matches_on_20261226": [],
+  "method": "HTTP GET, SHA-256 of response body before JSON decoding. Selected metadata only.",
+  "nuccore": [
+    {
+      "http_status": 200,
+      "retrieved_utc": "2026-12-27T00:26:44.558297+00:00",
+      "sha256": "505c7512803f2679fc221d466ac54dc3fa44c819112a794c2f9d80c56bbbe0bd",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=nuccore&retmode=json&id=NC_001426.1,NC_008294.1,NC_019922.1,NC_055057.1,NC_073764.1,NC_073783.1,NC_073795.1,NC_073818.1,NC_073825.1,NC_073828.1,NC_073831.1,NC_073833.1,NC_073835.1,NC_073845.1,NC_073864.1,NC_073869.1,NC_073872.1,NC_073874.1,NC_073875.1,NC_073879.1,NC_073896.1,NC_073900.1,NC_073901.1,NC_073902.1,NC_073903.1,NC_073906.1,NC_073907.1,NC_073908.1,NC_073909.1,NC_073910.1,NC_073912.1,NC_073915.1,NC_073916.1,NC_073924.1,NC_073926.1,NC_073930.1,NC_073931.1,NC_073932.1,NC_073933.1,NC_073934.1,NC_073941.1,NC_073956.1,NC_073964.1,NC_073965.1,NC_073966.1,NC_073979.1,NC_073984.1,NC_073987.1,NC_073989.1,NC_073990.1,NC_073994.1,NC_074002.1,NC_074007.1,NC_074008.1,NC_074010.1,NC_074012.1,NC_074013.1,NC_074032.1,NC_074041.1,NC_074042.1,NC_074045.1,NC_074046.1,NC_074047.1,NC_074048.1,NC_074063.1,NC_074079.1,NC_074094.1,NC_074101.1,NC_074105.1,NC_074108.1,NC_074110.1,NC_074113.1,NC_074115.1,NC_074129.1,NC_074131.1,NC_074134.1,NC_074141.1,NC_074143.1,NC_074144.1,NC_074153.1"
+    },
+    {
+      "http_status": 200,
+      "retrieved_utc": "2026-12-27T00:26:45.753740+00:00",
+      "sha256": "21596f98d2c27583d7663fdc0961664d41cc1e4cdb8bc7e65e0c8e3696aa57f5",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=nuccore&retmode=json&id=NC_074178.1,NC_074179.1,NC_074182.1,NC_074185.1,NC_074187.1,NC_074190.1,NC_074198.1,NC_074199.1,NC_074202.1,NC_074209.1,NC_074210.1,NC_074211.1,NC_074212.1,NC_074213.1,NC_074225.1,NC_074226.1,NC_074227.1,NC_074229.1,NC_074230.1,NC_074231.1,NC_074232.1,NC_074233.1,NC_074234.1,NC_074235.1,NC_074236.1,NC_074237.1,NC_074238.1,NC_074242.1,NC_074243.1,NC_074244.1,NC_074245.1,NC_074246.1,NC_074247.1,NC_074248.1,NC_074249.1,NC_074250.1,NC_074251.1,NC_074252.1,NC_074253.1,NC_074254.1,NC_074255.1,NC_074256.1,NC_074257.1,NC_074258.1,NC_074259.1,NC_074260.1,NC_074261.1,NC_074262.1,NC_074263.1,NC_074264.1,NC_074265.1,NC_074266.1,NC_074267.1,NC_074268.1,NC_074269.1,NC_074270.1,NC_074271.1,NC_074272.1,NC_074273.1,NC_074275.1,NC_074280.1,NC_074281.1,NC_074283.1,NC_074287.1,NC_074288.1,NC_074289.1,NC_074290.1,NC_074292.1,NC_074295.1,NC_074296.1,NC_074297.1,NC_074300.1,NC_074301.1,NC_074302.1,NC_074303.1,NC_074304.1,NC_074305.1,NC_074306.1,NC_074307.1,NC_074308.1"
+    },
+    {
+      "http_status": 200,
+      "retrieved_utc": "2026-12-27T00:26:47.433969+00:00",
+      "sha256": "177a3d4a6889fe43b910eee5bbbad4eb58c8b94bc72a16c6de8159d5f538c3e3",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=nuccore&retmode=json&id=NC_074309.1,NC_074310.1,NC_074311.1,NC_074312.1,NC_074313.1,NC_074314.1,NC_074315.1,NC_074316.1,NC_074317.1,NC_074318.1,NC_074319.1,NC_074320.1,NC_074321.1,NC_074322.1,NC_074323.1,NC_074324.1,NC_074325.1,NC_074326.1,NC_074327.1,NC_074328.1,NC_074329.1,NC_074330.1,NC_074331.1,NC_074332.1,NC_074333.1,NC_074334.1,NC_074335.1,NC_074336.1,NC_074337.1,NC_074338.1,NC_074339.1,NC_074340.1,NC_074341.1,NC_074342.1,NC_074343.1,NC_074344.1,NC_074345.1,NC_074346.1,NC_074347.1,NC_074356.1,NC_074358.1,NC_074360.1,NC_074362.1,NC_074363.1,NC_074364.1,NC_074365.1,NC_074366.1,NC_074368.1,NC_074369.1,NC_074370.1,NC_074371.1,NC_074372.1,NC_074373.1,NC_074374.1,NC_074375.1,NC_074384.1,NC_074385.1,NC_074388.1,NC_074390.1,NC_074395.1,NC_074396.1,NC_074397.1,NC_074398.1,NC_074399.1,NC_074400.1,NC_074401.1,NC_074402.1,NC_074403.1,NC_074404.1,NC_074405.1,NC_074406.1,NC_074407.1,NC_074408.1,NC_074410.1,NC_074411.1,NC_074412.1,NC_074413.1,NC_074414.1,NC_074415.1,NC_074416.1"
+    },
+    {
+      "http_status": 200,
+      "retrieved_utc": "2026-12-27T00:26:48.879889+00:00",
+      "sha256": "bccfca270b7a69ad60e8918fdce0e3dec776f5baabc52d7b508659a5e8ed268d",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=nuccore&retmode=json&id=NC_074417.1,NC_074418.1,NC_074420.1,NC_074422.1,NC_074423.1,NC_074424.1,NC_074425.1,NC_074426.1,NC_074427.1,NC_074428.1,NC_074430.1,NC_074431.1,NC_074432.1,NC_074439.1,NC_074442.1,NC_074443.1,NC_074445.1,NC_074446.1,NC_074450.1,NC_074460.1,NC_074464.1,NC_074467.1,NC_074474.1,NC_074477.1,NC_074482.1,NC_074483.1,NC_074484.1,NC_074486.1,NC_074487.1,NC_074489.1,NC_074490.1,NC_074492.1,NC_074493.1,NC_074494.1,NC_074497.1,NC_074500.1,NC_074501.1,NC_074504.1,NC_074506.1,NC_074513.1,NC_074515.1,NC_074517.1,NC_074520.1,NC_074524.1,NC_074531.1,NC_074534.1,NC_074536.1,NC_074538.1,NC_074542.1,NC_074545.1,NC_074549.1,NC_074550.1,NC_074551.1,NC_074569.1,NC_074573.1,NC_074577.1,NC_074578.1,NC_074579.1,NC_074581.1,NC_074582.1,NC_074584.1,NC_074585.1,NC_074586.1,NC_074587.1,NC_074588.1,NC_074589.1,NC_074590.1,NC_074591.1,NC_074592.1,NC_074593.1,NC_074594.1,NC_074595.1,NC_074596.1,NC_074597.1,NC_074598.1,NC_074599.1,NC_074600.1,NC_074601.1,NC_074602.1,NC_074603.1"
+    },
+    {
+      "http_status": 200,
+      "retrieved_utc": "2026-12-27T00:26:49.873203+00:00",
+      "sha256": "ef8bb407cb23ca4e8624d113bc50320e26c123928869dcd20a662c159788f88c",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=nuccore&retmode=json&id=NC_074604.1,NC_074605.1,NC_074606.1,NC_074607.1,NC_074608.1,NC_074609.1,NC_074610.1,NC_074611.1,NC_074612.1,NC_074613.1,NC_074614.1,NC_074615.1,NC_074616.1,NC_074617.1,NC_074618.1,NC_074619.1,NC_074620.1,NC_074621.1,NC_074622.1,NC_074623.1,NC_074624.1,NC_074625.1,NC_074626.1,NC_074627.1,NC_074628.1,NC_074629.1,NC_074630.1,NC_074631.1,NC_137319.1,NC_137321.1,NC_137322.1,NC_137529.1,NC_137531.1,NC_138364.1,NC_138366.1,NC_139125.1,NC_139127.1,NC_139128.1,NC_139131.1,NC_139133.1,NC_139179.1"
+    }
+  ],
+  "scanfold": {
+    "downloads_attempt": {
+      "error": "curl (28) connection timed out after 20003 milliseconds",
+      "url": "https://structurome.bb.iastate.edu/downloads"
+    },
+    "http_status": 200,
+    "response": {
+      "hitCount": 0,
+      "request": {
+        "cursorMark": "*",
+        "pageSize": 25,
+        "queryString": "(TITLE_ABS:ScanFold OR TITLE_ABS:RNAStructuromeDB) AND (TITLE_ABS:Leviviricetes OR TITLE_ABS:Leviviridae OR TITLE_ABS:\"RNA phage\" OR TITLE_ABS:\"RNA bacteriophage\")",
+        "resultType": "lite",
+        "sort": "",
+        "synonym": false
+      },
+      "resultList": {
+        "result": []
+      },
+      "version": "6.9"
+    },
+    "retrieved_utc": "2026-12-27T00:26:38.727614+00:00",
+    "sha256": "63bf4417b5a9139f406a144311ccb05a91f65a2ee74facea25e38a1ec8b568ff",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3AScanFold+OR+TITLE_ABS%3ARNAStructuromeDB%29+AND+%28TITLE_ABS%3ALeviviricetes+OR+TITLE_ABS%3ALeviviridae+OR+TITLE_ABS%3A%22RNA+phage%22+OR+TITLE_ABS%3A%22RNA+bacteriophage%22%29&format=json"
+  },
+  "synplot2": {
+    "fulltext_attempt": {
+      "http_status": 500,
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4227794/fullTextXML"
+    },
+    "http_status": 200,
+    "records": [
+      {
+        "doi": "10.1093/nar/gku981",
+        "id": "25326325",
+        "pubYear": "2014",
+        "title": "Mapping overlapping functional elements embedded within the protein-coding regions of RNA viruses."
+      },
+      {
+        "doi": "10.3760/cma.j.issn.0366-6999.20132823",
+        "id": "24709172",
+        "pubYear": "2014",
+        "title": "Clinical and serological characterization of autoimmune hemolytic anemia after allogeneic hematopoietic stem cell transplantation."
+      }
+    ],
+    "retrieved_utc": "2026-12-27T00:25:58.206613+00:00",
+    "scope": "PMID 25326325 abstract reports synonymous variability analysis of approximately 700 RNA virus species. PMID 24709172 is unrelated.",
+    "sha256": "1840f7a66ded3fd8fbfc2d9d05d89a704dacaead535f7c586fbdecab1b3f3059",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED%20AND%20%28EXT_ID%3A25326325%20OR%20EXT_ID%3A24709172%29&format=json&resultType=core"
+  }
+}

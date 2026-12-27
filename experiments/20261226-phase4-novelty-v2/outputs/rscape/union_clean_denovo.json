@@ -1,0 +1,107 @@
+{
+  "pairs": [
+    {
+      "E": 2.28125e-05,
+      "canonical_pct": 85.4,
+      "d": 13,
+      "left": 51,
+      "nseff": "116.27",
+      "nseff_pct": "93.0",
+      "p": "2.59883e-09",
+      "power": 0.92,
+      "right": 64,
+      "score": "119.96088",
+      "sensitivity": true,
+      "substitutions": 71
+    },
+    {
+      "E": 7.28575e-07,
+      "canonical_pct": 84.6,
+      "d": 5,
+      "left": 55,
+      "nseff": "118.89",
+      "nseff_pct": "95.1",
+      "p": "8.30001e-11",
+      "power": 0.93,
+      "right": 60,
+      "score": "142.56130",
+      "sensitivity": true,
+      "substitutions": 76
+    }
+  ],
+  "projection": [
+    {
+      "i": 44,
+      "j": 99,
+      "left": 44,
+      "right": 71,
+      "status": "MAPPED",
+      "total": 124,
+      "votes": 124
+    },
+    {
+      "i": 45,
+      "j": 98,
+      "left": 45,
+      "right": 70,
+      "status": "MAPPED",
+      "total": 123,
+      "votes": 123
+    },
+    {
+      "i": 46,
+      "j": 97,
+      "left": 46,
+      "right": 69,
+      "status": "MAPPED",
+      "total": 123,
+      "votes": 123
+    },
+    {
+      "i": 50,
+      "j": 93,
+      "left": 50,
+      "right": 65,
+      "status": "MAPPED",
+      "total": 122,
+      "votes": 120
+    },
+    {
+      "i": 51,
+      "j": 92,
+      "left": 51,
+      "right": 64,
+      "status": "MAPPED",
+      "total": 122,
+      "votes": 118
+    },
+    {
+      "i": 52,
+      "j": 91,
+      "left": 52,
+      "right": 63,
+      "status": "MAPPED",
+      "total": 123,
+      "votes": 118
+    },
+    {
+      "i": 54,
+      "j": 88,
+      "left": 54,
+      "right": 61,
+      "status": "MAPPED",
+      "total": 123,
+      "votes": 120
+    },
+    {
+      "i": 55,
+      "j": 87,
+      "left": 55,
+      "right": 60,
+      "status": "MAPPED",
+      "total": 123,
+      "votes": 120
+    }
+  ],
+  "stderr": "sh: -c: line 0: syntax error near unexpected token `('\nsh: -c: line 0: `$VIRDEC_TOOLS_DIR/rscape/bin/../lib/RFview/RFview-latest/mac/RFview_mac.app/Contents/MacOS/RFview --incSsEnds --structureFile x.original.sto --basePairAnno x.cov                              --svg (null).svg --pdf (null).pdf>/dev/null'\n"
+}

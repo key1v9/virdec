@@ -5,6 +5,7 @@ import hashlib
 import json
 import subprocess
 import time
+import warnings
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
@@ -512,7 +513,7 @@ def cm_summary(out):
     return summary
 
 
-def verify(out):
+def verify(out, *, check_sources=False):
     import zipfile
 
     manifest = out / "checksums.json"
@@ -527,7 +528,34 @@ def verify(out):
         for name in z.namelist():
             if hashlib.sha256(z.read(name)).hexdigest() != start["sources"][Path(name).name]:
                 raise ValueError(name)
-    for path, digest in json.loads((out.parent / "config.json").read_text())["inputs"].items():
+    config_path = out.parent / "config.json"
+    config = json.loads(config_path.read_text())
+    sources = {
+        str(p.relative_to(cov.ROOT)): sha(p)
+        for p in (Path(__file__).resolve(), Path(cov.__file__), Path(nulls.__file__))
+    }
+    # Only the audited historical evidence runner lacks a recoverable source snapshot.
+    runner = "scripts/run_phase4_falsification.py"
+    mismatches = {
+        key for key in sources.keys() | config["source"].keys()
+        if sources.get(key) != config["source"].get(key)
+    }
+    if (
+        not check_sources
+        and out == RUN / "outputs"
+        and sha(config_path) == "3d382894255989675157c0c8053f469cf010f8347588fe88d52a9509de2cc022"
+        and runner in mismatches
+    ):
+        warnings.warn(
+            f"Historical runner source unavailable (ADR-0006 W1): expected "
+            f"{config['source'][runner]}, current {sources[runner]}. "
+            "Use verify --check-sources to require an exact match.",
+            stacklevel=2,
+        )
+        mismatches.remove(runner)
+    if mismatches:
+        raise ValueError(f"Source checksum mismatch: {sorted(mismatches)}")
+    for path, digest in config["inputs"].items():
         if sha(cov.ROOT / path) != digest:
             raise ValueError(path)
     print(len(actual), "output files verified", sha(manifest))
@@ -611,6 +639,8 @@ def main():
     parser.add_argument("stage", choices=["score", "evidence", "finish", "verify", "all"])
     parser.add_argument("--workers", type=int, default=6)
     parser.add_argument("--resume", action="store_true")
+    parser.add_argument("--check-sources", action="store_true",
+                        help="Also enforce the missing historical evidence runner pin")
     parser.add_argument("--run", type=Path, default=RUN)
     args = parser.parse_args()
     out = args.run.resolve() / "outputs"
@@ -626,7 +656,7 @@ def main():
     if args.stage in ("finish", "all"):
         finish(out)
     if args.stage == "verify":
-        verify(out)
+        verify(out, check_sources=args.check_sources)
 
 
 if __name__ == "__main__":

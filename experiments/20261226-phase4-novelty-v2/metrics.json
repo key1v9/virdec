@@ -1,0 +1,285 @@
+{
+  "a107_descriptive": [
+    {
+      "analysis": "DESCRIPTIVE_EXPLORATORY",
+      "artifact_clearance_status": "UNRESOLVED_REPEAT_DEFINITION_SENSITIVE",
+      "exclusion": "union",
+      "expected_cov": 6.1,
+      "expected_sd": 1.0,
+      "family": "A107",
+      "gap_fraction": 0.22807361963190184,
+      "min_E": 7.40762e-11,
+      "n": 125,
+      "pairs": [
+        [
+          45,
+          97,
+          0.00823593
+        ],
+        [
+          51,
+          91,
+          1.43769e-08
+        ],
+        [
+          54,
+          87,
+          0.000463171
+        ],
+        [
+          55,
+          86,
+          7.40762e-11
+        ]
+      ],
+      "pid": 0.5635264335130918,
+      "power": 0.7625,
+      "qualifying": 4,
+      "rfview_warning": true,
+      "sensitivity": 3,
+      "subset": "clean_fixed",
+      "substitutions": 381,
+      "supplied": 8,
+      "width": 163
+    },
+    {
+      "analysis": "DESCRIPTIVE_EXPLORATORY",
+      "artifact_clearance_status": "UNRESOLVED_REPEAT_DEFINITION_SENSITIVE",
+      "exclusion": "union",
+      "expected_cov": 6.4,
+      "expected_sd": 1.0,
+      "family": "A107",
+      "gap_fraction": 0.11391549295774647,
+      "min_E": 7.28575e-07,
+      "n": 125,
+      "pairs": [
+        [
+          51,
+          64,
+          2.28125e-05
+        ],
+        [
+          55,
+          60,
+          7.28575e-07
+        ]
+      ],
+      "pid": 0.5639066747485769,
+      "power": 0.80375,
+      "qualifying": 2,
+      "rfview_warning": true,
+      "sensitivity": 2,
+      "subset": "clean_denovo",
+      "substitutions": 423,
+      "supplied": 8,
+      "width": 142
+    },
+    {
+      "analysis": "DESCRIPTIVE_EXPLORATORY",
+      "artifact_clearance_status": "UNRESOLVED_REPEAT_DEFINITION_SENSITIVE",
+      "exclusion": "union",
+      "expected_cov": 6.1,
+      "expected_sd": 1.1,
+      "family": "A107",
+      "gap_fraction": 0.05329500221141088,
+      "min_E": 1.99887e-08,
+      "n": 102,
+      "pairs": [
+        [
+          49,
+          62,
+          8.54597e-06
+        ],
+        [
+          53,
+          58,
+          1.99887e-08
+        ]
+      ],
+      "pid": 0.5625975572803674,
+      "power": 0.76,
+      "qualifying": 2,
+      "rfview_warning": true,
+      "sensitivity": 2,
+      "subset": "clean_non_seed_denovo",
+      "substitutions": 361,
+      "supplied": 8,
+      "width": 133
+    },
+    {
+      "analysis": "DESCRIPTIVE_EXPLORATORY",
+      "artifact_clearance_status": "UNRESOLVED_REPEAT_DEFINITION_SENSITIVE",
+      "exclusion": "adapters_only",
+      "expected_cov": 6.6,
+      "expected_sd": 0.9,
+      "family": "A107",
+      "gap_fraction": 0.22946897190490892,
+      "min_E": 3.72668e-13,
+      "n": 158,
+      "pairs": [
+        [
+          45,
+          98,
+          0.000444929
+        ],
+        [
+          51,
+          92,
+          2.08452e-12
+        ],
+        [
+          54,
+          88,
+          3.48915e-06
+        ],
+        [
+          55,
+          87,
+          3.72668e-13
+        ]
+      ],
+      "pid": 0.5620734860287375,
+      "power": 0.82875,
+      "qualifying": 4,
+      "rfview_warning": true,
+      "sensitivity": 4,
+      "subset": "full_fixed",
+      "substitutions": 492,
+      "supplied": 8,
+      "width": 164
+    },
+    {
+      "analysis": "DESCRIPTIVE_EXPLORATORY",
+      "artifact_clearance_status": "UNRESOLVED_REPEAT_DEFINITION_SENSITIVE",
+      "exclusion": "adapters_only",
+      "expected_cov": 6.4,
+      "expected_sd": 1.0,
+      "family": "A107",
+      "gap_fraction": 0.22212819970382908,
+      "min_E": 8.56589e-14,
+      "n": 145,
+      "pairs": [
+        [
+          45,
+          97,
+          0.00117904
+        ],
+        [
+          51,
+          91,
+          5.92874e-13
+        ],
+        [
+          54,
+          87,
+          1.31428e-06
+        ],
+        [
+          55,
+          86,
+          8.56589e-14
+        ]
+      ],
+      "pid": 0.5635346167359847,
+      "power": 0.8025,
+      "qualifying": 4,
+      "rfview_warning": true,
+      "sensitivity": 4,
+      "subset": "clean_fixed",
+      "substitutions": 460,
+      "supplied": 8,
+      "width": 163
+    },
+    {
+      "analysis": "DESCRIPTIVE_EXPLORATORY",
+      "artifact_clearance_status": "UNRESOLVED_REPEAT_DEFINITION_SENSITIVE",
+      "exclusion": "adapters_only",
+      "expected_cov": 6.6,
+      "expected_sd": 1.0,
+      "family": "A107",
+      "gap_fraction": 0.06769776876267748,
+      "min_E": 3.63359e-09,
+      "n": 145,
+      "pairs": [
+        [
+          45,
+          70,
+          0.0180683
+        ],
+        [
+          51,
+          64,
+          2.30077e-08
+        ],
+        [
+          54,
+          61,
+          0.00102418
+        ],
+        [
+          55,
+          60,
+          3.63359e-09
+        ]
+      ],
+      "pid": 0.5624250068476213,
+      "power": 0.8225,
+      "qualifying": 4,
+      "rfview_warning": true,
+      "sensitivity": 3,
+      "subset": "clean_denovo",
+      "substitutions": 478,
+      "supplied": 8,
+      "width": 136
+    },
+    {
+      "analysis": "DESCRIPTIVE_EXPLORATORY",
+      "artifact_clearance_status": "UNRESOLVED_REPEAT_DEFINITION_SENSITIVE",
+      "exclusion": "adapters_only",
+      "expected_cov": 6.4,
+      "expected_sd": 1.0,
+      "family": "A107",
+      "gap_fraction": 0.04587097997093574,
+      "min_E": 1.0659e-08,
+      "n": 119,
+      "pairs": [
+        [
+          49,
+          62,
+          3.32209e-07
+        ],
+        [
+          52,
+          59,
+          0.0348574
+        ],
+        [
+          53,
+          58,
+          1.0659e-08
+        ]
+      ],
+      "pid": 0.5629596051403676,
+      "power": 0.8025,
+      "qualifying": 3,
+      "rfview_warning": true,
+      "sensitivity": 2,
+      "subset": "clean_non_seed_denovo",
+      "substitutions": 418,
+      "supplied": 8,
+      "width": 133
+    }
+  ],
+  "artifact_clearance_status": "UNRESOLVED_REPEAT_DEFINITION_SENSITIVE",
+  "discoveries": 0,
+  "frozen_verdicts": {
+    "A107": "BLOCKED",
+    "A238": "BLOCKED",
+    "A424": "BLOCKED",
+    "A462": "BLOCKED",
+    "A602": "BLOCKED"
+  },
+  "novelty_status": "UNRESOLVED",
+  "nr98": 1001,
+  "output_manifest_sha256": "01cdd925f2afd61b713a0c6522dbfc58772f4ff219c4ea4492058989a43f8532"
+}

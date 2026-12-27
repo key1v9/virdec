@@ -1,0 +1,135 @@
+{
+  "pairs": [
+    {
+      "E": 0.000444929,
+      "canonical_pct": 85.8,
+      "d": 53,
+      "left": 45,
+      "nseff": "147.88",
+      "nseff_pct": "93.6",
+      "p": "5.06869e-08",
+      "power": 0.91,
+      "right": 98,
+      "score": "91.64912",
+      "sensitivity": true,
+      "substitutions": 69
+    },
+    {
+      "E": 2.08452e-12,
+      "canonical_pct": 90.0,
+      "d": 41,
+      "left": 51,
+      "nseff": "141.74",
+      "nseff_pct": "89.7",
+      "p": "2.37471e-16",
+      "power": 0.95,
+      "right": 92,
+      "score": "180.67219",
+      "sensitivity": true,
+      "substitutions": 86
+    },
+    {
+      "E": 3.48915e-06,
+      "canonical_pct": 89.1,
+      "d": 34,
+      "left": 54,
+      "nseff": "145.53",
+      "nseff_pct": "92.1",
+      "p": "3.97488e-10",
+      "power": 0.93,
+      "right": 88,
+      "score": "114.28564",
+      "sensitivity": true,
+      "substitutions": 75
+    },
+    {
+      "E": 3.72668e-13,
+      "canonical_pct": 84.7,
+      "d": 32,
+      "left": 55,
+      "nseff": "141.40",
+      "nseff_pct": "89.5",
+      "p": "4.24548e-17",
+      "power": 0.96,
+      "right": 87,
+      "score": "188.60959",
+      "sensitivity": true,
+      "substitutions": 91
+    }
+  ],
+  "projection": [
+    {
+      "i": 44,
+      "j": 99,
+      "left": 44,
+      "right": 99,
+      "status": "MAPPED",
+      "total": null,
+      "votes": null
+    },
+    {
+      "i": 45,
+      "j": 98,
+      "left": 45,
+      "right": 98,
+      "status": "MAPPED",
+      "total": null,
+      "votes": null
+    },
+    {
+      "i": 46,
+      "j": 97,
+      "left": 46,
+      "right": 97,
+      "status": "MAPPED",
+      "total": null,
+      "votes": null
+    },
+    {
+      "i": 50,
+      "j": 93,
+      "left": 50,
+      "right": 93,
+      "status": "MAPPED",
+      "total": null,
+      "votes": null
+    },
+    {
+      "i": 51,
+      "j": 92,
+      "left": 51,
+      "right": 92,
+      "status": "MAPPED",
+      "total": null,
+      "votes": null
+    },
+    {
+      "i": 52,
+      "j": 91,
+      "left": 52,
+      "right": 91,
+      "status": "MAPPED",
+      "total": null,
+      "votes": null
+    },
+    {
+      "i": 54,
+      "j": 88,
+      "left": 54,
+      "right": 88,
+      "status": "MAPPED",
+      "total": null,
+      "votes": null
+    },
+    {
+      "i": 55,
+      "j": 87,
+      "left": 55,
+      "right": 87,
+      "status": "MAPPED",
+      "total": null,
+      "votes": null
+    }
+  ],
+  "stderr": "sh: -c: line 0: syntax error near unexpected token `('\nsh: -c: line 0: `$VIRDEC_TOOLS_DIR/rscape/bin/../lib/RFview/RFview-latest/mac/RFview_mac.app/Contents/MacOS/RFview --incSsEnds --structureFile x.original.sto --basePairAnno x.cov                              --svg (null).svg --pdf (null).pdf>/dev/null'\n"
+}

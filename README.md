@@ -2,7 +2,8 @@
 
 **Viral Genome Decompiler** — discovering unannotated functional RNA elements and compressed syntactic constraints in viral dark matter using formal grammar induction, MDL compression, and phylogenetic covariation.
 
-> **Status:** Phase 4 (`falsify`) execution complete (`174/174` tests passing; `0` confirmed literal H2 discoveries; `A107` sole biological survivor across dinuc/syncodon/non-seed R-scape/syncodon-alignment nulls, blocked by strict raw Rfam & phylo gap-mask mismatch) — ready for independent Phase 4 Skeptic gate (`falsify-skeptic`) before Phase 5 (`paper`).  
+> **Status:** Phase 4 (`falsify`) corrections are awaiting independent recheck. **Zero confirmed H2 discoveries.** A107 remains a blocked exploratory observation. Artifact clearance, novelty and homology remain unresolved for all five primaries. All ten phylogenetic-null series are inconclusive because gap masks changed. [Read the correction](docs/decisions/0006-phase4-remediation-and-paper-scope.md).
+>
 > **Live dashboard:** Attached to `swarm-infra` at `http://127.0.0.1:4848` (ledger: `.swarm/events.jsonl`).
 
 ## Start here
@@ -13,20 +14,21 @@
 4. [`docs/findings-log.md`](docs/findings-log.md) — append-only log of measured facts
 5. [`docs/decisions/0003-h1-c1-retraction-and-remediation.md`](docs/decisions/0003-h1-c1-retraction-and-remediation.md) — Phase 2 honest H1 verdict & C1/C2 remediation
 6. [`docs/decisions/0004-phase3-killcheck1-and-phase4-prereg.md`](docs/decisions/0004-phase3-killcheck1-and-phase4-prereg.md) & [`docs/decisions/0005-phase4-operational-clarifications.md`](docs/decisions/0005-phase4-operational-clarifications.md) — Phase 3 catalog v2 & pre-registered Phase 4 falsification protocol
+7. [Phase 4 Skeptic audit](docs/audits/phase4_falsify_skeptic_audit.md), [ADR-0006](docs/decisions/0006-phase4-remediation-and-paper-scope.md) and [versioned correction](experiments/20261226-phase4-novelty-v2/) — evidence limits and manuscript scope
 
 ## Inventory
 
 | Area | Path | Status |
 |---|---|---|
-| Research spec & decision page | `docs/spec.md` | Active (+ ADR-0001 through ADR-0005) |
-| Prior art & baselines | `literature/README.md`, `literature/notes/prior_art_and_gaps.md` | Verified (40+ citations + Rfam 15.2 census + 175 Phase 4 archived records) |
+| Research spec & decision page | `docs/spec.md` | Active (+ ADR-0001 through ADR-0006) |
+| Prior art & baselines | `literature/README.md`, `literature/notes/prior_art_and_gaps.md` | Rfam 15.2 census and bounded Phase 4 search with 175 keyed records (173 distinct DOI-or-ID keys, including preprints and journal versions) |
 | Findings log | `docs/findings-log.md` | Populated through Phase 4 (`falsify`) |
-| Independent Skeptic audits | `docs/audits/phase{2,3}_*_skeptic_*.md` | Phase 2 & Phase 3 gates cleared; Phase 4 Skeptic gate pending |
+| Independent Skeptic audits | `docs/audits/phase{2,3,4}_*_skeptic_*.md` | Phase 2 and 3 gates cleared. Phase 4 failed initial review and awaits recheck |
 | Swarm ledger | `.swarm/events.jsonl` | Active — Phase 4 (`falsify`), `falsify-nulls` & `falsify-novelty` done |
 | Data fetch & manifests | `data/fetch_*.py`, `data/manifests/` | Verified (Rfam 15.2, RefSeq Viral 238, Fremin 2023 10,006 CMs) |
 | Locked benchmark split | `data/splits/rfam_viral_split.json` | Frozen (`de074087...`, 86 `dev` / 64 `held_out`, 0 leakage) |
-| Core package | `src/virdec/{tools,representations,benchmark,baselines,grammars,discover,falsify}` | Verified (`174/174` tests passing) |
-| Experiment runs | `experiments/` | 8 immutable runs (3 Phase 2 H1 + H3 + H2 + H2 v2 + Phase 4 falsification & novelty) |
+| Core package | `src/virdec/{tools,representations,benchmark,baselines,grammars,discover,falsify}` | 181/181 tests passed, including Phase 4 replay and provenance checks |
+| Experiment runs | `experiments/` | 9 immutable runs (3 H1, 1 H3, 2 H2, Phase 4 falsification, novelty and novelty v2) |
 | Manuscript / preprint | `paper/` | Empty — populated in `paper` phase after Phase 4 Skeptic gate |
 
 ## Quickstart
@@ -38,6 +40,7 @@
 # Create local Python environment (CPU-only)
 uv sync --extra dev
 
-# Run verification checks
+# Verify the correction with pinned local inputs and run the tests
+uv run python scripts/build_phase4_remediation.py --verify
 uv run pytest
 ```

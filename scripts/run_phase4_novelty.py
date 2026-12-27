@@ -25,6 +25,7 @@ from Bio.Align import PairwiseAligner, substitution_matrices
 from Bio.PDB.MMCIF2Dict import MMCIF2Dict
 from Bio.Seq import Seq
 
+from virdec.falsify import artifacts
 from virdec.falsify.artifacts import (
     ADAPTER_PANEL,
     BLAST_ARGS,
@@ -1165,7 +1166,9 @@ def render_adjudication_md(summaries, dossiers, lit_counts, lit_records, archive
 
     lines.extend([
         "",
-        f"Total deduplicated PubMed + Europe PMC records archived: **{len(lit_records)}**.",
+        (f"{len(lit_records)} keyed records "
+        f"({len({(r['doi'] or r['id']).lower() for r in lit_records})} distinct DOI-or-ID keys, "
+        "including preprints and journal versions)."),
         "",
         "### Top Archived Relevant Citations (Most Recent First, max 40 shown)",
         "",
@@ -1204,7 +1207,19 @@ def render_adjudication_md(summaries, dossiers, lit_counts, lit_records, archive
     return "\n".join(lines) + "\n"
 
 
-def run(run_dir: Path, *, offline_archive: Path | None = None, dustmasker="/opt/homebrew/bin/dustmasker", blastn="blastn"):
+def load_offline_archive(path):
+    saved = json.loads(path.read_text())
+    return saved.get("archive", saved)
+
+
+def run(
+    run_dir: Path, *, offline_archive: Path | None = None, dustmasker="/opt/homebrew/bin/dustmasker",
+    blastn="blastn", overwrite=False,
+):
+    if run_dir.exists() and any(run_dir.iterdir()) and not overwrite:
+        raise FileExistsError(f"Non-empty run directory: {run_dir}. Use --overwrite explicitly.")
+    archive = load_offline_archive(offline_archive) if offline_archive else None
+    offline_sha = digest(offline_archive) if offline_archive else None
     start_time = time.time()
     out = run_dir / "outputs"
     out.mkdir(parents=True, exist_ok=True)
@@ -1221,9 +1236,7 @@ def run(run_dir: Path, *, offline_archive: Path | None = None, dustmasker="/opt/
         adapters = blast_short(all_seqs, ADAPTER_PANEL, workdir, executable=blastn)
         screened = screen_frozen(families, index, genomes, cds, records, adapters, dust, stage1)
 
-        if offline_archive is not None:
-            archive = json.loads(offline_archive.read_text())
-        else:
+        if archive is None:
             archive = literature_archive()
             archive = augment_archive(archive, {k: records[k] for k in all_accessions if k not in CANONICAL_ACCESSIONS.values()})
 
@@ -1253,30 +1266,14 @@ def run(run_dir: Path, *, offline_archive: Path | None = None, dustmasker="/opt/
         }
         fam_nt_hits = nt_hits.get(fam, [])
         s = summaries[fam]
-        seq_flagged = s["sequence_flagged_fraction"] >= 0.25
-        direct_pub_nt = any(h["reference"] != f"{h['reference'].split('_')[0]}_RefSeq_genome" for h in fam_nt_hits)
         if fam not in PRIMARY:
             verdict = "CALIBRATION_CONTROL"
             note = "Evaluated outside the 5-component primary denominator for calibration."
-        elif seq_flagged:
-            verdict = "ARTIFACT_FLAGGED"
-            note = f"{s['flag_sequence_loci']}/{s['n_nr98']} loci triggered sequence artifact flags."
-        elif direct_pub_nt:
-            verdict = "PUBLISHED_NUCLEOTIDE_MATCH_REVIEW"
-            note = "Direct nucleotide match to a published canonical ssRNA phage element; requires manual homology review."
-        elif proj_overlaps:
-            verdict = "CLEAN_ARTIFACTS_WITH_CANONICAL_LOCUS_PROJECTION_NOTE"
-            note = (
-                "Passes sequence artifact screening (DUST/tandem/homopolymer/adapter). "
-                "Protein-coordinate projection onto canonical Fiersviridae (MS2/Qbeta/PP7/AP205) "
-                "overlaps published genomic regions (e.g. conserved RdRp/M-site/GDD/hairpin survey windows) "
-                "without direct nucleotide homology; treat structural novelty cautiously pending evolutionary confirmation."
-            )
         else:
-            verdict = "CLEAN_ARTIFACTS_NO_DIRECT_PUBLISHED_MATCH"
+            verdict = "UNRESOLVED_REPEAT_DEFINITION_SENSITIVE"
             note = (
-                "Passes sequence artifact screening (DUST/tandem/homopolymer/adapter) and shows no direct "
-                "nucleotide or canonical-RdRp-projection overlap with catalogued published ssRNA phage motifs."
+                "The original 25% cutoff was unpreregistered. See ADR-0006 for repeat "
+                "sensitivity. Panel matches and projections leave identity unresolved."
             )
         dossiers[fam] = {
             "family": fam,
@@ -1366,6 +1363,12 @@ def run(run_dir: Path, *, offline_archive: Path | None = None, dustmasker="/opt/
     git_head = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
     config = {
         "git_head": git_head,
+        "argv": sys.orig_argv,
+        "cwd": str(Path.cwd()),
+        "source": {
+            str(p.relative_to(ROOT)): digest(p)
+            for p in (Path(__file__).resolve(), Path(artifacts.__file__).resolve())
+        },
         "run_dir": str(run_dir.relative_to(ROOT)) if run_dir.is_relative_to(ROOT) else str(run_dir),
         "generated_utc": datetime.now(UTC).isoformat(),
         "primary_families": PRIMARY,
@@ -1379,6 +1382,11 @@ def run(run_dir: Path, *, offline_archive: Path | None = None, dustmasker="/opt/
             "blastn": executable_version(blastn).splitlines()[0],
         },
         "input_sha256": {
+            **({"offline_archive": offline_sha} if offline_archive else {}),
+            "tier1_genomes.fna": digest(REFSEQ / "tier1_genomes.fna"),
+            "viral.1.genomic.gbff.gz": digest(REFSEQ / "viral.1.genomic.gbff.gz"),
+            **{f"alignments/{fam}.sto": digest(DISCOVER / "alignments" / f"{fam}.sto")
+               for fam in FAMILIES},
             "catalog_v2_tsv": digest(CATALOG / "candidate_catalog_v2.tsv"),
             "grammar_rules_catalog": digest(CATALOG / "grammar_rules_catalog.json"),
             "stage1_recruit_overlaps": digest(CATALOG / "stage1_recruit_overlaps.tsv"),
@@ -1389,7 +1397,7 @@ def run(run_dir: Path, *, offline_archive: Path | None = None, dustmasker="/opt/
     }
     write_json(run_dir / "config.json", config)
     (run_dir / "command.txt").write_text(
-        f"# HEAD {git_head}\n" + shlex.join(["uv", "run", "python", "scripts/run_phase4_novelty.py", "--run-dir", str(run_dir)]) + "\n"
+        f"# HEAD {git_head}\n" + shlex.join(sys.orig_argv) + "\n"
     )
     write_json(run_dir / "metrics.json", {
         "elapsed_seconds": round(time.time() - start_time, 3),
@@ -1402,7 +1410,7 @@ def run(run_dir: Path, *, offline_archive: Path | None = None, dustmasker="/opt/
     (run_dir / "notes.md").write_text(
         "# Phase 4 Kill-Check #5 Notes\n\n"
         "- Deterministic TRF-style tandem repeat scanner uses `period=2..30`, `min_span=12` (`>=3` copies for `p=2..5`, `>=18 nt` & `>=2` copies for `p=6..30`, `<=10%` mismatches); period-1 homopolymers are screened separately at `>=6 nt`.\n"
-        "- All NCBI/Europe PMC/Crossref/bioRxiv queries and RefSeq/INSDC/SRA upstream provenance lookups are archived verbatim in `outputs/literature_queries.json`.\n"
+        "- Selected query metadata, response hashes and provenance records are archived in `outputs/literature_queries.json`.\n"
     )
     print(f"Completed Phase 4 Kill-Check #5 in {time.time() - start_time:.1f}s -> {run_dir}")
 
@@ -1413,8 +1421,10 @@ def main():
     parser.add_argument("--offline-archive", type=Path, default=None)
     parser.add_argument("--dustmasker", default="/opt/homebrew/bin/dustmasker")
     parser.add_argument("--blastn", default="blastn")
+    parser.add_argument("--overwrite", action="store_true")
     args = parser.parse_args()
-    run(args.run_dir.resolve(), offline_archive=args.offline_archive, dustmasker=args.dustmasker, blastn=args.blastn)
+    run(args.run_dir.resolve(), offline_archive=args.offline_archive, dustmasker=args.dustmasker,
+        blastn=args.blastn, overwrite=args.overwrite)
 
 
 if __name__ == "__main__":
