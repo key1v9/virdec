@@ -27,9 +27,9 @@
 | Swarm ledger | `.swarm/events.jsonl` | Active — Phase 5 (`paper`) |
 | Data fetch & manifests | `data/fetch_*.py`, `data/manifests/` | Verified (Rfam 15.2, RefSeq Viral 238, Fremin 2023 10,006 CMs) |
 | Locked benchmark split | `data/splits/rfam_viral_split.json` | Frozen (`de074087...`, 86 `dev` / 64 `held_out`, 0 leakage) |
-| Core package | `src/virdec/{tools,representations,benchmark,baselines,grammars,discover,falsify}` | 181/181 tests passed, including Phase 4 replay and provenance checks |
+| Core package | `src/virdec/{tools,representations,benchmark,baselines,grammars,discover,falsify}` | 186/186 tests passed, including Phase 4 replay and Phase 5 byte-identical paper artifact checks |
 | Experiment runs | `experiments/` | 9 immutable runs (3 H1, 1 H3, 2 H2, Phase 4 falsification, novelty and novelty v2) |
-| Manuscript / preprint | `paper/` | Empty — populated in `paper` phase after Phase 4 Skeptic gate |
+| Manuscript / preprint | `paper/` | Populated (`paper/manuscript.md`, `references.bib`, `README.md`, 4 figures, 5 tables, `manifest.json`) — awaiting final `paper-repro-check` |
 
 ## Quickstart
 

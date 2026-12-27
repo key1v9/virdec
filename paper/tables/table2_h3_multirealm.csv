@@ -1,0 +1,8 @@
+section,stratum,accessions,primary,retained,delta_mfe_z,mfe_q,delta_bits_node,tree_q,partial_rho,matched_accessions,known_union,reverse_only,method,n_windows,n_positive,auroc,auprc,delta_auroc_q_bh,delta_auprc_q_bh
+Accession means and composition-adjusted coupling,Leviviricetes,50,1000,991,-2.3482007474564814,2.3684757858670007e-14,0.31705647001463416,1.6579330501069003e-13,-0.6258091457412082,23,105,43,,,,,,,
+Accession means and composition-adjusted coupling,Euk +ssRNA,50,983,958,-0.6808618063051765,1.411628793655175e-09,0.07173429355605805,0.0026459939763867624,-0.6033497470148803,42,71,4,,,,,,,
+Accession means and composition-adjusted coupling,Small DNA phage,50,1000,922,-0.5336035521661848,4.03343531413864e-10,0.048201635693039015,0.04025687410953301,-0.5933782919275041,46,1,0,,,,,,,
+Accession means and composition-adjusted coupling,dsRNA,50,696,676,-0.2676393169498353,0.0666338457377054,0.0629509903961903,0.039756280722983206,-0.6007132340232973,16,6,4,,,,,,,
+Accession means and composition-adjusted coupling,−ssRNA,50,930,897,-0.06760155664689557,0.4834602458824639,0.00047060766222841057,0.8332778036429911,-0.5454715651833922,34,3,0,,,,,,,
+Known-window classification across all strata,,,,,,,,,,,,,covariates_mfe_cv,4609,186,0.8357114524077978,0.14656717443959474,,
+Known-window classification across all strata,,,,,,,,,,,,,covariates_mfe_grammar_cv,4609,186,0.8326525241979557,0.14421238460383107,0.08991008991008992,0.26673326673326675
