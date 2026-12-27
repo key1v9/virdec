@@ -2,7 +2,7 @@
 
 **Viral Genome Decompiler** — discovering unannotated functional RNA elements and compressed syntactic constraints in viral dark matter using formal grammar induction, MDL compression, and phylogenetic covariation.
 
-> **Status:** Phase 4 (`falsify`) corrections are awaiting independent recheck. **Zero confirmed H2 discoveries.** A107 remains a blocked exploratory observation. Artifact clearance, novelty and homology remain unresolved for all five primaries. All ten phylogenetic-null series are inconclusive because gap masks changed. [Read the correction](docs/decisions/0006-phase4-remediation-and-paper-scope.md).
+> **Status:** Phase 5 (`paper`) active — Phase 4 (`falsify`) cleared independent Skeptic re-check (`PASS WITH WARNINGS`, `181/181` tests passed). **Zero confirmed H2 discoveries.** A107 remains a blocked exploratory observation. Artifact clearance, novelty and homology remain unresolved for all five primaries. All ten phylogenetic-null series are inconclusive because gap masks changed. [Read ADR-0006](docs/decisions/0006-phase4-remediation-and-paper-scope.md).
 >
 > **Live dashboard:** Attached to `swarm-infra` at `http://127.0.0.1:4848` (ledger: `.swarm/events.jsonl`).
 
@@ -23,8 +23,8 @@
 | Research spec & decision page | `docs/spec.md` | Active (+ ADR-0001 through ADR-0006) |
 | Prior art & baselines | `literature/README.md`, `literature/notes/prior_art_and_gaps.md` | Rfam 15.2 census and bounded Phase 4 search with 175 keyed records (173 distinct DOI-or-ID keys, including preprints and journal versions) |
 | Findings log | `docs/findings-log.md` | Populated through Phase 4 (`falsify`) |
-| Independent Skeptic audits | `docs/audits/phase{2,3,4}_*_skeptic_*.md` | Phase 2 and 3 gates cleared. Phase 4 failed initial review and awaits recheck |
-| Swarm ledger | `.swarm/events.jsonl` | Active — Phase 4 (`falsify`), `falsify-nulls` & `falsify-novelty` done |
+| Independent Skeptic audits | `docs/audits/phase{2,3,4}_*_skeptic_*.md` | Phase 2, 3, and 4 gates cleared (`PASS WITH WARNINGS`) |
+| Swarm ledger | `.swarm/events.jsonl` | Active — Phase 5 (`paper`) |
 | Data fetch & manifests | `data/fetch_*.py`, `data/manifests/` | Verified (Rfam 15.2, RefSeq Viral 238, Fremin 2023 10,006 CMs) |
 | Locked benchmark split | `data/splits/rfam_viral_split.json` | Frozen (`de074087...`, 86 `dev` / 64 `held_out`, 0 leakage) |
 | Core package | `src/virdec/{tools,representations,benchmark,baselines,grammars,discover,falsify}` | 181/181 tests passed, including Phase 4 replay and provenance checks |

@@ -16,6 +16,7 @@ dependencies = [
     "polars>=1.0",
     "zstandard>=0.23",
     "viennarna>=2.8.0",
+    "matplotlib>=3.11.2",
 ]
 
 [project.optional-dependencies]
