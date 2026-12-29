@@ -1,7 +1,6 @@
 # Findings Log
 
-Append-only record of **measured** facts, dataset counts, tool benchmarks, and verified literature claims.  
-Mirror important entries in the swarm ledger via `./scripts/swarm finding "<text>" --kind measured|claimed|inferred --source <path>`.
+Append-only record of **measured** facts, dataset counts, tool benchmarks, and verified literature claims.
 
 Format:
 `- **YYYY-MM-DD** [measured|claimed|inferred] (<task-id>, <source>): <statement with exact numbers>`

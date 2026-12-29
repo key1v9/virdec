@@ -355,7 +355,7 @@ Each of these has killed a published RNA-structure claim. Build the control in b
 12. **Splitting before tuning.** `docs/spec.md` already locks this. Enforce it mechanically: hash the split file
     and have the Skeptic verify the hash predates every heuristic commit, per `AGENTS.md`.
 
-### 3.5 Two specific amendments to `docs/spec.md` the swarm lead should action
+### 3.5 Two specific amendments to `docs/spec.md` the project lead should action
 
 > *Flagged, not edited — `docs/spec.md` is outside this task's file ownership.*
 

@@ -1,6 +1,6 @@
 # virdec — Research Spec & Decision Page
 
-> **How to read this page:** Every foundational decision below is proposed top-down, most basic first. Read until the first thing that feels wrong and override it—everything downstream adjusts. Once you're happy with this page, unleash the swarm.
+> **How to read this page:** Every foundational decision below is proposed top-down, most basic first. Read until the first thing that feels wrong and override it—everything downstream adjusts. Once you're happy with this page, start the work.
 
 ---
 
@@ -57,9 +57,9 @@ Starting small and clean beats drowning in terabytes:
 
 ---
 
-## 4. Candidate Method Space (Open to the Swarm)
+## 4. Candidate Method Space (Open to the Implementer)
 
-Per the Bitter Lesson, this spec does **not** lock the swarm to a single algorithm. Promising families to prototype and benchmark head-to-head in `benchmark`:
+Per the Bitter Lesson, this spec does **not** lock the implementation to a single algorithm. Promising families to prototype and benchmark head-to-head in `benchmark`:
 - **String grammar induction** (Re-Pair, Sequitur, BPE/MDL) on:
   - Raw primary sequence (negative/baseline check)
   - Predicted local dot-bracket / RNA abstract shapes (`RNAshapes` levels 1–5)
@@ -83,14 +83,14 @@ Every claimed discovery must survive **five** kill checks run by an independent 
 
 ---
 
-## 6. Phases & Exit Gates (Mirrored in `.swarm/events.jsonl` & GitHub Milestones)
+## 6. Phases & Exit Gates
 
 | Phase | Goal | Exit Proof Gate |
 |---|---|---|
 | **1. `explore`** | Install/verify local bio tools (`ViennaRNA`, `Infernal`, `R-scape`), download RefSeq Viral + Rfam 15 viral subset with checksums, audit prior art (`literature/README.md`), and lock `dev` vs `held_out` Rfam splits. | Reproducible tool-verification script passes (`exit 0`); manifest checksums committed; locked split file hashed and frozen. |
 | **2. `benchmark`** | Implement baselines (BLAST/k-mer, MFE z-score) + ≥3 distinct grammar-induction / MDL decompiler prototypes; evaluate on `dev`, then run **one** clean evaluation on `held_out` for **H1**. | All tests pass; reproducible benchmark table with 95% CIs; Skeptic audit confirms zero split leakage. |
 | **3. `discover`** | Run the winning decompiler(s) across Rfam-masked viral dark matter (RefSeq RNA viruses & phages + expanded homologous clades for alignment depth) to generate ranked novel candidates. | Candidate catalog with exact genomic coordinates, grammar rules, compression scores, Rfam-15-negative verification, and alignments. |
-| **4. `falsify`** | Independent Skeptic/Reviewer-2 gauntlet: run all 5 kill checks (dinucleotide null, synonymous-codon null, R-scape covariation + power, artifact/repeat checks, PubMed/bioRxiv novelty audit). | Zero open `critical` audit items in `.swarm/events.jsonl`; every surviving candidate has an explicit falsification dossier (and killed candidates are documented honestly). |
+| **4. `falsify`** | Independent Skeptic/Reviewer-2 gauntlet: run all 5 kill checks (dinucleotide null, synonymous-codon null, R-scape covariation + power, artifact/repeat checks, PubMed/bioRxiv novelty audit). | Zero open `critical` audit items in `docs/audits/`; every surviving candidate has an explicit falsification dossier (and killed candidates are documented honestly). |
 | **5. `paper`** | Synthesize surviving results (or a sharp, rigorous negative/characterization result under H3) into `paper/` with reproducible figure-generation scripts, full ablations, and Rfam-ready Stockholm alignments. | One command regenerates every table and figure from raw/derived artifacts; independent reproducibility check passes. |
 
 ---

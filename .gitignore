@@ -17,10 +17,6 @@ target/
 !.env.example
 .DS_Store
 
-# Swarm ledger lockfile (never commit lockfile; DO commit .swarm/events.jsonl)
-.swarm/*.lock
-.swarm/*.lock-*
-
 # Local compiled bioinformatics binaries (built by scripts/setup_tools.sh)
 .tools/
 

@@ -4,7 +4,7 @@
 
 > **Result: a documented negative result.** No novel RNA family was confirmed. The one robust finding is methodological: a family-disjoint benchmark split can still leak labels through *the order in which records are fed to the model*. We caught that, retracted our own headline claim, and kept the corrected analysis.
 >
-> **Status:** research complete, **not peer reviewed**. The code, analysis and manuscript were produced by a swarm of AI coding agents working under the proof-gate rules in [`AGENTS.md`](AGENTS.md). Treat every claim as exploratory until independently replicated.
+> **Status:** research complete, **not peer reviewed**. The code, analysis and manuscript were produced by AI coding agents working under the proof-gate rules in [`AGENTS.md`](AGENTS.md). Treat every claim as exploratory until independently replicated.
 
 ## Background in one minute
 
@@ -31,7 +31,7 @@ New to the topic? Read [`docs/spec.md`](docs/spec.md) for the hypotheses and the
 
 ## How it was built
 
-virdec ran as a five-phase program (`explore` → `benchmark` → `discover` → `falsify` → `paper`). Each phase ended with an independent **Skeptic** review by an agent with fresh context, whose job was to break the claims. Their written audits are in [`docs/audits/`](docs/audits/) and the decisions they forced are in [`docs/decisions/`](docs/decisions/). The task ledger is [`.swarm/events.jsonl`](.swarm/events.jsonl), a plain JSON-lines file you can read directly. The `scripts/swarm` wrapper drives a private orchestration tool that is not part of this repository.
+virdec ran as a five-phase program (`explore` → `benchmark` → `discover` → `falsify` → `paper`). Each phase ended with an independent **Skeptic** review by an agent with fresh context, whose job was to break the claims. Their written audits are in [`docs/audits/`](docs/audits/) and the decisions they forced are in [`docs/decisions/`](docs/decisions/).
 
 Ground rules enforced throughout: lock the benchmark split before tuning, touch held-out data once, never promote a candidate without covariation plus shuffled controls, and never overwrite a past run ([`experiments/`](experiments/) holds 9 immutable runs, each with config, seed, command and outputs).
 
